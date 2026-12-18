@@ -1,0 +1,15 @@
+/* Event Poster: banner lebar halaman detail event */
+.single-hero-banner {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-card);
+  margin-block-end: 2rem;
+}
+
+.single-hero-banner img {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: cover;
+  display: block;
+}

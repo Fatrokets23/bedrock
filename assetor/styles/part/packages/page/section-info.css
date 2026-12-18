@@ -1,0 +1,38 @@
+/* Packages Page Section Info: konten tab Info paket */
+.content .header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+}
+
+.content h1.heading {
+  position: relative;
+  padding-bottom: 0.5rem;
+  color: var(--text-heading);
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-transform: capitalize;
+  overflow-wrap: anywhere;
+}
+
+.content h1.heading::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 32px;
+  height: 2px;
+  background: var(--red-600);
+  content: "";
+}
+
+.pagelist .parent .heading { color: var(--text-primary); font-size: 15px; font-weight: 500; overflow-wrap: anywhere; }
+
+.pagelist .parent.is-active .heading { color: var(--red-900); font-weight: 700; }
+
+:root[data-theme="dark"] .pagelist .parent.is-active .heading { color: #FFFFFF; }

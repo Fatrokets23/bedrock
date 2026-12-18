@@ -1,0 +1,138 @@
+/* Events Banner: hero featured live events + baris ikon kategori melingkar */
+.radova-hero-aligned {
+  padding-block: clamp(1.75rem, 3.5vw, 3rem) clamp(2.5rem, 5vw, 4rem);
+  padding-inline: max(var(--pad-x, 1rem), calc((100% - var(--container-max, 1200px)) / 2));
+  border-bottom: 1px solid var(--border-line, rgba(14, 3, 71, 0.10));
+}
+
+.radova-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.radova-hero-left,
+.radova-hero-right {
+  min-width: 0;
+}
+
+.radova-building-slot {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.radova-building-slot--filled img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-kicker {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-accent);
+}
+
+.radova-hero-right h1 span {
+  color: var(--red-600);
+}
+
+.eb-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-block-start: 1.25rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  background-color: var(--red-600);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.eb-hero-cta:hover {
+  background-color: var(--red-700);
+}
+
+.eb-cat-strip {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 1.25rem;
+  overflow-x: auto;
+  padding-block: 1.5rem;
+  padding-inline: max(var(--pad-x, 1rem), calc((100% - var(--container-max, 1200px)) / 2));
+  border-bottom: 1px solid var(--border-line);
+}
+
+.eb-cat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+  min-width: 5.5rem;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.eb-cat-icon {
+  display: grid;
+  place-items: center;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-card);
+  background: var(--surface-card);
+  color: var(--text-heading);
+}
+
+.eb-cat-item[aria-current="page"] .eb-cat-icon,
+.eb-cat-item:hover .eb-cat-icon {
+  border-color: var(--red-600);
+  background: rgba(219, 0, 15, 0.08);
+  color: var(--red-600);
+}
+
+.eb-cat-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .radova-hero-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: clamp(1.5rem, 3.5vw, 3.5rem);
+    align-items: center;
+  }
+  .radova-hero-left {
+    grid-column: 1 / 6;
+  }
+  .radova-hero-right {
+    grid-column: 6 / 13;
+    border-inline-start: 1px solid var(--red-600);
+    padding-inline-start: clamp(1.25rem, 2.5vw, 2.5rem);
+  }
+}
+
+@media (min-width: 1536px) {
+  .radova-hero-grid {
+    gap: 4rem;
+  }
+  .radova-hero-right {
+    padding-inline-start: 3rem;
+  }
+}

@@ -1,0 +1,51 @@
+/* Latest Search: form pencarian berita, artikel, agenda, dan security advisories */
+.post-search {
+  display: flex;
+  align-items: center;
+  margin: 0 0 0.85rem;
+  padding-block: 0.35rem;
+  padding-inline: 1rem 0.35rem;
+  border: 1px solid var(--border-line);
+  border-radius: 0;
+  background: var(--surface-card);
+}
+
+.post-search:focus-within {
+  border-color: var(--text-primary);
+}
+
+.post-search input[type="search"] {
+  flex: 1;
+  min-width: 0;
+  height: auto;
+  margin: 0;
+  padding: 0.5rem 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.post-search input[type="search"]:focus-visible {
+  outline: 2px solid var(--red-600);
+  outline-offset: 2px;
+}
+
+.post-search button[type="submit"] {
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-block: 0;
+  margin-inline: 0.5rem 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--red-900) url("/assets/icons/latest/magnifying-glass.svg") center / 1.15rem no-repeat;
+  cursor: pointer;
+}
+
+.post-search button[type="submit"]:hover,
+.post-search button[type="submit"]:focus-visible {
+  background-color: var(--red-700);
+}

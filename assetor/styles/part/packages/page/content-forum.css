@@ -1,0 +1,8 @@
+/* Packages Page Content Forum: diskusi GitHub Issues via utterances */
+.comments { min-height: 280px; margin-top: 1.5rem; }
+
+.comments a { color: var(--red-900); text-decoration: underline; }
+
+:root[data-theme="dark"] .comments a { color: var(--white); }
+
+.pages a, .docs-article a, .comments a, .breadcrumb a { text-decoration: underline; }

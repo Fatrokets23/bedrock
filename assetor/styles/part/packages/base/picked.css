@@ -1,0 +1,77 @@
+/* Packages Picked: 4 kartu Featured Packages */
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.wiki-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border-card);
+  border-radius: 16px;
+  background: var(--surface-card);
+}
+
+.wiki-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.wiki-card-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pkg-logo {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-card);
+  flex-shrink: 0;
+}
+
+.wiki-card-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.wiki-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.wiki-links a {
+  font-weight: 700;
+  color: var(--text-heading);
+  text-decoration: none;
+}
+
+.wiki-links a:hover {
+  color: var(--red-600);
+  text-decoration: underline;
+}
+
+.item-desc {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}

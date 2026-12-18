@@ -1,0 +1,83 @@
+<!-- Culture & Design (Kanan): judul, narasi, kutipan, kartu visual, dan panel patch kernel -->
+<link rel="stylesheet" href="/assets/styles/part/release/page/essays.css">
+<div class="rel-essays-lead">
+  <h2>Presisi Jalur Utama Honshu.</h2>
+  <p class="lead">Honshu menghubungkan perpustakaan nasional, universitas, dan koridor Shinkansen yang menuntut ketepatan hingga hitungan detik. Kapasitas besar dan keteraturan sistematis berjalan beriringan setiap hari.</p>
+  <div class="rel-essays-quote">
+    <strong>Terjemahan ke Radova:</strong> Menjadi fondasi LTS serba bisa yang cepat melayani ribuan kueri katalog sekaligus tetap terverifikasi.
+  </div>
+</div>
+
+<div class="rel-essays-panels">
+  <article class="bridge-panel" data-bridge-panel="0">
+    <div class="bridge-panel__media">
+      <img src="/assets/img/history/archive-map.jpg" alt="Ketepatan jadwal Shinkansen" loading="lazy" width="760" height="420" decoding="async" class="bridge-panel__img" />
+      <span class="bridge-panel__caption">01 / Ketepatan jadwal Shinkansen</span>
+    </div>
+    <div class="bridge-panel__body">
+      <div class="bridge-panel__block">
+        <h3 class="bridge-panel__heading">Ketepatan jadwal Shinkansen</h3>
+        <p class="bridge-panel__text">Lalu lintas padat tetap tiba tepat waktu tanpa penumpukan.</p>
+      </div>
+      <div class="bridge-panel__patch">
+        <span class="bridge-panel__kicker">↳ Kernel &amp; System Patch</span>
+        <h3 class="bridge-panel__heading">Penjadwalan I/O Deterministik</h3>
+        <p class="bridge-panel__text">Menjaga latensi pencarian katalog p99 tetap di bawah 4.2ms.</p>
+        <div class="bridge-panel__code-box">
+          <pre class="bridge-panel__pre">net.core.default_qdisc = fq_codel
+net.ipv4.tcp_congestion_control = bbr</pre>
+          <button type="button" class="btn-navy is-ghost rel-btn-ghost" data-copy="net.core.default_qdisc = fq_codel
+net.ipv4.tcp_congestion_control = bbr">Salin</button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="bridge-panel" data-bridge-panel="1" data-panel-hidden="true">
+    <div class="bridge-panel__media">
+      <img src="/assets/img/history/library.jpg" alt="Arsip nasional terpusat" loading="lazy" width="760" height="420" decoding="async" class="bridge-panel__img" />
+      <span class="bridge-panel__caption">02 / Arsip nasional terpusat</span>
+    </div>
+    <div class="bridge-panel__body">
+      <div class="bridge-panel__block">
+        <h3 class="bridge-panel__heading">Arsip nasional terpusat</h3>
+        <p class="bridge-panel__text">Setiap dokumen resmi melalui validasi ketat sebelum disimpan.</p>
+      </div>
+      <div class="bridge-panel__patch">
+        <span class="bridge-panel__kicker">↳ Kernel &amp; System Patch</span>
+        <h3 class="bridge-panel__heading">Verifikasi Integritas Real-Time</h3>
+        <p class="bridge-panel__text">Memvalidasi setiap berkas arsip secara otomatis saat ditulis ke disk.</p>
+        <div class="bridge-panel__code-box">
+          <pre class="bridge-panel__pre">kernel.kptr_restrict = 2
+fs.protected_hardlinks = 1</pre>
+          <button type="button" class="btn-navy is-ghost rel-btn-ghost" data-copy="kernel.kptr_restrict = 2
+fs.protected_hardlinks = 1">Salin</button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="bridge-panel" data-bridge-panel="2" data-panel-hidden="true">
+    <div class="bridge-panel__media">
+      <img src="/assets/img/history/terminal.jpg" alt="Koridor trunk berkapasitas besar" loading="lazy" width="760" height="420" decoding="async" class="bridge-panel__img" />
+      <span class="bridge-panel__caption">03 / Koridor trunk berkapasitas besar</span>
+    </div>
+    <div class="bridge-panel__body">
+      <div class="bridge-panel__block">
+        <h3 class="bridge-panel__heading">Koridor trunk berkapasitas besar</h3>
+        <p class="bridge-panel__text">Jalur antar-kota dirancang untuk volume data dan manusia besar.</p>
+      </div>
+      <div class="bridge-panel__patch">
+        <span class="bridge-panel__kicker">↳ Kernel &amp; System Patch</span>
+        <h3 class="bridge-panel__heading">Optimasi Buffer Jaringan 10GbE</h3>
+        <p class="bridge-panel__text">Mempercepat transfer koleksi media resolusi tinggi hingga 41%.</p>
+        <div class="bridge-panel__code-box">
+          <pre class="bridge-panel__pre">net.core.rmem_max = 16777216
+net.core.wmem_max = 16777216</pre>
+          <button type="button" class="btn-navy is-ghost rel-btn-ghost" data-copy="net.core.rmem_max = 16777216
+net.core.wmem_max = 16777216">Salin</button>
+        </div>
+      </div>
+    </div>
+  </article>
+</div>

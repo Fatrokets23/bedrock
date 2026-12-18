@@ -1,0 +1,10 @@
+/* Packages List Filter: section tag/filter kategori paket */
+.sec-head {
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid var(--red-900);
+}
+
+:root[data-theme="dark"] .sec-head { border-bottom-color: var(--red-600); }

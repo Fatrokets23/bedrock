@@ -1,0 +1,79 @@
+/* Packages List Banner: hero direktori kategori paket */
+/* 1. Hero Showcase */
+.hero {
+  background:
+    radial-gradient(45% 50% at 82% 18%, rgba(219, 0, 15, 0.10), transparent 70%),
+    radial-gradient(35% 40% at 15% 30%, rgba(14, 3, 71, 0.04), transparent 70%),
+    var(--surface-page);
+  padding-top: clamp(1rem, 2vw, 1.5rem);
+  padding-bottom: clamp(2.25rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--border-line);
+}
+
+:root[data-theme="dark"] .hero {
+  background:
+    radial-gradient(46% 52% at 82% 18%, rgba(219, 0, 15, 0.14), transparent 72%),
+    radial-gradient(38% 46% at 15% 32%, rgba(45, 38, 94, 0.28), transparent 72%),
+    var(--surface-page);
+}
+
+.hero-spec-strip {
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border-line);
+  border-bottom: 1px solid var(--border-line);
+  padding-block: 0.55rem;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.hero-spec-strip::after {
+  content: attr(data-sys);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero .hero-chip::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--red-600);
+  flex-shrink: 0;
+}
+
+.hero-split {
+  grid-template-columns: 1fr;
+}
+
+.hero h1,
+.hero-split h1 {
+  font-size: clamp(2.1rem, 4.8vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--text-heading);
+  margin-bottom: 1.15rem;
+}
+
+.hero h1 span,
+.hero-split h1 span { color: var(--text-accent); }
+
+.hero-lead {
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 1.75rem;
+  max-width: 58ch;
+}
+
+.hero-actions {
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.hero-ledger {
+  grid-template-columns: 1fr;
+}

@@ -1,0 +1,62 @@
+/* About Mission: label Mission dan 4 daftar misi bernomor 01-04 */
+.vm-label {
+  font: 900 clamp(1.25rem, 2vw, 1.5rem) / 1 var(--font-heading);
+  color: var(--red-600);
+}
+
+.vm-label-mission {
+  margin-top: clamp(4.5rem, 10vw, 7rem);
+}
+
+.vm-missions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border-line);
+}
+
+.vm-missions li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  padding-block: 2.25rem 2.5rem;
+  padding-inline: 0 2rem;
+  border-bottom: 1px solid var(--border-line);
+}
+
+.vm-missions li:nth-child(even) {
+  padding-inline-start: 2rem;
+  border-inline-start: 1px solid var(--border-line);
+}
+
+.vm-num {
+  font: 900 clamp(3rem, 6vw, 5rem) / 0.9 var(--font-heading);
+  letter-spacing: -0.04em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--red-600);
+}
+
+.vm-missions li:hover .vm-num {
+  color: var(--red-600);
+}
+
+.vm-missions p {
+  font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+  line-height: 1.5;
+  padding-top: 0.35rem;
+  margin: 0;
+}
+
+@media (max-width: 1023px) {
+  .vm-missions {
+    grid-template-columns: 1fr;
+  }
+  .vm-missions li,
+  .vm-missions li:nth-child(even) {
+    padding: 1.75rem 0;
+    border-inline-start: 0;
+  }
+}

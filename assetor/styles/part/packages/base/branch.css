@@ -1,0 +1,38 @@
+/* Packages Branch: grid 2 kartu channel repositori (Core Stable & Community Extra) */
+.hero-ledger {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .hero-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.hl-item {
+  padding: 1.5rem;
+  border: 1px solid var(--border-card);
+  border-radius: 16px;
+  background: var(--surface-card);
+}
+
+.hl-idx {
+  display: block;
+  margin-block-end: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--red-600);
+}
+
+.hl-item h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.hl-item p {
+  margin: 0;
+  color: var(--text-muted);
+}

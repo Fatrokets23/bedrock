@@ -1,0 +1,18 @@
+/* Home Module: daftar Pre-Integrated Institutional Applications (Memora, Evrocks, Coretez, Linkers) */
+.radova-featured-apps {
+  margin-bottom: 2rem;
+}
+
+.radova-featured-apps__title {
+  font-size: 1.1rem;
+  margin: 0 0 0.65rem;
+}
+
+.radova-featured-apps__list {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  display: grid;
+  gap: 0.4rem;
+  list-style: disc;
+  color: var(--text-muted);
+}

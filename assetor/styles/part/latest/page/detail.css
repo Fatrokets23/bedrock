@@ -1,0 +1,179 @@
+/* Latest Detail: header artikel/berita, byline, figur utama, isi prose, tag, dan sidebar Read Next */
+.reuters-article-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .reuters-article-grid {
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: start;
+  }
+}
+
+.reuters-article__kicker {
+  display: inline-block;
+  margin-block-end: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--red-600);
+  text-decoration: none;
+}
+
+.reuters-article__byline {
+  margin-block: 1rem 1.5rem;
+  padding-block: 0.75rem;
+  border-block: 1px solid var(--border-line);
+}
+
+.reuters-article__author-box {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.reuters-article__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border-line);
+}
+
+.reuters-article__author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.reuters-article__author-name {
+  font-size: 0.875rem;
+  color: var(--text-primary);
+}
+
+.reuters-article__time {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.reuters-article__figure {
+  margin: 0 0 2rem;
+}
+
+.reuters-article__media {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--surface-subtle);
+}
+
+.reuters-article__caption {
+  margin-block-start: 0.65rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.reuters-dateline {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.reuters-article__prose {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--text-primary);
+  max-width: 68ch;
+}
+
+.reuters-article__prose h2 {
+  margin-block: 2rem 0.75rem;
+}
+
+.reuters-article__prose ul {
+  margin: 0 0 1.25rem;
+  padding-inline-start: 1.25rem;
+  list-style: disc;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 2rem 0 0;
+  padding: 1.25rem 0 0;
+  list-style: none;
+  border-top: 1px solid var(--border-line);
+}
+
+.tag-list li {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--border-line);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.reuters-sidebar__head {
+  margin: 0 0 1.25rem;
+  padding-block-end: 0.5rem;
+  border-bottom: 2px solid var(--border-card);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.reuters-sidebar__card {
+  margin-block-end: 1.75rem;
+  padding-block-end: 1.5rem;
+  border-bottom: 1px solid var(--border-line);
+}
+
+.reuters-sidebar__media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  margin-block-end: 0.65rem;
+}
+
+.reuters-sidebar__meta {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.reuters-sidebar__cat {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--red-600);
+}
+
+.reuters-sidebar__card h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.reuters-sidebar__card h3 a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.reuters-sidebar__card h3 a:hover {
+  color: var(--red-600);
+  text-decoration: underline;
+}

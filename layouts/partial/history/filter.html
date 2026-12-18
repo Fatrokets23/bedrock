@@ -1,0 +1,11 @@
+<!-- History Filter: form filter Year/Month/Day beserta toggle mobile, Reset, Apply, dan status jumlah -->
+<link rel="stylesheet" href="/assets/styles/part/history/filter.css">
+<form class="tl-filter" aria-label="Filter timeline" hidden>
+  <button type="button" class="tl-filter-toggle" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 5h18l-7 8.5V19l-4 2v-7.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Filter<span class="tl-filter-n"></span></button>
+  <label>Year <select name="year"><option value="">All</option></select></label>
+  <label>Month <select name="month"><option value="">All</option></select></label>
+  <label>Day <select name="day"><option value="">All</option></select></label>
+  <button type="reset">Reset</button>
+  <button type="submit" class="tl-apply">Apply</button>
+  <p class="tl-count" role="status"></p>
+</form>

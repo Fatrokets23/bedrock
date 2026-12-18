@@ -1,0 +1,54 @@
+/* Packages Page Right Sidebar: panel kanan halaman info paket */
+.side-rail {
+  width: clamp(15.625rem, 24vw, 18.75rem);
+  flex-shrink: 0;
+  order: 2;
+  position: sticky;
+  top: 5rem;
+}
+
+.overlay--left-rail > .side-rail { order: 1; }
+
+.sidebar {
+  width: clamp(15.625rem, 24vw, 18.75rem);
+  flex-shrink: 0;
+  order: 2;
+  padding: 1.25rem;
+  border-radius: 8px;
+  background: var(--surface-subtle);
+  position: sticky;
+  top: 5rem;
+}
+
+.side-rail .sidebar {
+  width: 100%;
+  order: 0;
+  position: static;
+}
+
+.sidebar section + section { margin-top: 1.5rem; }
+
+.sidebar-title {
+  position: relative;
+  margin-bottom: 0.875rem;
+  padding-bottom: 0.75rem;
+  color: var(--text-heading);
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.sidebar-title::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 32px;
+  height: 2px;
+  background: var(--red-600);
+  content: "";
+}
+
+.sidebar-title svg { flex-shrink: 0; color: var(--red-600); }
+
+.sidebar-block {
+  list-style: none;
+}

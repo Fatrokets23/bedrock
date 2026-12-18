@@ -1,0 +1,87 @@
+/* Latest Policy: desk header keamanan, tata cara pelaporan, scope, dan ledger SLA */
+.reuters-desk-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  padding-block: 2rem 1.5rem;
+  border-bottom: 2px solid var(--border-card);
+  margin-bottom: 2rem;
+}
+
+.reuters-desk-header__main {
+  max-width: 760px;
+}
+
+.reuters-desk-kicker {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red-600);
+}
+
+.reuters-btn--outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 42px;
+  padding: 0.55rem 1.25rem;
+  border: 1.5px solid var(--border-card);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text-primary);
+  background: transparent;
+}
+
+.reuters-desk-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3.5rem;
+}
+
+@media (min-width: 1024px) {
+  .reuters-desk-grid {
+    grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
+    gap: 5.25rem;
+    align-items: start;
+  }
+}
+
+.reuters-spec-box {
+  padding: 1.35rem 1.5rem;
+  border: 1px solid var(--border-line);
+  border-top: 2px solid var(--border-card);
+  background: var(--surface-card);
+}
+
+.reuters-spec-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.reuters-spec-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.15rem;
+}
+
+.reuters-spec-value {
+  font-weight: 700;
+  color: var(--text-primary);
+}

@@ -1,0 +1,66 @@
+/* About Hero: eyebrow, judul, subjudul, dan ilustrasi responsif AVIF/WebP */
+.wrap {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font: 700 0.8125rem / 1 var(--font-mono);
+  color: var(--text-heading);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-accent);
+}
+
+.ab-hero .split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.ab-hero h1 {
+  font-size: clamp(2rem, 4.5vw, 4.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.ab-hero .split > picture {
+  display: block;
+  width: 100%;
+}
+
+.ab-hero .split > img,
+.ab-hero .split > picture > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 32rem;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+:root[data-theme="dark"] .ab-hero {
+  background:
+    radial-gradient(46% 52% at 82% 18%, rgba(219, 0, 15, 0.16), transparent 72%),
+    radial-gradient(38% 46% at 15% 32%, rgba(21, 11, 82, 0.45), transparent 72%),
+    #0B0711;
+}
+
+@media (max-width: 1023px) {
+  .ab-hero .split {
+    grid-template-columns: 1fr;
+  }
+}

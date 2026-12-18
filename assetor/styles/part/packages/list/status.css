@@ -1,0 +1,46 @@
+/* Packages List Status: strip status direktori & badge channel */
+.hero-spec-strip {
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border-line);
+  border-bottom: 1px solid var(--border-line);
+  padding-block: 0.55rem;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.hero-spec-strip::after {
+  content: attr(data-sys);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero .hero-chip::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--red-600);
+  flex-shrink: 0;
+}
+
+.card-index-pill {
+  position: absolute;
+  top: 1.25rem;
+  inset-inline-end: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--red-900);
+  background: rgba(219, 0, 15, 0.08);
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  line-height: 1.2;
+}
+
+:root[data-theme="dark"] .card-index-pill {
+  background: rgba(219, 0, 15, 0.2);
+  color: #FFFFFF;
+}

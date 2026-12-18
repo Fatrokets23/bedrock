@@ -1,0 +1,28 @@
+/* Packages Page Maintainer: daftar developer dan maintainer GitHub */
+/* People & Comments (Forum & Info) */
+
+.person {
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: transform 0.18s var(--ease-out), opacity 0.18s var(--ease-out);
+}
+
+.person:hover {
+  background: var(--surface-card);
+  border-color: var(--border-card);
+  transform: translateX(3px);
+}
+
+.person img {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid var(--border-card);
+}
+
+.person-name { display: block; font-size: 15px; font-weight: 600; color: var(--text-primary); }
+
+.person-follow { display: block; font-size: 13px; color: var(--text-muted); }

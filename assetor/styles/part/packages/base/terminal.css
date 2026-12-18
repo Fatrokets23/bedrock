@@ -1,0 +1,64 @@
+/* Packages Terminal: kartu simulasi CLI packer sync & install beserta statistik dock */
+.terminal-card {
+  border-radius: 16px;
+  border: 1px solid var(--border-card);
+  background: #0B0711;
+  color: #FFFFFF;
+  overflow: hidden;
+  font-family: var(--font-mono);
+}
+
+.term-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: #17111F;
+  border-bottom: 1px solid rgba(196, 192, 212, 0.16);
+}
+
+.term-dots {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.term-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 9999px;
+}
+
+.term-dot--red { background: #DB000F; }
+.term-dot--yellow { background: #F59E0B; }
+.term-dot--green { background: #10B981; }
+
+.term-title {
+  font-size: 0.75rem;
+  color: #C4C0D4;
+}
+
+.term-body {
+  padding: 1.25rem 1rem;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+}
+
+.term-cmd { color: #FFFFFF; font-weight: 700; }
+.term-out { color: #C4C0D4; }
+.term-ok { color: #34D399; }
+
+.term-dock {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: #120D19;
+  border-top: 1px solid rgba(196, 192, 212, 0.16);
+  font-size: 0.72rem;
+  color: #C4C0D4;
+}
+
+.term-dock strong {
+  color: #FFFFFF;
+}

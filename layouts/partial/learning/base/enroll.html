@@ -1,0 +1,27 @@
+<!-- Learning Enroll: form reservasi kursi bootcamp -->
+<link rel="stylesheet" href="/assets/styles/part/learning/base/enroll.css">
+<div id="register-bootcamp" class="lr-reg-box grid grid-cols-1 md:grid-cols-reg gap-7 mt-7 p-6 border rounded-3xl">
+            <div class="registration-box__info">
+              <p class="eyebrow">BOOTCAMP REGISTRATION</p>
+              <h3>Reserve Your Cohort Seat</h3>
+              <p class="text-sm leading-relaxed text-heading m-0">Fill out the registration form beside to secure your seat in an available batch. Confirmation and lab access will be sent to your registered email within 24 hours.</p>
+            </div>
+            <form class="grid gap-4 m-0" action="/learns/bootcamp/register" method="post">
+              <div><label class="flex flex-col gap-1.5 m-0 font-mono text-2xs font-bold tracking-wide uppercase text-heading" for="bc-name">
+                <span>Full Name</span><br>
+                <input class="lr-input" id="bc-name" name="name" type="text" autocomplete="name" placeholder="Full name as shown on certificate" required>
+              </label></div>
+              <div><label class="flex flex-col gap-1.5 m-0 font-mono text-2xs font-bold tracking-wide uppercase text-heading" for="bc-email">
+                <span>Email Address</span><br>
+                <input class="lr-input" id="bc-email" name="email" type="email" autocomplete="email" placeholder="you@domain.org" required>
+              </label></div>
+              <div><label class="flex flex-col gap-1.5 m-0 font-mono text-2xs font-bold tracking-wide uppercase text-heading" for="bc-program">
+                <span>Select Bootcamp Batch</span><br>
+                <select class="lr-input" id="bc-program" name="program" required>
+                  <option value="sysadmin-b04">Radova System Administrator Bootcamp (Batch #04)</option>
+                  <option value="dam-b02">Digital Repository & Archive Infrastructure (Batch #02)</option>
+                </select>
+              </label></div>
+              <button type="submit" class="button mt-1.5 w-full">Submit Bootcamp Application</button>
+            </form>
+          </div>

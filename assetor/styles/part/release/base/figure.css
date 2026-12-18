@@ -1,0 +1,83 @@
+/* Featured Chapter (Kiri): ilustrasi peta chapter, baris koordinat, dan badge LTS (reused oleh release/page) */
+.rel-figure {
+  position: relative;
+  min-width: 0;
+  min-height: 14rem;
+  border-block-end: 1px solid var(--border-line);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (min-width: 576px) {
+  .rel-figure {
+    min-height: 20rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .rel-figure {
+    min-height: 26.875rem;
+    border-block-end: 0;
+    border-inline-end: 1px solid var(--border-line);
+  }
+}
+
+.rel-figure__mark {
+  position: absolute;
+  top: 1.25rem;
+  inset-inline-end: 1.25rem;
+  writing-mode: vertical-rl;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  color: var(--red-600);
+  opacity: 0.14;
+  user-select: none;
+}
+
+.rel-figure__canvas {
+  flex: 1 1 0%;
+  padding: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rel-figure__svg {
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  display: block;
+}
+
+.rel-draw-stroke {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: rel-draw 0.8s ease-out forwards;
+}
+
+@keyframes rel-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.rel-figure__dock {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  background: var(--surface-dock);
+  border-block-start: 1px solid var(--border-line);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-heading);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.rel-figure__code {
+  color: var(--text-heading);
+}

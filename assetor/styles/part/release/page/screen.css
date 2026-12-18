@@ -1,0 +1,138 @@
+/* Desktop Wallpaper: pratinjau wallpaper utama ukuran penuh, palet warna, dan tombol unduh */
+.rel-screen__wrap {
+  padding: 0.75rem;
+  padding-block-end: 0.5rem;
+}
+
+@media (min-width: 576px) {
+  .rel-screen__wrap {
+    padding: 1rem;
+    padding-block-end: 0.75rem;
+  }
+}
+
+.rel-screen__frame {
+  max-width: 56rem;
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-line);
+  background-color: var(--surface-subtle);
+}
+
+.rel-screen__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rel-screen__dock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.85rem 1.75rem;
+  background: var(--surface-dock);
+  border-block-start: 1px solid var(--border-line);
+  font-size: 13px;
+  color: var(--text-heading);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.rel-screen__title {
+  color: var(--text-heading);
+}
+
+.rel-screen__tools,
+.rel-screen__swatches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.swatch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-card);
+  background-color: var(--surface-card);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-heading);
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.swatch:hover {
+  border-color: var(--red-600);
+}
+
+.swatch-dot {
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-card);
+}
+
+/* Chapter palette swatch dots */
+.swatch-dot[data-swatch="#2B1B1E"] { background-color: #2B1B1E; }
+.swatch-dot[data-swatch="#7C2D12"] { background-color: #7C2D12; }
+.swatch-dot[data-swatch="#F8F2F0"] { background-color: #F8F2F0; }
+.swatch-dot[data-swatch="#DC2626"] { background-color: #DC2626; }
+.swatch-dot[data-swatch="#0F2347"] { background-color: #0F2347; }
+.swatch-dot[data-swatch="#3B6E9C"] { background-color: #3B6E9C; }
+.swatch-dot[data-swatch="#E8F1F8"] { background-color: #E8F1F8; }
+.swatch-dot[data-swatch="#C8102E"] { background-color: #C8102E; }
+.swatch-dot[data-swatch="#0F4C5C"] { background-color: #0F4C5C; }
+.swatch-dot[data-swatch="#2A9D8F"] { background-color: #2A9D8F; }
+.swatch-dot[data-swatch="#EBF7F8"] { background-color: #EBF7F8; }
+.swatch-dot[data-swatch="#E63946"] { background-color: #E63946; }
+.swatch-dot[data-swatch="#2F3E35"] { background-color: #2F3E35; }
+.swatch-dot[data-swatch="#6B8074"] { background-color: #6B8074; }
+.swatch-dot[data-swatch="#F3F5F2"] { background-color: #F3F5F2; }
+.swatch-dot[data-swatch="#A80D1E"] { background-color: #A80D1E; }
+.swatch-dot[data-swatch="#1B2A4A"] { background-color: #1B2A4A; }
+.swatch-dot[data-swatch="#475569"] { background-color: #475569; }
+.swatch-dot[data-swatch="#F4F3FA"] { background-color: #F4F3FA; }
+
+.rel-screen__tools .btn-navy {
+  display: inline-block;
+  width: auto;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-card);
+  background-color: var(--surface-card);
+  color: var(--text-heading);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: normal;
+  border-radius: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.rel-screen__tools .rel-btn-ghost.is-ghost:hover {
+  border-color: var(--red-600);
+  color: var(--red-600);
+  background-color: var(--surface-subtle);
+}
+
+:root[data-theme="dark"] .rel-screen__tools .btn-navy {
+  background-color: #17111F;
+  border-color: rgba(196, 192, 212, 0.28);
+  color: var(--white);
+}
+
+:root[data-theme="dark"] .rel-screen__tools .btn-navy:hover {
+  background-color: var(--red-600);
+  border-color: var(--red-600);
+  color: var(--white);
+}

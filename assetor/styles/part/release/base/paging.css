@@ -1,0 +1,81 @@
+/* Chapter Pagination: rentang item (CH.01-04 DARI 05) dan tombol navigasi halaman (←, 01, 02, →) */
+.rel-paging {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  background: var(--surface-dock);
+  border-block-start: 1px solid var(--border-line);
+  font-size: 13px;
+  color: var(--text-heading);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.rel-paging__range {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.rel-paging__btns {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.rel-paging__btns .btn-navy {
+  display: inline-block;
+  width: auto;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background-color: var(--red-900);
+  border: 1px solid transparent;
+  color: var(--lavender);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: normal;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.rel-paging__btns .btn-navy:hover {
+  background-color: rgba(14, 3, 71, 0.05);
+  color: var(--red-900);
+}
+
+.rel-paging__btns .btn-navy.active {
+  background-color: var(--red-900);
+  color: var(--white);
+}
+
+.rel-paging__btns .btn-navy:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.rel-paging__btns .rel-btn-ghost.is-ghost {
+  background-color: var(--surface-card);
+  color: var(--text-heading);
+  border-color: var(--border-card);
+}
+
+.rel-paging__btns .rel-btn-ghost.is-ghost:hover {
+  border-color: var(--red-600);
+  color: var(--red-600);
+  background-color: var(--surface-subtle);
+}
+
+:root[data-theme="dark"] .rel-paging__btns .btn-navy {
+  background-color: #17111F;
+  border-color: rgba(196, 192, 212, 0.28);
+  color: var(--white);
+}
+
+:root[data-theme="dark"] .rel-paging__btns .btn-navy:hover,
+:root[data-theme="dark"] .rel-paging__btns .btn-navy.active {
+  background-color: var(--red-600);
+  border-color: var(--red-600);
+  color: var(--white);
+}

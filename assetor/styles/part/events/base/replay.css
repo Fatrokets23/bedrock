@@ -1,0 +1,11 @@
+/* Past Events: section arsip sesi lampau dan tombol tautan rekaman/materi */
+.archive-section {
+  padding-block: 1.5rem 3rem;
+  border-top: 1px solid var(--border-line);
+}
+
+.empty-notice {
+  margin: 0 0 1.25rem;
+  color: var(--text-muted);
+  max-width: 64ch;
+}

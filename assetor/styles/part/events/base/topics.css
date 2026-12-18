@@ -1,0 +1,39 @@
+/* Popular Topics: kumpulan chip kata kunci Linux & sistem */
+.eb-pills-section {
+  padding-block: 1.5rem 2rem;
+}
+
+.eb-sub-heading {
+  margin: 0 0 1rem;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--text-heading);
+}
+
+.eb-pill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.eb-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-card);
+  background: var(--surface-card);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.eb-chip:hover {
+  border-color: var(--red-600);
+  color: var(--red-600);
+  background: rgba(219, 0, 15, 0.06);
+}

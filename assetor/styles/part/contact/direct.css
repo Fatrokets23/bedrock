@@ -1,0 +1,60 @@
+/* Contact Direct: daftar kanal langsung (Email, Matrix, Development, Location) */
+.swiss-ledger {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 2px solid var(--red-900);
+  border-bottom: 1px solid var(--border-line);
+}
+
+.ledger-item {
+  padding: 1.75rem 1.5rem 1.75rem 0;
+  position: relative;
+}
+
+.ledger-item::before {
+  content: attr(data-index);
+  font: 700 12px / 1.2 var(--font-mono);
+  color: var(--red-600);
+  display: block;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.05em;
+}
+
+.ledger-item h3 {
+  font-size: 1.25rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.ledger-item p {
+  margin: 0;
+  text-align: start;
+}
+
+[dir="rtl"] .ledger-item p {
+  text-align: right;
+}
+
+:root[data-theme="dark"] .swiss-ledger,
+:root[data-theme="dark"] .ledger-item {
+  border-color: rgba(196, 192, 212, 0.18);
+}
+
+@media (max-width: 41.99rem) {
+  .ledger-item:not(:first-child) {
+    border-top: 1px solid var(--border-line);
+  }
+}
+
+@media (min-width: 42rem) {
+  .swiss-ledger {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ledger-item:nth-child(2n) {
+    border-inline-start: 1px solid var(--border-line);
+    padding-inline: 1.75rem 0;
+  }
+  .ledger-item:nth-child(n + 3) {
+    border-top: 1px solid var(--border-line);
+  }
+}

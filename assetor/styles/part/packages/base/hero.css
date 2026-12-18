@@ -1,0 +1,26 @@
+/* Packages Hero: spec strip, judul Radova Packer, lead, dan tombol Download All / Latest */
+.pkg-hero-left .hero-lead {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0 0 2rem;
+  max-width: 58ch;
+}
+
+.pkg-hero-left .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pkg-hero-left .btn-outline {
+  border-color: var(--border-card);
+  color: var(--text-heading);
+  background: transparent;
+}
+
+.pkg-hero-left .btn-outline:hover {
+  border-color: var(--red-600);
+  color: var(--red-600);
+}

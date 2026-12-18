@@ -1,0 +1,78 @@
+/* About Vision: judul Vision & Mission dan pernyataan visi (span .w untuk animasi scroll) */
+.ab-section {
+  padding-block: clamp(4.5rem, 10vw, 8rem);
+  border-top: 1px solid var(--border-line);
+}
+
+.ab-section:first-child {
+  border-top: 0;
+}
+
+.ab-section h2 {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  max-width: 18ch;
+}
+
+.ab-section h2 span {
+  color: var(--text-accent);
+}
+
+.eyebrow,
+.ab-section :is(h1, h2).eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font: 700 0.8125rem / 1 var(--font-mono);
+  color: var(--text-heading);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  max-width: none;
+  margin: 0 0 1.25rem;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-accent);
+}
+
+.vm-grid {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.vm-side {
+  position: sticky;
+  top: 112px;
+}
+
+.vm-label {
+  font: 900 clamp(1.25rem, 2vw, 1.5rem) / 1 var(--font-heading);
+  color: var(--red-600);
+}
+
+.vm-vision {
+  font: 900 clamp(2rem, 5.2vw, 4.5rem) / 1.08 var(--font-heading);
+  letter-spacing: -0.035em;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.vm-vision em {
+  font-style: normal;
+  color: var(--red-600);
+  white-space: nowrap;
+}
+
+@media (max-width: 1023px) {
+  .vm-grid {
+    grid-template-columns: 1fr;
+  }
+  .vm-side {
+    position: static;
+  }
+}

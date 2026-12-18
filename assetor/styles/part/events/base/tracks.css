@@ -1,0 +1,78 @@
+/* Technical Tracks: carousel 4 kartu topik utama (Kernel & eBPF, Packaging, Storage, Security) */
+.eb-destinations {
+  padding-block: 2.5rem 1.5rem;
+}
+
+.eb-dest-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 1.25rem;
+}
+
+.eb-dest-arrows {
+  display: inline-flex;
+  gap: 0.5rem;
+}
+
+.eb-arrow-dot {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-card);
+  color: var(--text-muted);
+}
+
+.eb-dest-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .eb-dest-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .eb-dest-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.eb-dest-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-card);
+  text-decoration: none;
+}
+
+.eb-dest-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.eb-dest-card__title {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 2rem 1rem 1rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(11, 7, 17, 0.85) 100%);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 900;
+}
+END_HTML
+
+# 2. events/base/topics
+cat << 'END_HTML' > "$DST_HTML/events/base/topics.html"

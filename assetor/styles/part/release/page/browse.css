@@ -1,0 +1,58 @@
+/* Navigasi Bawah Chapter: kartu Previous Chapter dan Next Chapter */
+.rel-browse {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  border: 1px solid var(--border-card);
+  border-radius: 10px;
+  background-color: var(--surface-card);
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .rel-browse {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.rel-browse__card {
+  display: block;
+  min-width: 0;
+  padding: 1rem 1.25rem;
+  border-block-end: 1px solid var(--border-line);
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.rel-browse__card:last-child {
+  border-block-end: 0;
+}
+
+@media (min-width: 1024px) {
+  .rel-browse__card {
+    border-block-end: 0;
+    border-inline-end: 1px solid var(--border-line);
+  }
+  .rel-browse__card:last-child {
+    border-inline-end: 0;
+  }
+}
+
+.rel-browse__card:hover {
+  background-color: var(--surface-subtle);
+}
+
+.rel-disabled.disabled {
+  opacity: 0.62;
+  pointer-events: none;
+}
+
+.rel-browse__label {
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.rel-browse__title,
+.rel-browse__desc {
+  margin: 0;
+}

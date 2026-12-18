@@ -1,0 +1,68 @@
+/* Packages Page Left Sidebar: navigasi wiki desktop dan mobile */
+/* 6. Wiki 3-Zone Documentation Layout (aligned with radova-wiki single page) */
+.docs-shell {
+  width: 100%;
+  padding-block: 0.5rem 2.5rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.docs-nav { display: none; }
+
+.docs-nav-group h2 {
+  font: 700 11px/1.2 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 0.55rem;
+  padding-inline-start: 0.65rem;
+}
+
+.docs-nav-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  gap: 2px;
+}
+
+.docs-nav-list a {
+  display: flex;
+  align-items: center;
+  padding: 0.48rem 0.65rem;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.docs-nav-list a:hover { background: var(--surface-subtle); color: var(--text-primary); }
+
+.docs-nav-list a[aria-current="page"] { background: rgba(219, 0, 15, 0.08); color: var(--red-900); font-weight: 700; }
+
+:root[data-theme="dark"] .docs-nav-list a[aria-current="page"] { background: rgba(255, 107, 116, 0.14); color: #FF6B74; }
+
+.docs-mobile-nav {
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  padding: 0.75rem 1rem;
+}
+
+.docs-mobile-nav summary {
+  font: 700 13px/1.4 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.docs-mobile-nav summary::after { content: "+"; font-size: 16px; color: var(--red-600); }
+
+.docs-mobile-nav[open] summary::after { content: "\2212"; }
+
+.docs-mobile-nav .docs-nav-list { margin-top: 0.75rem; padding-top: 0.65rem; border-top: 1px solid var(--border-line); }

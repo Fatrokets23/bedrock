@@ -1,0 +1,85 @@
+/* Event Header: bar kembali, badge, judul, ringkasan, dan fakta kunci event */
+.single-header {
+  margin-block-end: 2.5rem;
+  padding-block-end: 2rem;
+  border-bottom: 1px solid var(--border-line);
+}
+
+.single-back-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-block-end: 1.25rem;
+}
+
+.back-link {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--red-600);
+}
+
+.post-row-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.single-header .badge {
+  padding: 0.25rem 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: var(--navy-900);
+  color: var(--white);
+}
+
+.single-header .badge-open {
+  background: var(--red-600);
+}
+
+.single-lead {
+  margin: 0.75rem 0 1.5rem;
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  max-width: 64ch;
+}
+
+.single-facts {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  background: var(--surface-subtle);
+}
+
+@media (min-width: 768px) {
+  .single-facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.single-fact dt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.single-fact dd {
+  margin: 0.25rem 0 0;
+  font-weight: 700;
+  color: var(--text-heading);
+}

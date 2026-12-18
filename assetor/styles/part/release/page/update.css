@@ -1,0 +1,164 @@
+/* Monthly Updates: daftar rilis bulanan, tombol Download ISO, dan toggle catatan perubahan */
+.rel-updates {
+  border-block-start: 1px solid var(--border-line);
+  margin-block-end: 1.25rem;
+}
+
+.rel-update-row {
+  display: flex;
+  flex-direction: column;
+  padding-block: 0.75rem;
+  border-block-end: 1px solid var(--border-line);
+  gap: 0.625rem;
+}
+
+.rel-monthly-top {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.rel-monthly-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .rel-monthly-top {
+    grid-template-columns: 180px 1fr;
+  }
+  .rel-monthly-actions {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .rel-monthly-top {
+    grid-template-columns: 200px 1fr auto;
+    gap: 1.5rem;
+  }
+  .rel-monthly-actions {
+    grid-column: auto;
+  }
+}
+
+.rel-update-row__head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rel-update-row__tag {
+  font-family: var(--font-mono);
+  color: var(--text-heading);
+}
+
+.rel-update-row__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(219, 0, 15, 0.25);
+  background: rgba(219, 0, 15, 0.04);
+  color: var(--text-heading);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.rel-update-row__badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--red-600);
+  flex-shrink: 0;
+}
+
+:root[data-theme="dark"] .rel-update-row__badge {
+  background-color: rgba(219, 0, 15, 0.14);
+  border-color: rgba(219, 0, 15, 0.45);
+  color: var(--white);
+}
+
+.rel-update-row__meta {
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.rel-update-row__desc {
+  margin: 0;
+  color: var(--text-heading);
+}
+
+.rel-monthly-actions .btn-navy {
+  display: inline-block;
+  width: auto;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background-color: var(--red-900);
+  border: 1px solid transparent;
+  color: var(--lavender);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: normal;
+  border-radius: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.rel-monthly-actions .btn-navy.active {
+  background-color: var(--red-900);
+  color: var(--white);
+}
+
+.rel-monthly-actions .rel-btn-ghost.is-ghost {
+  background-color: var(--surface-card);
+  color: var(--text-heading);
+  border-color: var(--border-card);
+}
+
+.rel-monthly-actions .rel-btn-ghost.is-ghost:hover {
+  border-color: var(--red-600);
+  color: var(--red-600);
+  background-color: var(--surface-subtle);
+}
+
+:root[data-theme="dark"] .rel-monthly-actions .btn-navy {
+  background-color: #17111F;
+  border-color: rgba(196, 192, 212, 0.28);
+  color: var(--white);
+}
+
+:root[data-theme="dark"] .rel-monthly-actions .btn-navy:hover,
+:root[data-theme="dark"] .rel-monthly-actions .btn-navy.active {
+  background-color: var(--red-600);
+  border-color: var(--red-600);
+  color: var(--white);
+}
+
+.rel-update-row__details {
+  margin-block-start: 0.5rem;
+}
+
+.rel-update-row__summary {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.rel-update-row__list {
+  padding-inline-start: 1rem;
+  list-style: disc;
+}
+
+.rel-update-row__list li::marker {
+  color: var(--red-600);
+}

@@ -1,0 +1,103 @@
+/* Packages List Listed: grid 4 kartu kategori repositori utama */
+/* 3. Featured 2x2 Cards & Category CSS SVG Icons */
+.featured-grid {
+  grid-template-columns: 1fr;
+}
+
+.featured-card {
+  position: relative;
+  background: var(--surface-card);
+  border: 1.5px solid var(--border-card);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s var(--ease-out), opacity 0.2s var(--ease-out);
+}
+
+.featured-card:hover { transform: translateY(-2px); }
+
+.featured-body {
+  padding: 1.5rem 1.5rem 1.25rem;
+  gap: 1.1rem;
+  flex: 1;
+}
+
+.pkg-logo,
+.pkg-logo-lg {
+  display: block;
+  flex-shrink: 0;
+  background-image: url("/assets/icons/packages/pkg-core.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.pkg-logo-lg { width: 56px; height: 56px; border-radius: 8px; }
+
+.featured-info {
+  min-width: 0;
+  flex: 1;
+  padding-inline-end: 2.25rem;
+}
+
+.featured-info h3 {
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--text-heading);
+  margin-bottom: 0.35rem;
+  overflow-wrap: anywhere;
+}
+
+.featured-info p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+  line-height: 1.55;
+}
+
+.linux-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  background: #EFF6FF;
+  color: #1D4ED8;
+  border: 1px solid rgba(29, 78, 216, 0.22);
+}
+
+:root[data-theme="dark"] .linux-badge {
+  background: rgba(59, 130, 246, 0.16);
+  color: #93C5FD;
+  border-color: rgba(147, 197, 253, 0.28);
+}
+
+.card-dock {
+  background: var(--surface-dock);
+  padding: 0.85rem 1.5rem;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--navy-900);
+}
+
+:root[data-theme="dark"] .card-dock { color: #E4E2EE; }
+
+.dock-meta { gap: 1.1rem; }
+
+.dock-meta strong { color: var(--red-900); font-weight: 700; }
+
+:root[data-theme="dark"] .dock-meta strong { color: #FFFFFF; }
+
+/*radova-packers-hover-sync*/
+:is(.featured-card, .pkg-card, .wiki-card, .wiki-card--group):hover {
+  transform: translateY(-2px);
+  border-color: rgba(219, 0, 15, 0.45);
+  box-shadow: 0 10px 24px rgba(14, 3, 71, 0.08);
+}
+
+:root[data-theme="dark"] :is(.featured-card, .pkg-card, .wiki-card, .wiki-card--group):hover {
+  border-color: rgba(255, 107, 116, 0.55);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
