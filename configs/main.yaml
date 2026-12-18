@@ -1,0 +1,10 @@
+baseURL: https://radova.org
+languageCode: id
+title: Radova Linux
+enableRobotsTXT: true
+defaultContentLanguage: id
+
+params:
+  author: Radova Linux Development team
+  copyright: © 2026 yuros.org · Released under the MIT License
+  description: Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan.
