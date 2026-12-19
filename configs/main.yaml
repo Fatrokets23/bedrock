@@ -20,7 +20,7 @@ languages:
     weight: 3
     locale: ar
     direction: rtl
-    label: Arabic
+    label: العربية
     title: Linux Radova 
     
 

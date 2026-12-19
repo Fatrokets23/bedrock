@@ -1,0 +1,5 @@
+
+{{- with resources.Get "script/auxile/defe.css" -}}
+   {{ $style := . | css.Build }}
+  <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{- end -}}

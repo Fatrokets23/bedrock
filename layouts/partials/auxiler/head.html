@@ -1,6 +1,15 @@
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('radova-theme')||'light'}catch(_){document.documentElement.dataset.theme='light'}</script>
 
-{{- with resources.Get "styles/base/head/head.css" -}}
+{{- with resources.Get "script/auxile/head.css" -}}
    {{ $style := . | css.Build }}
   <link rel="stylesheet" href="{{ $style.RelPermalink }}">
 {{- end -}}
+
+
+{{- with resources.Get "script/auxile/head.scss" -}}
+	{{ $opts := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+	{{ $style := . | css.Sass $opts }}
+	<style>{{ $style.Content | safeCSS }}</style>
+{{- end -}}
+
+
