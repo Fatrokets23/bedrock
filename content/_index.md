@@ -18,6 +18,90 @@ heros:
     peel: Ready to Rock
     desc: Radova Linux is engineered for libraries, archives, museums, and institutional repositories — combining zero-trust security with -to-use information management out of the box.
 lead_1:
+    lead_bold: No Single Blueprint
+    lead_base: Fits Every Need
+    head: Step Into The Journey
+    iter: "02"
+    foot: SYS // INIT 5
+rail_1:
+  items:
+    - type: "Desktop"
+      name: "IKARIA"
+      lead: "Daily Personal Used"
+      icon: "ph-desktop"
+      desc:
+        - "Access the world’s most popular open source apps and toolchains. Get innovation at your fingertips in a familiar environment."
+      path:
+        - name: "Explore"
+          link: "/download/desktop"
+        - name: "Download"
+          link: "/download/desktop"
+      apps:
+        - name: "GitKraken"
+          src: "apps/gitkraken.png"
+        - name: "Visual Studio Code"
+          src: "apps/vscode.png"
+    - type: "Desktop"
+      name: "COMODO"
+      lead: "Security Audit and Petesting Framework"
+      icon: "ph-desktop"
+      desc:
+        - "Use the same OS from development to deployment with minimal attack surface."
+      path:
+        - name: "Explore"
+          link: "/core"
+        - name: "Download"
+          link: "/download/desktop"
+
+    - type: "Server"
+      name: "SUMATERA"
+      lead: "Galery Archive Library and Museum Automation"
+      icon: "ph-hard-drives"
+      desc:
+        - "Deploy workloads quickly, efficiently, and at scale."
+        - "Get the best open source and commercial workloads built in, including PostgreSQL, Ceph, and Kubernetes."
+      path:
+        - name: "Explore"
+          link: "/server"
+        - name: "Download Client"
+          link: "/download/desktop"
+        - name: "Download Server"
+          link: "/download/desktop"
+
+    - type: "Desktop"
+      name: "OKINAWA"
+      lead: "Small Business Automation"
+      icon: "ph-hard-drives"
+      desc:
+        - "Pre-configured images for major cloud vendors with hardened base layers."
+      path:
+        - name: "Explore"
+          link: "/cloud/public-cloud"
+        - name: "Download Client"
+          link: "/download/desktop"
+        - name: "Download Server"
+          link: "/download/desktop"
+
+    - type: "Desktop"
+      name: "NICORIA"
+      lead: "Tell Us Your Need"
+      icon: "ph-table"
+      desc:
+        - "Use the same OS from development to deployment with minimal attack surface."
+      path:
+        - name: "Idea Registration"
+          link: "/core"
+
+    - type: "Desktop"
+      name: "NICOYA"
+      lead: "Tell Us Your Need"
+      icon: "ph-table"
+      desc:
+        - "Use the same OS from development to deployment with minimal attack surface."
+      path:
+        - name: "Idea Registration"
+          link: "/core"
+lead_2:
     lead_bold: Four Core Pillars Built
     lead_base: Into One Linux system
     head: DONT REPEAT YOURSELF
@@ -67,11 +151,7 @@ feat_2:
           icon: ph-hard-drives
           stat: false
           desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
-lead_2:
-    lead_bold: Today Must Better
-    lead_base: Than Tomorrow
-    head: Going Faster Is Not Enough
-    iter: "04"
-    foot: STATUS // NULL
+
+    
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---

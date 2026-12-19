@@ -15,10 +15,12 @@
 {{- define "main" -}}
     
   {{- partial "modul/section/heroes.html" .  -}}
+  {{- partial "model/upfront/chapter.html" . -}}
+  {{- partial "model/upfront/raileds.html" . -}}
   {{- partial "model/upfront/leader.html" .  -}}
   {{- partial "model/upfront/diciple.html" . -}}
   {{- partial "model/upfront/feature.html" . -}}
-  {{- partial "model/upfront/jargons.html" . -}}
+
 
 {{- end -}}
 
@@ -30,5 +32,14 @@
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
+
+    {{- with resources.Get "script/model/upfront/defe.js" -}}
+        {{- $jsx := . -}}
+        {{- if hugo.IsProduction -}}
+        {{- $jsx = . | minify | fingerprint -}}
+        {{- end -}}
+        <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+    {{- end -}}
+
 
 {{- end -}}

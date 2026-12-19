@@ -1,0 +1,71 @@
+{{- with .Params.rail_1 -}}
+  {{- $page := $ -}}
+  {{- $items := .items | default (slice) -}}
+  {{- $count := len $items -}}
+  {{- $lastIdx := sub $count 1 -}}
+
+    <section class="raileds py-12" aria-labelledby="rail-heading">
+        <div class="wrap">
+
+            {{- if gt $count 0 -}}{{- range $i, $item := $items -}}{{- $hasTrack := lt $i $lastIdx -}}
+            <div class="row">
+                <hr class="rule-muted hide-desktop">
+                
+                <div class="title">
+                    <h3>{{ $item.name }}</h3>
+                    <p>Chapter</p>
+                </div>
+
+                <div class="track-col hide-mobile" aria-hidden="true">
+                    <span class="ring">
+                        {{- $icon := "ph-desktop" -}}
+                        {{- if .icon -}}{{- $icon = .icon -}}{{- end -}}
+                        <i class="ph {{ $icon }} text-3xl" aria-hidden="true"></i>
+                    </span>
+                    {{- if $hasTrack -}}
+                    <span class="line">
+                        <span class="fill" style="transform: scaleY(0);"></span>
+                    </span>
+                    {{- end -}}
+                </div>
+
+                <div class="body">
+                    {{- with $item.lead -}}<h4>{{ . }}</h4>{{- end -}}
+
+                    {{- range $item.desc -}}
+                        <p>{{ . }}</p>
+                    {{- end -}}
+
+                    {{- with $item.path -}}{{ range . }}
+                        <div class="inline-flex mr-6">
+                            <a class="cta" href="{{ .link | relLangURL }}">
+                                {{ .name }}
+                                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    {{- end -}}{{- end -}}
+
+                    {{- with $item.apps -}}
+                    <p class="apps">
+                        {{- range . -}}
+                        {{- $src := strings.TrimPrefix "/" .src -}}
+                        {{- $appImg := $page.Resources.Get $src | default (resources.Get $src) -}}
+                        {{- if $appImg -}}
+                            <img
+                            src="{{ $appImg.RelPermalink }}"
+                            alt="{{ .name }}"
+                            title="{{ .name }}"
+                            width="32"
+                            height="32"
+                            loading="lazy"
+                            decoding="async">
+                        {{- end -}}
+                        {{- end -}}
+                    </p>
+                    {{- end -}}
+                </div>
+            </div>
+            {{- end -}}{{- end -}}
+        </div>
+    </section>
+{{- end -}}
