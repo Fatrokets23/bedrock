@@ -45,8 +45,6 @@ $font-sizes: (
 	"5xl": (3rem, 1),
 );
 
-// Format fw-00 s.d. fw-90 (kelipatan 10 -> nilai CSS 100 s.d. 900)
-// Catatan: 00 dipetakan ke 100 agar tetap valid di CSS (font-weight tidak punya 0)
 $font-weights: (
 	"100": 100,
 	"200": 200,
@@ -59,7 +57,7 @@ $font-weights: (
 	"900": 900,
 );
 
-// Border 
+// Border Radius
 $radius: (
 	"null": 0px,
 	"sm": 0.125rem,
@@ -94,8 +92,10 @@ $shadows: (
 
 // 3. Mixin Generator Utility (tanpa color)
 @mixin generate-utilities($prefix: null, $bp-size: null) {
-
-	$sel-prefix: if($prefix == null, "", "#{$prefix}\\:");
+	$sel-prefix: "";
+	@if $prefix != null {
+		$sel-prefix: "#{$prefix}\\:";
+	}
 
 	// Container (hindari max-width: 0px pada xs)
 	.#{$sel-prefix}container {
@@ -140,7 +140,6 @@ $shadows: (
 
 	// Grid Columns (1 - 12)
 	@for $i from 1 through 12 {
-		
 		.#{$sel-prefix}grid-cols-#{$i} {
 			grid-template-columns: repeat(#{$i}, minmax(0, 1fr));
 		}
@@ -183,7 +182,7 @@ $shadows: (
 		}
 	}
 
-	// Font Weight (fw-00 .. fw-90)
+	// Font Weight
 	@each $key, $val in $font-weights {
 		.#{$sel-prefix}fw-#{$key} {
 			font-weight: $val;
@@ -195,9 +194,9 @@ $shadows: (
 	.#{$sel-prefix}text-ac { text-align: center; }
 	.#{$sel-prefix}text-ar { text-align: right; }
 
-	// Border 
+	// Border Radius
 	@each $key, $val in $radius {
-		.#{$sel-prefix}round-#{$key} { border-: $val; }
+		.#{$sel-prefix}round-#{$key} { border-radius: $val; }
 	}
 
 	// Box Shadow

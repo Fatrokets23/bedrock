@@ -1,8 +1,7 @@
 ---
 title: "Origins of the Operating System Idea"
 location: "Padang"
-date: "2009"
-description: >
+description:
   Starting from a casual conversation with an Information Systems college friend
   during the rain in Padang about the desire to build their own operating system,
   Null began experimenting with Linux.

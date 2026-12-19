@@ -1,18 +1,14 @@
-<script></script>
-
-
-
 
 {{- with resources.Get "script/auxile/head.scss" -}}
-	{{ $opts := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
-	{{ $style := . | css.Sass $opts }}
-	<style>{{ $style.Content | safeCSS }}</style>
+	{{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+	{{ $css := . | css.Sass $opt }}
+	<style id="core-css-critical">{{ $css.Content | safeCSS }}</style>
 {{- end -}}
 
 {{- with resources.Get "script/auxile/head.js" -}}
-	{{- $js := . -}}
+	{{- $jsx := . -}}
 	{{- if hugo.IsProduction -}}
-		{{- $js = . | minify -}}
+		{{- $jsx = . | minify -}}
 	{{- end -}}
-	<script>{{ $js.Content | safeJS }}</script>
+	<script id="core-jsx-critical">{{ $jsx.Content | safeJS }}</script>
 {{- end -}}

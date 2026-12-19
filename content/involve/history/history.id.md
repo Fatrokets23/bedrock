@@ -1,8 +1,7 @@
 ---
 title: "Awal Mula Ide Sistem Operasi"
 location: "Padang"
-date: "2009"
-description: >
+description:
   Berawal dari obrolan bersama teman kuliah jurusan Sistem Informasi saat hujan
   di Padang mengenai keinginan membuat sistem operasi sendiri, Null mulai
   mencoba menggunakan Linux.
