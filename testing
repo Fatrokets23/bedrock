@@ -1,0 +1,14 @@
+#!/bin/bash
+
+
+if [[ $1 == "-b" ]];then
+    export HUGO_ASSETDIR="assetor"
+    export HUGO_STATICDIR="storage" 
+    hugo --config configs/main.yaml -d publish
+fi
+
+if [[ $1 == "-s" ]];then
+    export HUGO_ASSETDIR="assetor"
+    export HUGO_STATICDIR="storage" 
+    hugo server --config configs/main.yaml -d publish -D
+fi
