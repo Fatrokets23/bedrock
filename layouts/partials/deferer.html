@@ -12,7 +12,9 @@
 {{ end }}
 
 
-{{- with resources.Get "script/auxile/htmx.js" -}}
+
+
+{{- with resources.Get "script/auxile/htmx.min.js" -}}
     {{- $htx := . -}}
     {{- if hugo.IsProduction -}}
       {{- $htx = . | minify | fingerprint -}}
