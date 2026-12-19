@@ -3,11 +3,11 @@
 		{{- with resources.Get "image/shared/logo-64.webp" -}}
 			<img src="{{ .RelPermalink  }}" alt="Radova Logo" width="32" height="32" decoding="async">
 		{{- end -}}
-		<span class="brand-name md:text-sm fw-700 uppercase">RADOVA</span>
+		<h1 class="brand-name md:text-sm fw-700 uppercase">RADOVA</h1>
 	</a>
-	<div id="primary-nav" class="header-menu flex items-center justify-between gap-6">
+	<div id="primary-nav" class="header-menu flex items-center justify-center gap-6">
 		{{- $currentPage := . -}}{{- with site.Menus.main -}}
-		<nav aria-label="Main Navigation">
+		<nav class="inline-flex justify-center" aria-label="Main Navigation">
 			<ul class="nav-list flex items-center gap-6">
 			{{- range . -}}
 				{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
@@ -20,20 +20,20 @@
 			</ul>
 		</nav>
 		{{- end -}}
-		<div class="dropdown navbar rel">
-			<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
-			<div class="menu-arrow" aria-hidden="true"></div>
-			{{- $currentPage := . -}}{{- with site.Menus.drop -}}
-			<div class="dropdown-content">
-				{{- range . -}}
-					{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
-					<a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
-						{{ .Pre }}{{ .Name }}{{ .Post }}
-					</a>
-				{{- end -}}
-			</div>
+	</div>
+	<div class="dropdown navbar rel">
+		<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+		<div class="menu-arrow" aria-hidden="true"></div>
+		{{- $currentPage := . -}}{{- with site.Menus.drop -}}
+		<div class="dropdown-content">
+			{{- range . -}}
+				{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
+				<a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
+					{{ .Pre }}{{ .Name }}{{ .Post }}
+				</a>
 			{{- end -}}
 		</div>
+		{{- end -}}
 	</div>
 
 	<button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
