@@ -1,52 +1,40 @@
 /* ponytail: zero width/padding/margin/display yang sudah ada di core_2.scss */
 .site-footer {
     padding-inline: var(--section-gaps);
-    box-sizing: border-box;
     background-color: var(--red-950);
-    color: var(--surface-800);
+
+	.footer-grid {
+		border-bottom: 1px solid rgb(255 255 255 / 0.14);
+	}
+
+	.footer-heading, .brand-name, .footer-top, .footer-links a {
+		color: var(--text-constra-900);
+	}
+
+	.footer-links a:hover,
+	.footer-links a:focus-visible {
+		color: var(--text-constra-900);
+		text-decoration: underline;
+		text-underline-offset: 4px;
+	}
+
+	.brand-name,
+	.footer-top {
+		letter-spacing: 0.05em;
+	}
+
+	.footer-top {
+		border: 1px solid var(--surface-600);
+		border-radius: 24px;
+	}
+
+	.footer-top:hover,
+	.footer-top:focus-visible {
+		border-color: var(--red-600);
+		background-color: color-mix(in srgb, var(--red-600) 18%, transparent);
+	}
 }
 
 :root[data-theme="dark"] .site-footer {
 	background: linear-gradient(var(--surface-800) 0%, var(--surface-900) 100%);
-}
-
-.footer-grid {
-	border-bottom: 1px solid rgb(255 255 255 / 0.14);
-}
-
-.footer-heading,
-.brand-name,
-.footer-top {
-	color: var(--white);
-}
-
-
-.footer-links a {
-	font-family: var(--font-body);
-	color: inherit;
-}
-
-.footer-links a:hover,
-.footer-links a:focus-visible {
-	color: var(--white);
-	text-decoration: underline;
-	text-underline-offset: 4px;
-}
-
-.brand-name,
-.footer-top {
-	letter-spacing: 0.05em;
-}
-
-.footer-top {
-	border: 1px solid var(--surface-600);
-	white-space: nowrap;
-	border-radius: 24px;
-
-}
-
-.footer-top:hover,
-.footer-top:focus-visible {
-  border-color: var(--red-600);
-  background-color: color-mix(in srgb, var(--red-600) 18%, transparent);
 }

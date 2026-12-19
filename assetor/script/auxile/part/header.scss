@@ -51,13 +51,16 @@ header {
     text-decoration-color: #ff6b74;
 }
 
+header .peel {
+    border: 1px solid var(--border-line);
+}
 
 /* Styling tombol ikon */
 .theme-mode-change {
     background: transparent;
     color: var(--text-primary-900);
-    border: 1px solid var(--border-line);
-    font-size: 1.25rem;
+    border: 0;
+    border-right: 1px solid var(--border-line);
     cursor: pointer;
 }
 
@@ -71,7 +74,6 @@ header {
 }
 
 /* laguage */
-
 .navi-lang {
 
     .lang-list {
@@ -79,7 +81,6 @@ header {
         inset-inline-end: 0;
         top: calc(100% + 0.5rem);
         background: var(--surface-900);
-        border: 1px solid var(--border-card);
     }
 
     .lang-menu .lang-list[hidden] {
@@ -92,12 +93,12 @@ header {
     }
 
     :root[data-theme="dark"] .lang-menu .lang-list a {
-        color: var(--white);
+        color: var(--text-primary-900);
     }
 
     .btn-lang {
+        border: 0;
         background-color: var(--surface-900);
-        border: 1.5px solid var(--border-card);
         padding: 8px 14px;
         cursor: pointer;
     }
@@ -114,8 +115,7 @@ header {
 }
 
 .chapter{
-    gap: 6px;
-    padding: 8px 16px;
+    padding: 7px 16px;
     background-color: var(--red-900);
     color: var(--text-constra-900);;
 }
