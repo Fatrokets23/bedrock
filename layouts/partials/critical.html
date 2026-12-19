@@ -1,0 +1,18 @@
+<script></script>
+
+
+
+
+{{- with resources.Get "script/auxile/head.scss" -}}
+	{{ $opts := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+	{{ $style := . | css.Sass $opts }}
+	<style>{{ $style.Content | safeCSS }}</style>
+{{- end -}}
+
+{{- with resources.Get "script/auxile/head.js" -}}
+	{{- $js := . -}}
+	{{- if hugo.IsProduction -}}
+		{{- $js = . | minify -}}
+	{{- end -}}
+	<script>{{ $js.Content | safeJS }}</script>
+{{- end -}}
