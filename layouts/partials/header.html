@@ -3,7 +3,7 @@
 		{{- with resources.Get "image/shared/logo-64.webp" -}}
 			<img src="{{ .RelPermalink  }}" alt="Radova Logo" width="32" height="32" decoding="async">
 		{{- end -}}
-		<span class="brand-name md:text-xs fw-900 uppercase">RADOVA</span>
+		<span class="brand-name md:text-sm fw-700 uppercase">RADOVA</span>
 	</a>
 	<div id="primary-nav" class="header-menu d-flex items-center justify-between gap-6">
 		{{- $currentPage := . -}}{{- with site.Menus.main -}}
@@ -21,7 +21,7 @@
 		</nav>
 		{{- end -}}
 		<div class="dropdown navbar rel">
-			<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+			<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase" aria-haspopup="true" aria-expanded="false">About</button>
 			<div class="menu-arrow" aria-hidden="true"></div>
 			{{- $currentPage := . -}}{{- with site.Menus.drop -}}
 			<div class="dropdown-content">
@@ -44,12 +44,33 @@
 		<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
 		<span class="visually-hidden">Open navigation menu</span>
 	</button>
-	<div class="lang-menu">
-		<button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0 shrink-0 font-mono fw-700 uppercase" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list"><span>EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
+	{{- if hugo.IsMultilingual }}
+	<nav class="lang-menu" aria-label="Language switcher">
+		{{- $currentPage := . }}
+		<button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list">
+			<span>{{  $currentPage.Language.Name }}</span>
+			<svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg>
+		</button>
+
 		<ul id="lang-list" class="lang-list" hidden>
-			<li><a href="{{ "id/"  }}" hreflang="id" lang="id">Bahasa Indonesia</a></li>
-			<li><a href="{{ "ar/"  }}" hreflang="ar" lang="ar">العربية</a></li>
-			<li><a href="{{ "/"  }}" hreflang="en" lang="en" aria-current="true">English</a></li>
+			{{- range hugo.Sites }}
+			{{- $lang := .Language.Name }}
+			{{- $isCurrent := eq $lang $currentPage.Language.Name }}
+			{{- $href := .Home.RelPermalink }}
+
+			{{- range $currentPage.AllTranslations }}
+				{{- if eq .Language.Name $lang }}
+				{{- $href = .RelPermalink }}
+				{{- end }}
+			{{- end }}
+
+			<li>
+				<a href="{{ $href }}" lang="{{ $lang }}" hreflang="{{ $lang }}" {{ if $isCurrent }}aria-current="page" class="active"{{ end }}>
+				{{ .Language.Label }}
+				</a>
+			</li>
+			{{- end }}
 		</ul>
-	</div>
+	</nav>
+	{{- end }}
 </header>
