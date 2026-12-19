@@ -67,6 +67,11 @@ feat_2:
           icon: ph-hard-drives
           stat: false
           desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
-    
+lead_2:
+    lead_bold: Today Must Better
+    lead_base: Than Tomorrow
+    head: Going Faster Is Not Enough
+    iter: "04"
+    foot: DEVELOPMENT // NULL
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
