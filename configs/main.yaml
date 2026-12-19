@@ -2,6 +2,7 @@ baseURL: https://radova.org
 title: Radova Linux
 enableRobotsTXT: true
 defaultContentLanguage: en
+defaultContentLanguageInSubdir: false
 
 languages:
   en:

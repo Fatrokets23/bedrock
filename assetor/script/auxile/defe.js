@@ -8,3 +8,36 @@ function change_mode() {
 
     console.log('loaded');
 }
+document.addEventListener("click", (event) => {
+  const toggle = event.target.closest("#lang-toggle");
+  const list = document.getElementById("lang-list");
+
+  if (toggle && list) {
+    const nextOpen = list.hidden;
+    list.hidden = !nextOpen;
+    toggle.setAttribute("aria-expanded", String(nextOpen));
+    return;
+  }
+
+  if (list && !list.hidden && !event.target.closest(".lang-menu")) {
+    list.hidden = true;
+    document.getElementById("lang-toggle")?.setAttribute("aria-expanded", "false");
+  }
+});
+
+document.addEventListener("htmx:afterSwap", (event) => {
+  const xhr = event.detail?.xhr;
+  if (!xhr || !xhr.responseText) return;
+
+  const doc = new DOMParser().parseFromString(xhr.responseText, "text/html");
+  const lang = doc.documentElement.getAttribute("lang");
+  const dir = doc.documentElement.getAttribute("dir");
+
+  if (lang) document.documentElement.lang = lang;
+  if (dir) document.documentElement.dir = dir;
+
+  const list = document.getElementById("lang-list");
+  const toggle = document.getElementById("lang-toggle");
+  if (list) list.hidden = true;
+  if (toggle) toggle.setAttribute("aria-expanded", "false");
+});

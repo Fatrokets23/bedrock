@@ -1,0 +1,14 @@
+<div class="dropdown navbar rel">
+    <button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+    <div class="menu-arrow" aria-hidden="true"></div>
+    {{- $currentPage := . -}}{{- with site.Menus.drop -}}
+    <div class="dropdown-content">
+        {{- range . -}}
+            {{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
+            <a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
+                {{ .Pre }}{{ .Name }}{{ .Post }}
+            </a>
+        {{- end -}}
+    </div>
+    {{- end -}}
+</div>

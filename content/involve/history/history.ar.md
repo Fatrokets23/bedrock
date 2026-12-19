@@ -17,5 +17,4 @@ documentation:
   video:
     src: ""
     type: "video/mp4"
-...
-
+---

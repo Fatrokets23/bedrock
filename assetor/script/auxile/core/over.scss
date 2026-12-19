@@ -7,6 +7,14 @@ a {
 
 /* ---- typhography ---- */
 
+.uppercase {
+    text-transform: uppercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
 .ff-head {
     font-family: var(--font-heading);
 }

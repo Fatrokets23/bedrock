@@ -1,80 +1,16 @@
 <header class="site-header flex md:items-center md:justify-between md:w-full m-0 gap-6 z-50 w-full">
-	<a class="brand-lockup inline-flex md:items-center gap-3 m-0 p-0" href="{{ "/"  }}">
+
+	<a class="brand-lockup inline-flex md:items-center gap-3 m-0 p-0" href="{{ site.BaseURL  }}">
 		{{- with resources.Get "image/shared/logo-64.webp" -}}
 			<img src="{{ .RelPermalink  }}" alt="Radova Logo" width="32" height="32" decoding="async">
 		{{- end -}}
 		<h1 class="brand-name md:text-sm fw-700 uppercase">RADOVA</h1>
 	</a>
-	<div id="primary-nav" class="header-menu flex items-center justify-center gap-6">
-		{{- $currentPage := . -}}{{- with site.Menus.main -}}
-		<nav class="inline-flex justify-center" aria-label="Main Navigation">
-			<ul class="nav-list flex items-center gap-6">
-			{{- range . -}}
-				{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
-				<li>
-					<a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
-						{{ .Pre }}{{ .Name }}{{ .Post }}
-					</a>
-				</li>
-			{{- end -}}
-			</ul>
-		</nav>
-		{{- end -}}
-	</div>
 
-	<button type="button" class="theme-mode-change inline-flex items-center justify-center round-all p-1" hx-on:click="change_mode()" aria-label="Change Theme Mode">
-		<i class="ph ph-moon icon-dark"></i>
-		<i class="ph ph-sun icon-light"></i>
-  	</button>
+	{{- partial "modul/header/headnav.html" . -}}
+	{{- partial "modul/header/darker.html" .  -}}
+	{{- partial "modul/header/langua.html" .  -}}
+	{{- partial "modul/header/chapter.html" .  -}}
 
-	
-	<button type="button" class="nav-toggle flex-col items-center justify-center m-0 p-0" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
-		<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
-		<span class="visually-hidden">Open navigation menu</span>
-	</button>
 
-	{{- if hugo.IsMultilingual }}
-	<nav class="lang-menu" aria-label="Language switcher">
-		{{- $currentPage := . }}
-		<button type="button" id="lang-toggle" class="btn-lang d-inline-flex items-center justify-center m-0" aria-label="EN: choose language" aria-expanded="false" aria-controls="lang-list">
-			<span>{{  $currentPage.Language.Name }}</span>
-			<svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg>
-		</button>
-
-		<ul id="lang-list" class="lang-list" hidden>
-			{{- range hugo.Sites }}
-			{{- $lang := .Language.Name }}
-			{{- $isCurrent := eq $lang $currentPage.Language.Name }}
-			{{- $href := .Home.RelPermalink }}
-
-			{{- range $currentPage.AllTranslations }}
-				{{- if eq .Language.Name $lang }}
-				{{- $href = .RelPermalink }}
-				{{- end }}
-			{{- end }}
-
-			<li>
-				<a href="{{ $href }}" lang="{{ $lang }}" hreflang="{{ $lang }}" {{ if $isCurrent }}aria-current="page" class="active"{{ end }}>
-				{{ .Language.Label }}
-				</a>
-			</li>
-			{{- end }}
-		</ul>
-	</nav>
-	{{- end }}
-
-	<div class="dropdown navbar rel">
-		<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
-		<div class="menu-arrow" aria-hidden="true"></div>
-		{{- $currentPage := . -}}{{- with site.Menus.drop -}}
-		<div class="dropdown-content">
-			{{- range . -}}
-				{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
-				<a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
-					{{ .Pre }}{{ .Name }}{{ .Post }}
-				</a>
-			{{- end -}}
-		</div>
-		{{- end -}}
-	</div>
 </header>

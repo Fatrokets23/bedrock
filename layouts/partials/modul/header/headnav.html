@@ -1,0 +1,16 @@
+<div id="primary-nav" class="header-menu flex items-center justify-center gap-6">
+    {{- $currentPage := . -}}{{- with site.Menus.main -}}
+    <nav class="inline-flex justify-center" aria-label="Main Navigation">
+        <ul class="nav-list flex items-center gap-6">
+        {{- range . -}}
+            {{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
+            <li>
+                <a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
+                    {{ .Pre }}{{ .Name }}{{ .Post }}
+                </a>
+            </li>
+        {{- end -}}
+        </ul>
+    </nav>
+    {{- end -}}
+</div>
