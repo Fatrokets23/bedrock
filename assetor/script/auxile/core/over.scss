@@ -1,0 +1,21 @@
+/* ---- reset.css ---- */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* ---- typhography ---- */
+
+.ff-head {
+    font-family: var(--font-heading);
+}
+
+.ff-body {
+    font-family: var(--font-body);
+}
+
+.ff-mono {
+    font-family: var(--font-mono);
+}
+
