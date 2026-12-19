@@ -1,8 +1,28 @@
 baseURL: https://radova.org
-languageCode: id
 title: Radova Linux
 enableRobotsTXT: true
-defaultContentLanguage: id
+defaultContentLanguage: en
+
+languages:
+  en:
+    weight: 1
+    locale: en
+    direction: ltr
+    label: English
+    title: Radova Linux
+  id:
+    weight: 2
+    locale: id
+    direction: ltr
+    label: Bahasa Indonesia
+    title: Linux Radova 
+  ar:
+    weight: 3
+    locale: ar
+    direction: rtl
+    label: Arabic
+    title: Linux Radova 
+    
 
 params:
   author: Radova Linux Development team

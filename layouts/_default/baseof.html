@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang | default "en" }}" data-theme="light">
+<head>
+  {{- partial "auxiler/meta.html" . -}}
+  {{- partial "auxiler/head.html" . -}}
+  {{- block "inline" . -}}{{- end -}}
+</head>
+<body {{ block "data" . }}{{- end -}}>
+  {{- partial "header.html" . -}}
+  {{- block "main" . -}}{{- end -}}
+  {{- partial "footers.html" . -}}
+  {{ block "defers" . }}{{ end }}
+</body>
+</html>

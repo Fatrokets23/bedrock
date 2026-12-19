@@ -1,5 +1,14 @@
-<!-- 404: tampilan halaman tidak ditemukan dan tautan kembali -->
-<link rel="stylesheet" href="/assetor/styles/part/home/404.css">
+{{- define "title" -}}{{ .Title }}{{ end -}}
+
+{{- define "inline" -}}
+<!-- 404: tampilan halaman tidak ditemukan dan tautan kembali
+ /assetor/styles/part/home/404.css -->
+{{- end -}}
+
+{{- define "data" }} data-page="index" {{ end -}}
+
+{{- define "main" -}}
+
 <main id="main" tabindex="-1">
     <section class="hero rel" aria-labelledby="err-title">
       <p class="hero-chip d-inline-flex items-center fw-700 m-0">Under Construction</p>
@@ -10,3 +19,9 @@
       </p>
     </section>
   </main>
+{{- end -}}
+
+{{- define "defers" -}}
+
+{{- end -}}
+

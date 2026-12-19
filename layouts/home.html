@@ -1,0 +1,26 @@
+{{- define "title" -}}{{ .Title }}{{ end -}}
+
+{{- define "inline" -}}
+
+    {{ with resources.Get "styles/main.css" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
+
+{{- end -}}
+
+{{- define "data" }} data-page="index" {{ end -}}
+
+{{- define "main" -}}
+    
+  {{- partial "upfront/hero.html" . -}}
+
+{{- end -}}
+
+
+{{- define "defers" -}}
+
+    {{- with resources.Get "styles/part/upfront/load.css" -}}
+        {{- $style := . | css.Build -}}
+        <link rel="stylesheet" href="{{  $style.RelPermalink }}">
+    {{- end -}}
+{{- end -}}

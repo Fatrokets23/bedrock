@@ -1,1 +1,3 @@
+publish/
 testing
+.hugo_build.lock

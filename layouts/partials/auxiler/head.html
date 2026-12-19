@@ -1,0 +1,6 @@
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('radova-theme')||'light'}catch(_){document.documentElement.dataset.theme='light'}</script>
+
+{{- with resources.Get "styles/base/head/head.css" -}}
+   {{ $style := . | css.Build }}
+  <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{- end -}}

@@ -6,6 +6,7 @@
   padding-top: clamp(1rem, 2vw, 1.75rem);
   padding-bottom: clamp(3.5rem, 7vw, 5.5rem);
   border-bottom: 1px solid var(--border-line);
+  padding-inline: max(var(--pad-x, 1rem), calc((100% - var(--container-max, 1200px)) / 2));
 }
 
 .hero-spec-strip {

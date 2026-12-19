@@ -1,0 +1,13 @@
+@import "hero.css";
+@import "module.css";
+@import "pillars.css";
+@import "powers.css";
+@import "quotes.css";
+@import "simple.css";
+@import "stacks.css";
+
+main section {
+	width: 100%;
+	padding-inline: max(var(--pad-x, 1rem), calc((100% - var(--container-max, 1200px)) / 2));
+	box-sizing: border-box;
+}
