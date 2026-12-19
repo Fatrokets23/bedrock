@@ -1,46 +1,46 @@
-<footer class="site-footer w-full">
-	<div class="footer-grid d-grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-10 pb-11 border-b-white-12">
-		<nav class="footer-col d-block" aria-label="Learn About Radova">
-			<h2 class="footer-heading font-heading fw-700 text-white">Learn About Radova</h2>
-			<ul class="footer-links d-flex flex-col m-0 p-0">
-				<li><a class="no-underline" href="https://devel.radova.org/about/">About</a></li>
-				<li><a class="no-underline" href="https://devel.radova.org/about/history">History</a></li>
-				<li><a class="no-underline" href="https://devel.radova.org/latest/">Latest</a></li>
-				<li><a class="no-underline" href="https://devel.radova.org/events/">Events</a></li>
+<footer class="site-footer w-full py-8">
+	<div class="footer-grid grid sm:grid-cols-2 lg:grid-cols-4 lg:gap-12 lg:py-6">
+		<nav class="flex flex-col sm:gap-4 lg:gap-4" aria-label="Learn About Radova">
+			<h2 class="footer-heading ff-head fw-700 text-sm sm:gap-2 lg:gap-2">Learn About Radova</h2>
+			<ul class="footer-links flex flex-col sm:gap-2">
+				<li><a class="text-sm" href="https://devel.radova.org/about/">About</a></li>
+				<li><a class="text-sm" href="https://devel.radova.org/about/history">History</a></li>
+				<li><a class="text-sm" href="https://devel.radova.org/latest/">Latest</a></li>
+				<li><a class="text-sm" href="https://devel.radova.org/events/">Events</a></li>
 			</ul>
 		</nav>
-		<nav class="footer-col d-block" aria-label="Resources">
-			<h2 class="footer-heading font-heading fw-700 text-white">Resources</h2>
-			<ul class="footer-links d-flex flex-col m-0 p-0">
-				<li><a class="no-underline" href="https://devel.radova.org/packages/">Packages</a></li>
-				<li><a class="no-underline" target="_blank" rel="noopener noreferrer" href="{{ .Site.Params.wikiURL }}">Wiki</a></li>
-				<li><a class="no-underline" href="https://devel.radova.org/learns/">Learning</a></li>
-				<li><a class="no-underline" href="{{ .Site.Params.defaultISO }}">Download ISO</a></li>
+		<nav class="flex flex-col sm:gap-4 lg:gap-4" aria-label="Resources">
+			<h2 class="footer-heading ff-head fw-700 text-sm">Resources</h2>
+			<ul class="footer-links flex flex-col sm:gap-3 lg:gap-3">
+				<li><a class="text-sm" href="https://devel.radova.org/packages/">Packages</a></li>
+				<li><a class="text-sm" target="_blank" rel="noopener noreferrer" href="{{ .Site.Params.wikiURL }}">Wiki</a></li>
+				<li><a class="text-sm" href="https://devel.radova.org/learns/">Learning</a></li>
+				<li><a class="text-sm" href="{{ .Site.Params.defaultISO }}">Download ISO</a></li>
 			</ul>
 		</nav>
-		<nav class="footer-col d-block" aria-label="Release Chapters">
-			<h2 class="footer-heading font-heading fw-700 text-white">Release Chapters</h2>
-			<ul class="footer-links d-flex flex-col m-0 p-0">
-				<li><a class="no-underline" href="{{ "/"  }}">Chapter index</a></li>
-				<li><a class="no-underline" href="{{ "chapter/honshu/"  }}">Honshu</a></li>
+		<nav class="flex flex-col sm:gap-4 lg:gap-10" aria-label="Release Chapters">
+			<h2 class="footer-heading ff-head fw-700 text-sm">Release Chapters</h2>
+			<ul class="footer-links flex flex-col sm:gap-3">
+				<li><a class="text-sm" href="{{ "/" }}">Chapter index</a></li>
+				<li><a class="text-sm" href="{{ "chapter/honshu/" }}">Honshu</a></li>
 			</ul>
 		</nav>
-		<nav class="footer-col d-block" aria-label="Help & Specs">
-			<h2 class="footer-heading font-heading fw-700 text-white">Help &amp; Specs</h2>
-			<ul class="footer-links d-flex flex-col m-0 p-0">
-				<li><a class="no-underline" href="https://devel.radova.org/about/contact">Contact</a></li>
-				<li><a class="no-underline" href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
+		<nav class="flex flex-col sm:gap-4 lg:gap-10" aria-label="Help & Specs">
+			<h2 class="footer-heading ff-head fw-700 text-sm">Help &amp; Specs</h2>
+			<ul class="footer-links flex flex-col sm:gap-3">
+				<li><a class="text-sm" href="https://devel.radova.org/about/contact">Contact</a></li>
+				<li><a class="text-sm" href="https://devel.radova.org/latest/security/">Security Advisories</a></li>
 			</ul>
 		</nav>
 	</div>
-	<div class="footer-bottom d-flex flex-col items-start">
-		<div class="footer-brand-bar d-flex flex-wrap items-center">
-		<span class="brand-lockup brand-lockup-light d-inline-flex items-center no-underline">
-			<img src="{{ "https://assets.radova.org/media/logo-white-64.webp"  }}" alt="" width="28" height="28" loading="lazy" decoding="async">
-			<span class="brand-name font-heading fw-900 uppercase">RADOVA</span>
-		</span>
-		<p class="footer-copy m-0">{{ .Site.Params.copyright }}</p>
+	<div class="flex flex-col md:flex-row items-start md:items-center md:justify-between sm:gap-4 py-6">
+		<div class="flex flex-wrap items-center sm:gap-4">
+			<span class="inline-flex items-center gap-2">
+				<img src="{{ "https://assets.radova.org/media/logo-white-64.webp" }}" alt="" width="28" height="28" loading="lazy" decoding="async">
+				<span class="brand-name ff-head fw-900 text-sm">RADOVA</span>
+			</span>
+			<p class="ff-body text-xs">{{ .Site.Params.copyright }}</p>
 		</div>
-		<a class="footer-top font-mono fw-700 uppercase no-underline" href="#main">Back to top ↑</a>
+		<a class="footer-top inline-flex items-center px-4 py-2 ff-mono fw-700 text-xs round-all" href="#main">Back to top</a>
 	</div>
 </footer>
