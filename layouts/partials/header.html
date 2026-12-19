@@ -1,14 +1,14 @@
-<header class="site-header d-flex md:items-center md:justify-between md:w-full m-0 gap-6 z-50 w-full">
-	<a class="brand-lockup d-inline-flex md:items-center gap-3 m-0 p-0" href="{{ "/"  }}">
+<header class="site-header flex md:items-center md:justify-between md:w-full m-0 gap-6 z-50 w-full">
+	<a class="brand-lockup inline-flex md:items-center gap-3 m-0 p-0" href="{{ "/"  }}">
 		{{- with resources.Get "image/shared/logo-64.webp" -}}
 			<img src="{{ .RelPermalink  }}" alt="Radova Logo" width="32" height="32" decoding="async">
 		{{- end -}}
-		<span class="brand-name md:text-sm fw-700 uppercase">RADOVA</span>
+		<span class="brand-name md:text-xs fw-900 uppercase">RADOVA</span>
 	</a>
-	<div id="primary-nav" class="header-menu d-flex items-center justify-between gap-6">
+	<div id="primary-nav" class="header-menu flex items-center justify-between gap-6">
 		{{- $currentPage := . -}}{{- with site.Menus.main -}}
 		<nav aria-label="Main Navigation">
-			<ul class="nav-list d-flex items-center gap-6">
+			<ul class="nav-list flex items-center gap-6">
 			{{- range . -}}
 				{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
 				<li>
@@ -21,7 +21,7 @@
 		</nav>
 		{{- end -}}
 		<div class="dropdown navbar rel">
-			<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase" aria-haspopup="true" aria-expanded="false">About</button>
+			<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
 			<div class="menu-arrow" aria-hidden="true"></div>
 			{{- $currentPage := . -}}{{- with site.Menus.drop -}}
 			<div class="dropdown-content">

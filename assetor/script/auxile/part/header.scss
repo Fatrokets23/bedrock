@@ -8,26 +8,21 @@
     padding-inline: max(16px, calc((100% - var(--container-max, 1200px)) / 2));
 }
 
-.site-header a {
-    text-decoration: none;
-}
-
 .brand-lockup {
     flex-shrink: 0;
 }
 
 
 .brand-name {
-    line-height: 1.2;
     letter-spacing: 0.02em;
-    color: var(--navy-900);
+    color: var(--text-primary-900);
     font-family: var(--font-heading);
 }
 
 
 :root[data-theme="dark"] .brand-name,
 :root[data-theme="dark"] .nav-list a {
-    color: var(--white);
+    color: var(--text-primary-900);
 }
 
 
