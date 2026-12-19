@@ -13,8 +13,7 @@ status: [draft]
 ---
 
 # Radova Linux Hadirkan Lumora-Shell, Antarmuka Desktop Kustom Berbasis Noctalia
-
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image.png" />
+![thumbnail](image.png)
 
 JAKARTA – Distribusi sistem operasi berbasis Linux, Radova Linux, resmi memperkenalkan identitas antarmuka pengguna (desktop shell) bernama Lumora-Shell. Dalam pengembangannya, tim Radova Linux memilih menggunakan Noctalia sebagai fondasi utama yang kemudian dikustomisasi secara menyeluruh agar selaras dengan kebutuhan spesifik para penggunanya.
 Pemilihan Noctalia sebagai basis sistem didasari oleh fleksibilitas dan performanya yang ringan. Namun, alih-alih menyajikannya dalam bentuk standar, tim pengembang merombak berbagai elemen antarmuka dan melakukan rebranding penuh menjadi Lumora-Shell untuk memberikan pengalaman penggunaan yang lebih personal, modern, dan terintegrasi.

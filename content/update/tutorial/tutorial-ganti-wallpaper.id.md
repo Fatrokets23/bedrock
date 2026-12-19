@@ -23,7 +23,8 @@ Mengubah latar belakang desktop adalah salah satu cara termudah untuk mempersona
 ### 1. Buka Desktop dan Akses Panel Atas
 Setelah selesai menginstal dan masuk ke sistem **Radova OS**, pastikan Anda sudah berada di tampilan utama desktop atau layar beranda (*home screen*). Arahkan kursor mouse ke bagian panel atas (*sidebar*), lalu lakukan **klik kanan** pada area kosong di panel tersebut untuk memunculkan menu opsi yang tersedia.
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-1.png" />
+![thumbnail](image-wallpaper-1.png)
+
 
 Setelah menu opsi muncul dari panel atas, cari dan klik pilihan **Settings** (atau ikon pengaturan) untuk membuka jendela konfigurasi sistem.
 
@@ -34,14 +35,16 @@ Setelah jendela pengaturan terbuka, pastikan tampilan layar Anda sudah sesuai de
 
 > **Sebelum melanjutkan:** Pastikan Anda sudah menyiapkan atau menyimpan gambar yang ingin dijadikan wallpaper di dalam folder lokal **Pictures**, **Images**, atau **Wallpaper** agar file-nya mudah ditemukan saat dipilih.
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-1.png" />
+![thumbnail](image-wallpaper-1.png)
+
 
 ---
 
 ### 3. Pilih Gambar atau Wallpaper yang Diinginkan
 Setelah masuk ke menu tampilan **User** seperti yang terlihat pada gambar di bawah ini, telusuri galeri wallpaper yang tersedia atau pilih opsi untuk mengambil gambar dari folder lokal Anda. Klik foto atau gambar yang ingin dijadikan latar belakang, dan Noctalia akan menerapkannya sebagai wallpaper desktop Radova OS Anda.
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-2.png" />
+![thumbnail](image-wallpaper-2.png)
+
 
 ---
 
@@ -50,11 +53,13 @@ Setelah memilih gambar wallpaper, Anda dapat menyesuaikan bagaimana gambar terse
 
 Untuk mengaturnya, perhatikan menu *dropdown* yang terletak di bagian kanan panel pengaturan tepat di samping pengaturan mode tema (**Dark**, **Light**, dan **Auto**). Klik menu tersebut dan pilih mode posisi atau skala gambar yang paling sesuai agar wallpaper tampil rapi tanpa terpotong atau terlihat meregang.
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-3.png" />
+![thumbnail](image-wallpaper-3.png)
+
 
 Sebagai referensi, berikut ini adalah contoh tampilan wallpaper saat diatur pada posisi **Center**:
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-4.png" />
+![thumbnail](image-wallpaper-4.png)
+
 
 ---
 
@@ -63,15 +68,18 @@ Selain menggunakan gambar atau foto, **Noctalia** di **Radova OS** juga menyedia
 
 Langkah awalnya masih sama pastikan Anda sudah berada di dalam menu pengaturan **User** Setelah itu, perhatikan bagian atas panel pengaturan dan klik **ikon pensil, tinta, atau palet warna** (seperti yang ditunjukkan pada gambar di bawah ini) untuk beralih ke mode pemilihan warna:
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-5.png" />
+![thumbnail](image-wallpaper-5.png)
+
 
 Setelah diklik, panel pemilih warna (*color picker*) akan muncul di layar. Anda dapat langsung memilih atau menyesuaikan warna apa pun yang Anda sukai untuk tampilan desktop Radova OS yang lebih bersih dan minimalis. Berikut adalah tampilan panel palet warnanya:
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-6.png" />
+![thumbnail](image-wallpaper-6.png)
+
 
 Dan berikut ini adalah contoh tampilan desktop saat menggunakan wallpaper berwarna solid:
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-wallpaper-7.png" />
+![thumbnail](image-wallpaper-7.png)
+
 
 ---
 

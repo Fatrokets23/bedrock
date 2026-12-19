@@ -17,7 +17,8 @@ status: "draft"
 **Penulis:** Dimas yoga irtanto
 **Tanggal:** 11 Desember 2026
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-luks.png" />
+![thumbnail](image-luks.png)
+
 
 *Foto: luks2, elcomaoft blog*
 

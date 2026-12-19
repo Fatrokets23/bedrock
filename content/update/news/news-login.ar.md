@@ -17,7 +17,8 @@ status: "draft"
 **الكاتب:**   Dimas yoga irtanto ,  Muhammad Suyuthi Alkautsar
 **التاريخ:** 11 ديسمبر 2026
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-login.png" />
+![thumbnail](image-login.png)
+
 
 *صورة: شاشة تسجيل الدخول في «رادوفا لينكس»*
 

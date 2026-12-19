@@ -17,7 +17,8 @@ status: "draft"
 **Author:** Dimas Yoga Irtanto
 **Date:** December 11, 2026
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-login.png" />
+![thumbnail](image-login.png)
+
 
 *Photo: Radova login screen featuring a customized Noctalia Greeter layout.*
 

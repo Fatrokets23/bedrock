@@ -15,7 +15,8 @@ status: draff
  
 # Radova Linux Ships Zsh with Oh My Zsh: Smarter Terminal, Strug Theme by Default
  
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-zsh.png" />
+![thumbnail](image-zsh.png)
+
 
 SOUTH TANGERANG, Dec 11 (Radova) — Radova Linux now uses Zsh as its default shell, with Oh My Zsh managing its configuration and themes. Zsh is a Unix shell and command line interpreter that translates the commands users type into actions on the system.
  
