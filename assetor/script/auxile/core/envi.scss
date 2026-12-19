@@ -30,6 +30,8 @@
         --navy-800: #150b52;
         --navy-200: #0035c6;
 
+        --white-900: #ffffff;
+
         /* ponytail: hue di luar red/navy + putih statis yang tidak ikut invert di dark mode */
         --green-500: #4ade80;
         --yellow-500: #ffbd2e;
@@ -39,7 +41,7 @@
         --surface-800: #f7f6ff;
         --surface-700: #f0effc;
         --surface-600: #f7f6ff;
-        --surface-600: rgba(255, 255, 255, 0.86);
+        --surface-500: rgba(253, 235, 235, 0.86);
 
         --text-primary-900: #0e0347;
         --text-primary-400: #5b5a78;
@@ -52,6 +54,7 @@
 
         --border-line: rgba(14, 3, 71, 0.1);
         --border-card: rgba(14, 3, 71, 0.14);
+        --border-over: rgba(219, 0, 15, 0.25);
 
         --shadow-color: rgb(0 0 0 / 0.3);
     }

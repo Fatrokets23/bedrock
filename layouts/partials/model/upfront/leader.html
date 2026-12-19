@@ -1,0 +1,19 @@
+{{- with .Params.lead_1 -}}
+<section aria-labelledby="lead-title" class="lead-one flex align-center">
+    <div class="wrap w-full py-12">
+        <div class="head flex">
+            {{- with .head -}}<span>// {{ . -}}</span>{{- end -}}
+            {{- with .iter -}}<span class="iter">({{ . }})</span>{{- end -}}
+        </div>
+        <div class="main flex py-6 gap-6">
+            <h2 class="text-hero capitalize">
+                {{- with .lead_bold -}}<span class="bold capitalize">{{- . -}}</span>{{- end -}}
+                {{- with .lead_base -}}<span class="base capitalize">{{- . -}}</span>{{- end -}}
+            </h2>
+        </div>
+        <div class="down flex">
+             {{- with .foot -}}<span class="prive text-sm uppercase m-0">{{- . -}}</span>{{- end -}}
+        </div>
+    </div>
+</section>
+{{- end -}}

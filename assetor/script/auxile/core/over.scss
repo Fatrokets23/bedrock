@@ -27,3 +27,33 @@ a {
     font-family: var(--font-mono);
 }
 
+
+.text-hero {
+    line-height: 1.05;
+    word-spacing: -0.25rem;
+    letter-spacing: -0.03em;
+    font-family: var(--font-head);
+    font-size: clamp(1.85rem, 4.8vw, 3.25rem);
+}
+
+
+.btn {
+    cursor: pointer;
+    font-weight: 600;
+    user-select: none;
+    font-size: .85rem;
+    padding: 10px 16px;
+    text-transform: capitalize;
+}
+
+.btn.btn-primary {
+    color: var(--white-900);
+    border-color: var(--red-600);
+    border: 1px var(--border-over);
+    background-color: var(--red-600);
+}
+
+.btn.btn-secondary{
+    color: var(--red-600);
+    border: 1px solid var(--red-600);
+} 

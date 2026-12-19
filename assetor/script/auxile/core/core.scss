@@ -153,12 +153,16 @@ $shadows: (
 	@each $key, $val in $spacings {
 		.#{$sel-prefix}gap-#{$key} { gap: $val; }
 		.#{$sel-prefix}p-#{$key} { padding: $val; }
+		.#{$sel-prefix}pb-#{$key} { padding-bottom: $val; }
 		.#{$sel-prefix}px-#{$key} { padding-inline: $val; }
 		.#{$sel-prefix}py-#{$key} { padding-block: $val; }
 		.#{$sel-prefix}m-#{$key} { margin: $val; }
 		.#{$sel-prefix}mx-#{$key} { margin-inline: $val; }
 		.#{$sel-prefix}my-#{$key} { margin-block: $val; }
 		.#{$sel-prefix}ml-#{$key} { margin-left: $val; }
+		.#{$sel-prefix}mr-#{$key} { margin-right: $val; }
+		.#{$sel-prefix}mt-#{$key} { margin-top: $val; }
+		.#{$sel-prefix}mb-#{$key} { margin-bottom: $val; }
 		.#{$sel-prefix}top-#{$key} { top: $val; }
 		.#{$sel-prefix}bottom-#{$key} { bottom: $val; }
 		.#{$sel-prefix}left-#{$key} { left: $val; }

@@ -1,0 +1,59 @@
+.feature{
+    border-top: 2px solid var(--red-900);
+    border-bottom: 2px solid var(--red-900);
+
+    .wrap {
+        padding-inline: var(--section-gaps);
+    }
+
+    .head, .down{
+        width: 100%;
+        font-family: var(--font-mono);
+    }
+
+    .icon {
+        color: var(--red-600);
+    }
+    
+    .base{
+        color: var(--red-900);
+    }
+
+    .iter{
+        margin-left: auto;
+    }
+
+    .prive{
+        margin-left: auto;
+    }
+
+    .chip {
+        color: var(--text-primary-400);
+        padding: 0.35rem 0.9rem;
+        background: var(--surface-600);
+        border: 1px solid var(--border-line);
+    }
+
+    .chip::before {
+        content: "";
+        width: 8px;
+        height: 8px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: var(--text-primary-400);
+    }
+
+    .chip.active{
+        color: var(--red-900);
+        background: rgba(219, 0, 15, 0.04);
+        border: 1px solid var(--border-over);
+    }
+
+    .chip.active::before{
+        background: var(--red-600);
+    }
+
+    .desc{
+        color: var(--text-primary-400);
+    }
+}

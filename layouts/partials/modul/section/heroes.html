@@ -1,0 +1,53 @@
+<section id="hero" class="hero relative py-12" aria-labelledby="hero-title">
+    <div class="grid grid-cols-2 gap-12">
+		<div class="left">
+			{{- with .Params.heros.feat -}}
+				{{- $page := $ -}}
+				<div class="hero-media">
+					{{- with .light -}}
+						{{- $light := $page.Resources.Get . | default (resources.Get .) -}}
+						{{- with $light -}}
+							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-light w-full" loading="eager" decoding="async">
+						{{- end -}}
+					{{- end -}}
+					{{- with .darks -}}
+						{{- $dark := $page.Resources.Get . | default (resources.Get .) -}}
+						{{- with $dark -}}
+							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-darks w-full" loading="eager" decoding="async">
+						{{- end -}}
+					{{- end -}}
+				</div>
+			{{- end -}}
+		</div>
+		<div class="right">
+			 <div class="strip flex items-center justify-between flex-wrap gap-2 pb-4">
+				{{- with .Params.heros.peel -}}
+					<p class="chip inline-flex items-center font-bold m-0 round-all gap-1 text-xs fw-600">{{- . -}}</p>
+				{{- end -}}
+				{{- with .Params.heros.init -}}
+					<p class="init inline-flex items-center uppercase text-xs font-bold m-0">SYS // {{- . -}}</p>
+				{{- end -}}
+			</div>
+			<h1 class="text-hero my-6 fw-600">
+				{{- with .Params.heros.lead_bold -}}<div class="fw-400 lead-bold">{{ . }}</div>{{- end -}}
+				{{- with .Params.heros.lead_base -}}<div class="fw-400 lead-base">{{ . }}</div>{{- end -}}
+			</h1>
+			{{- with .Params.heros.desc -}}<p class="desc text-lg">{{ . }}</p>{{- end -}}
+
+			<div class="hero-actions flex items-center flex-wrap m-0 gap-4">
+				{{- with .Params.heros.action_1 -}}
+				<a href="{{- with .link -}}{{- . -}}{{- end -}}" class="btn btn-lg btn-primary inline-flex items-center justify-center">
+					{{- with .name -}}<span>{{ . }}</span>{{- end -}}
+					{{- with .icon -}}<i class="ph {{ . }} ml-2 text-lg" aria-hidden="true"></i>{{- end -}}
+				</a>
+				{{- end -}}
+				{{- with .Params.heros.action_2 -}}
+				<a href="{{- with .link -}}{{- . -}}{{- end -}}" class="btn btn-lg btn-secondary inline-flex items-center justify-center">
+					{{- with .name -}}<span>{{ . }}</span>{{- end -}}
+					{{- with .icon -}}<i class="ph {{ . }} ml-2 text-lg" aria-hidden="true"></i>{{- end -}}
+				</a>
+				{{- end -}}
+			</div>
+		</div>
+    </div>
+ </section>

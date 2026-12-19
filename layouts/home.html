@@ -2,9 +2,11 @@
 
 {{- define "inline" -}}
 
-    {{ with resources.Get "styles/main.css" }}
-    <link rel="stylesheet" href="{{ .RelPermalink }}">
-    {{ end }}
+    {{- with resources.Get "script/model/upfront/head.scss" -}}
+        {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+        {{ $css := . | css.Sass $opt }}
+        <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
+    {{- end -}}
 
 {{- end -}}
 
@@ -12,15 +14,20 @@
 
 {{- define "main" -}}
     
-  {{- partial "model/upfront/section-01.html" . -}}
+  {{- partial "modul/section/heroes.html" .  -}}
+  {{- partial "model/upfront/leader.html" .  -}}
+  {{- partial "model/upfront/diciple.html" . -}}
+  {{- partial "model/upfront/feature.html" . -}}
 
 {{- end -}}
 
 
 {{- define "defers" -}}
 
-    {{- with resources.Get "styles/part/upfront/load.css" -}}
-        {{- $style := . | css.Build -}}
-        <link rel="stylesheet" href="{{  $style.RelPermalink }}">
-    {{- end -}}
+    {{- with resources.Get "script/model/upfront/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+        <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+    {{ end }}
+
 {{- end -}}
