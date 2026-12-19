@@ -1,16 +1,14 @@
-.site-header {
+header {
     top: 0;
     min-height: 58px;
     position: sticky;
     box-sizing: border-box;
-    background: var(--surface-header);
+    background: var(--surface-900);
+    padding-inline: var(--section-gaps);
     border-bottom: 1px solid var(--border-line);
-    padding-inline: max(16px, calc((100% - var(--container-max, 1200px)) / 2));
 }
 
-.brand-lockup {
-    flex-shrink: 0;
-}
+
 
 
 .brand-name {

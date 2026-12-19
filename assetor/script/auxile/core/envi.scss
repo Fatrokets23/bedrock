@@ -3,52 +3,81 @@
 @layer tokens, reset, base, layout, components, pages, utilities, overrides;
 
 @layer tokens {
+
+    :root {
+
+        // typhography
+        --font-head: "Lato", system-ui, -apple-system, sans-serif;
+        --font-body: "Roboto Variable", system-ui, -apple-system, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+        // spacing
+        --section-gaps: max(16px, calc((100% - var(--container-max, 1200px)) / 2));
+    }
     
     /* ---- tokens.css ---- */
     :root {
         color-scheme: light;
-        --font-heading: "Lato", system-ui, -apple-system, sans-serif;
-        --font-body: "Roboto Variable", system-ui, -apple-system, sans-serif;
-        --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
         --red-900: #a10000;
         --red-700: #bb080b;
         --red-600: #db000f;
         --red-500: #ff0000;
+
         --navy-950: #0b0711;
         --navy-900: #0e0347;
         --navy-800: #150b52;
-        --blue: #0035c6;
-        --lavender: #f7f6ff;
+        --navy-200: #0035c6;
+        
+
         --surface-900: #ffffff;
         --surface-800: #f7f6ff;
         --surface-700: #f0effc;
+        --surface-600: #f7f6ff;
         --surface-600: rgba(255, 255, 255, 0.86);
+
         --text-primary-900: #0e0347;
-        --text-primady-400: #5b5a78;
+        --text-primary-400: #5b5a78;
+
         --text-constra-900: #ffffff;
+
         --text-heading-900: var(--red-900);
         
-        
-        --text-accent: var(--red-600);
+        --text-accents-600: var(--red-600);
+
         --border-line: rgba(14, 3, 71, 0.1);
         --border-card: rgba(14, 3, 71, 0.14);
+
         --shadow-color: rgb(0 0 0 / 0.3);
     }
 
     :root[data-theme="dark"] {
+
         color-scheme: dark;
-        --text-primary-900: #ffffff;
-        --text-primary-800: #c4c0d4;
-        --text-constra-900: #0e0347;
+
+        --red-600: #ff6b74;
+
         --surface-900: #0b0711;
         --surface-800: #17111F;
         --surface-700: #120D19;
         --surface-600: rgba(11, 7, 17, 0.90);
-        --red-600: #ff6b74;
-        --shadow-color: rgb(0 0 0 / 0.3);
+
+        --text-primary-900: #ffffff;
+        --text-primary-800: #c4c0d4;
+
+        --text-constra-900: #0e0347;
+
+        --text-heading-900: var(--red-900);
+
+        --text-accents-600: var(--red-600);
+        
         --border-line: rgba(196, 192, 212, 0.18);
         --border-card: rgba(196, 192, 212, 0.22);
+
+        --shadow-color: rgb(0 0 0 / 0.3);
     }
+
+
     @media (min-width: 576px) {
         :root {
             --container-max: 540px;
@@ -82,8 +111,15 @@
     padding: 0;
 }
 
-
 body{
     font-size: 16px;
     font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6, a, button {
+    font-family: var(--font-head);
+}
+
+code, pre{
+    font-family: var(--font-mono);
 }

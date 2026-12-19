@@ -3,7 +3,7 @@
 		{{- with resources.Get "image/shared/logo-64.webp" -}}
 			<img src="{{ .RelPermalink  }}" alt="Radova Logo" width="32" height="32" decoding="async">
 		{{- end -}}
-		<span class="brand-name md:text-xs fw-900 uppercase">RADOVA</span>
+		<span class="brand-name md:text-sm fw-700 uppercase">RADOVA</span>
 	</a>
 	<div id="primary-nav" class="header-menu flex items-center justify-between gap-6">
 		{{- $currentPage := . -}}{{- with site.Menus.main -}}
