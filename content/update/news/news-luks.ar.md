@@ -18,7 +18,7 @@ status: "draft"
 **الكاتب:** Dimas yoga irtanto
 **التاريخ:** 11 ديسمبر 2026
 
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-luks.png" />
+![thumbnail](image-luks.png)
 
 *صورة: LUKS2، مدونة elcomaoft*
 

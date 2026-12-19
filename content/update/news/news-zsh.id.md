@@ -15,7 +15,7 @@ status: draft
  
 # Radova Linux Memakai Zsh dengan Oh My Zsh: Terminal Lebih Pintar, Tema Strug Jadi Tampilan Bawaan
  
-<img width="1920" height="1080" alt="Screenshot from 2026-12-11 18-31-26" src="image-zsh.png" />
+![thumbnail](image-zsh.png)
 
 TANGERANG SELATAN, 11 Des (Radova) — Radova Linux kini menggunakan Zsh sebagai shell bawaan, dengan Oh My Zsh untuk mengelola konfigurasi dan tema terminalnya. Zsh adalah shell Unix sekaligus *command line interpreter* yang menerjemahkan perintah dari pengguna menjadi aksi di sistem.
  
