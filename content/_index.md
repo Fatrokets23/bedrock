@@ -72,6 +72,6 @@ lead_2:
     lead_base: Than Tomorrow
     head: Going Faster Is Not Enough
     iter: "04"
-    foot: DEVELOPMENT // NULL
+    foot: STATUS // NULL
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
