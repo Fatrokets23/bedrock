@@ -19,6 +19,7 @@
     :root {
         color-scheme: light;
 
+        --red-950: #6d0000; /* ponytail: latar footer light */
         --red-900: #a10000;
         --red-700: #bb080b;
         --red-600: #db000f;
@@ -28,6 +29,11 @@
         --navy-900: #0e0347;
         --navy-800: #150b52;
         --navy-200: #0035c6;
+
+        /* ponytail: hue di luar red/navy + putih statis yang tidak ikut invert di dark mode */
+        --green-500: #4ade80;
+        --yellow-500: #ffbd2e;
+        --white: #ffffff;
         
 
         --surface-900: #ffffff;
@@ -56,6 +62,7 @@
         color-scheme: dark;
 
         --red-600: #ff6b74;
+        --navy-200: #93c5fd; /* ponytail: biru terang agar terbaca di dark mode */
 
         --surface-900: #0b0711;
         --surface-800: #17111F;
