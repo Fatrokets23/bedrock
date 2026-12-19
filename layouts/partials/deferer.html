@@ -4,6 +4,13 @@
     <link id="css-core" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 {{ end }}
 
+{{ with resources.Get "iconia/regular/style.css" }}
+  {{ $opts := dict "minify" hugo.IsProduction }}
+  {{ with . | css.Build $opts | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+  {{ end }}
+{{ end }}
+
 
 {{- with resources.Get "script/auxile/htmx.js" -}}
     {{- $htx := . -}}
