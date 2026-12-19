@@ -1,5 +1,6 @@
 
-{{- with resources.Get "script/auxile/defe.css" -}}
-   {{ $style := . | css.Build }}
-  <link rel="stylesheet" href="{{ $style.RelPermalink }}">
-{{- end -}}
+{{- with resources.Get "script/auxile/defe.scss" -}}
+    {{- $opts := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+    {{- $style := . | css.Sass $opts | resources.Fingerprint -}}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+{{ end }}

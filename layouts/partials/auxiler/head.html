@@ -6,6 +6,7 @@
 {{- end -}}
 
 
+
 {{- with resources.Get "script/auxile/head.scss" -}}
 	{{ $opts := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
 	{{ $style := . | css.Sass $opts }}

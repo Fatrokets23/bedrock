@@ -10,18 +10,92 @@ languages:
     direction: ltr
     label: English
     title: Radova Linux
+    menus:
+      main:
+        - name: Packages
+          pageRef: /packer
+          weight: 1
+        - name: Learning
+          pageRef: /course
+          weight: 2
+        - name: Events
+          pageRef: /events
+          weight: 3
+        - name: Latest
+          pageRef: /update
+          weight: 4
+      drop:
+        - name: About
+          pageRef: /involve
+          weight: 1
+        - name: History
+          pageRef: /involve/history
+          weight: 2
+        - name: contact
+          pageRef: /contact
+          weight: 3
+
   id:
     weight: 2
     locale: id
     direction: ltr
     label: Bahasa Indonesia
     title: Linux Radova 
+    menus:
+      main:
+        - name: Packages
+          pageRef: /packer
+          weight: 1
+        - name: Learning
+          pageRef: /course
+          weight: 2
+        - name: Events
+          pageRef: /events
+          weight: 3
+        - name: Latest
+          pageRef: /update
+          weight: 4
+      drop:
+        - name: About
+          pageRef: /involve
+          weight: 1
+        - name: History
+          pageRef: /involve/history
+          weight: 2
+        - name: contact
+          pageRef: /contact
+          weight: 3
+
   ar:
     weight: 3
     locale: ar
     direction: rtl
     label: العربية
     title: Linux Radova 
+    menus:
+      main:
+        - name: Packages
+          pageRef: /packer
+          weight: 1
+        - name: Learning
+          pageRef: /course
+          weight: 2
+        - name: Events
+          pageRef: /events
+          weight: 3
+        - name: Latest
+          pageRef: /update
+          weight: 4
+      drop:
+        - name: About
+          pageRef: /involve
+          weight: 1
+        - name: History
+          pageRef: /involve/history
+          weight: 2
+        - name: contact
+          pageRef: /contact
+          weight: 3
     
 
 params:
