@@ -61,7 +61,7 @@ $font-weights: (
 
 // Border 
 $radius: (
-	"none": 0px,
+	"null": 0px,
 	"sm": 0.125rem,
 	"md": 0.375rem,
 	"lg": 0.5rem,
@@ -73,7 +73,7 @@ $radius: (
 
 // Box Shadow
 $shadows: (
-	"none": none,
+	"null": none,
 	"sm": (0 1px 2px 0 var(--shadow-color)),
 	"md": (0 4px 6px -1px var(--shadow-color), 0 2px 4px -2px var(--shadow-color)),
 	"lg": (0 10px 15px -3px var(--shadow-color), 0 4px 6px -4px var(--shadow-color)),
@@ -101,7 +101,7 @@ $shadows: (
 	.#{$sel-prefix}container {
 		width: 100%;
 		@if $bp-size != null and $bp-size > 0px {
-		max-width: $bp-size;
+			max-width: $bp-size;
 		}
 	}
 
