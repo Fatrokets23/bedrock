@@ -1,0 +1,23 @@
+
+{{- with resources.Get "script/auxile/head.scss" -}}
+	{{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+	{{ $css := . | css.Sass $opt }}
+	<style id="core-css-critical">{{ $css.Content | safeCSS }}</style>
+{{- end -}}
+
+{{- with resources.Get "script/auxile/head.js" -}}
+	{{- $jsx := . -}}
+	{{- if hugo.IsProduction -}}
+		{{- $jsx = . | minify -}}
+	{{- end -}}
+	<script id="core-jsx-critical">{{ $jsx.Content | safeJS }}</script>
+{{- end -}}
+
+
+{{- with resources.Get "script/auxile/htmx.js" -}}
+    {{- $htx := . -}}
+    {{- if hugo.IsProduction -}}
+      {{- $htx = . | minify | fingerprint -}}
+    {{- end -}}
+    <script id="jsx-libs" src="{{ $htx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $htx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+{{- end -}}

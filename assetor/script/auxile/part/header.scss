@@ -25,7 +25,6 @@ header {
 }
 
 
-
 .nav-list {
     list-style: none;
 }
@@ -57,6 +56,27 @@ header {
 .navbar {
     margin-inline-start: auto;
 }
+
+
+/* Styling tombol ikon */
+.theme-mode-change {
+    background: transparent;
+    color: var(--text-primary-900);
+    border: 1px solid var(--border-line);
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+/* Logika pergantian ikon otomatis */
+[data-theme="dark"] .icon-dark {
+    display: none;
+}
+
+[data-theme="light"] .icon-light,
+:root:not([data-theme="dark"]) .icon-light {
+    display: none;
+}
+
 
 .dropdown {
     display: inline-block;

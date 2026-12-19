@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Lang | default "en" }}" data-theme="light">
 <head>
-  {{- partial "auxiler/meta.html" . -}}
-  {{- partial "auxiler/head.html" . -}}
+  {{- partial "metalite.html" . -}}
+  {{- partial "critical.html" . -}}
   {{- block "inline" . -}}{{- end -}}
 </head>
 <body {{ block "data" . }}{{- end -}}>
   {{- partial "header.html" . -}}
   {{- block "main" . -}}{{- end -}}
   {{- partial "footers.html" . -}}
+  {{- partial "deferer.html" . -}}
   {{ block "defers" . }}{{ end }}
-  {{- partial "auxiler/defe.html" . -}}
 </body>
 </html>

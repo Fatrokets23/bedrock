@@ -21,29 +21,18 @@
 		</nav>
 		{{- end -}}
 	</div>
-	<div class="dropdown navbar rel">
-		<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
-		<div class="menu-arrow" aria-hidden="true"></div>
-		{{- $currentPage := . -}}{{- with site.Menus.drop -}}
-		<div class="dropdown-content">
-			{{- range . -}}
-				{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
-				<a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
-					{{ .Pre }}{{ .Name }}{{ .Post }}
-				</a>
-			{{- end -}}
-		</div>
-		{{- end -}}
-	</div>
 
-	<button type="button" id="theme-toggle" class="btn-theme d-inline-flex items-center justify-center m-0 p-0 shrink-0" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-		<svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><span class="visually-hidden">Switch to dark mode</span>
-	</button>
+	<button type="button" class="theme-mode-change inline-flex items-center justify-center round-all p-1" hx-on:click="change_mode()" aria-label="Change Theme Mode">
+		<i class="ph ph-moon icon-dark"></i>
+		<i class="ph ph-sun icon-light"></i>
+  	</button>
 
+	
 	<button type="button" class="nav-toggle flex-col items-center justify-center m-0 p-0" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
 		<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
 		<span class="visually-hidden">Open navigation menu</span>
 	</button>
+
 	{{- if hugo.IsMultilingual }}
 	<nav class="lang-menu" aria-label="Language switcher">
 		{{- $currentPage := . }}
@@ -73,4 +62,19 @@
 		</ul>
 	</nav>
 	{{- end }}
+
+	<div class="dropdown navbar rel">
+		<button type="button" id="about-menu-btn" class="btn-navy font-mono fw-700 uppercase no-underline" aria-haspopup="true" aria-expanded="false">About</button>
+		<div class="menu-arrow" aria-hidden="true"></div>
+		{{- $currentPage := . -}}{{- with site.Menus.drop -}}
+		<div class="dropdown-content">
+			{{- range . -}}
+				{{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
+				<a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
+					{{ .Pre }}{{ .Name }}{{ .Post }}
+				</a>
+			{{- end -}}
+		</div>
+		{{- end -}}
+	</div>
 </header>

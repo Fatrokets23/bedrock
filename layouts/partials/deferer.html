@@ -1,0 +1,32 @@
+{{- with resources.Get "script/auxile/defe.scss" -}}
+    {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+    {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+    <link id="css-core" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ end }}
+
+{{ with resources.Get "iconia/regular/style.css" }}
+  {{ $opts := dict "minify" hugo.IsProduction }}
+  {{ with . | css.Build $opts | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+  {{ end }}
+{{ end }}
+
+
+
+
+{{- with resources.Get "script/auxile/htmx.min.js" -}}
+    {{- $htx := . -}}
+    {{- if hugo.IsProduction -}}
+      {{- $htx = . | minify | fingerprint -}}
+    {{- end -}}
+    <script id="jsx-libs" src="{{ $htx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $htx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+{{- end -}}
+
+
+{{- with resources.Get "script/auxile/defe.js" -}}
+    {{- $jsx := . -}}
+    {{- if hugo.IsProduction -}}
+      {{- $jsx = . | minify | fingerprint -}}
+    {{- end -}}
+    <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+{{- end -}}
