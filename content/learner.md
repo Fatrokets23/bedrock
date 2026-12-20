@@ -8,7 +8,7 @@ heros:
         darks: learner-light.png
         light: learner-light.png
     action_1:
-        name: Course
+        name: Classroom
         icon: ph-rocket-launch
         link: https://test.com
     action_2:

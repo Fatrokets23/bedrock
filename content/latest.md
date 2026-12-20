@@ -5,8 +5,8 @@ heros:
     lead_bold: Breaking Updates
     lead_base: Deep-Dive Stories
     feat:
-        darks: learner-light.png
-        light: learner-light.png
+        darks: latest-dark.png
+        light: latest-light.png
     action_1:
         name: News
         icon: ph-rocket-launch

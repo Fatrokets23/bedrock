@@ -7,11 +7,11 @@ heros:
         darks: secure-light.webp
         light: secure-light.webp
     action_1:
-        name: Update
+        name: Database
         icon: ph-rocket-launch
         link: https://test.com
     action_2:
-        name: Report
+        name: Reporting
         icon: ph-users
         link: https://test.com 
     init: init 5
