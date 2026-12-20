@@ -9,54 +9,190 @@
 {{ end }}
 
 {{ $sorted := sort $monthEvents "Date" "asc" }}
+{{ $perPage := 4 }}
+{{ $total := len $sorted }}
+{{ $totalPages := cond (gt $total 0) (int (math.Ceil (div (float $total) (float $perPage)))) 1 }}
 
-<section class="timeline" aria-label="Timeline acara bulan ini">
+<section class="timeline" aria-label="Monthly events timeline" data-per-page="{{ $perPage }}" data-page="1">
   <header class="header">
-    <h2 class="title">Agenda {{ now.Format "January 2006" }}</h2>
-    <p class="subtitle">Bootcamp (bootup) dan Workshop (worker)</p>
+    <h2 class="title">Schedule — {{ now.Format "January 2006" }}</h2>
+    <p class="subtitle">Bootcamp (bootup) and Workshop (worker) sessions scheduled for the current month.</p>
   </header>
 
-  {{ if gt (len $sorted) 0 }}
+  {{ if gt $total 0 }}
     <ol class="list">
-      {{ range $sorted }}
+      {{ range $idx, $page := $sorted }}
+        {{ $pageNum := add (div $idx $perPage) 1 }}
         {{ $isBootup := eq .Section "bootup" }}
         {{ $kind := cond $isBootup "bootup" "worker" }}
         {{ $label := cond $isBootup "Bootcamp" "Workshop" }}
+        {{ $shortDate := lower (.Date.Format "02/Jan") }}
+        {{ $detail := .Params.detail }}
+        {{ $enroll := .Params.enroll }}
+        {{ $owners := .Params.owners }}
+        {{ $mentor := .Params.mentor }}
+        {{ $require := .Params.require }}
+        {{ $isOpen := false }}
+        {{ with $enroll }}
+          {{ $isOpen = eq .stat true }}
+        {{ end }}
 
-        <li class="item" data-kind="{{ $kind }}">
-          <div class="marker" aria-hidden="true">
-            <span class="dot"></span>
+        <li class="item" data-kind="{{ $kind }}" data-page="{{ $pageNum }}" {{ if ne $pageNum 1 }}hidden{{ end }}>
+          <div class="axis">
+            <time class="date" datetime="{{ .Date.Format "2006-01-02" }}">
+              {{ $shortDate }}
+            </time>
+
+            <span class="icon" aria-hidden="true">
+              {{ if $isBootup }}
+                <i class="ph ph-graduation-cap"></i>
+              {{ else }}
+                <i class="ph ph-wrench"></i>
+              {{ end }}
+            </span>
           </div>
 
           <article class="card">
             <div class="meta">
-              <time class="date" datetime="{{ .Date.Format "2006-01-02" }}">
-                {{ .Date.Format "02 Jan 2006" }}
-              </time>
-              <span class="badge">{{ $label }}</span>
+              <div class="tags">
+                <span class="badge">{{ $label }}</span>
+                {{ with $detail.level }}
+                  <span class="chip">{{ . }}</span>
+                {{ end }}
+                {{ with $detail.label }}
+                  <span class="chip">{{ . }}</span>
+                {{ end }}
+              </div>
+
+              {{ with $enroll }}
+                <span class="status" data-open="{{ $isOpen }}">
+                  {{ if $isOpen }}Registration Open{{ else }}Registration Closed{{ end }}
+                </span>
+              {{ end }}
             </div>
 
             <h3 class="card-title">
               <a href="{{ .RelPermalink }}">{{ .Title }}</a>
             </h3>
 
-            {{ with .Summary }}
-              <p class="desc">{{ . | plainify | truncate 140 }}</p>
+            {{ with (or .Params.description .Summary) }}
+              <p class="desc">{{ . | plainify | truncate 160 }}</p>
+            {{ end }}
+
+            {{ with $detail }}
+              <dl class="specs">
+                {{ with .start }}
+                  <div class="spec">
+                    <dt><i class="ph ph-clock" aria-hidden="true"></i> Schedule</dt>
+                    <dd>
+                      {{ (time .).Format "15:04" }}
+                      {{- with $detail.close }} – {{ (time .).Format "15:04" }}{{ end }} WIB
+                    </dd>
+                  </div>
+                {{ end }}
+
+                {{ with .seats }}
+                  <div class="spec">
+                    <dt><i class="ph ph-users" aria-hidden="true"></i> Capacity</dt>
+                    <dd>{{ . }} participants</dd>
+                  </div>
+                {{ end }}
+
+                {{ with .venue }}
+                  <div class="spec">
+                    <dt><i class="ph ph-map-pin" aria-hidden="true"></i> Venue</dt>
+                    <dd>{{ .name }}</dd>
+                  </div>
+                {{ end }}
+              </dl>
+            {{ end }}
+
+            <div class="people">
+              {{ with $owners }}
+                <div class="role">
+                  <span class="role-label">Organizing Body</span>
+                  <strong class="role-name">{{ .name }}</strong>
+                  {{ with .desc }}
+                    <span class="role-note">{{ . }}</span>
+                  {{ end }}
+                </div>
+              {{ end }}
+
+              {{ with $mentor }}
+                <div class="role">
+                  <span class="role-label">Lead Mentor</span>
+                  <strong class="role-name">{{ .name }}</strong>
+                  {{ with .role }}
+                    <span class="role-note">{{ . }}</span>
+                  {{ end }}
+                </div>
+              {{ end }}
+            </div>
+
+            {{ if gt (len $require) 0 }}
+              <div class="requirements">
+                <span class="req-label">Prerequisites</span>
+                <ul class="req-list">
+                  {{ range $require }}
+                    {{ $reqName := "" }}
+                    {{ $reqIcon := "ph-check-circle" }}
+                    {{ if reflect.IsMap . }}
+                      {{ $reqName = .name }}
+                      {{ with .icon }}{{ $reqIcon = . }}{{ end }}
+                    {{ else }}
+                      {{ $reqName = . }}
+                    {{ end }}
+                    <li class="req-item">
+                      <i class="ph {{ $reqIcon }}" aria-hidden="true"></i>
+                      <span>{{ $reqName }}</span>
+                    </li>
+                  {{ end }}
+                </ul>
+              </div>
             {{ end }}
 
             <footer class="footer">
-              {{ with .Params.location }}
-                <span class="location">{{ . }}</span>
+              {{ with $enroll.price }}
+                <span class="price">IDR {{ lang.FormatNumber 0 . }}</span>
+              {{ else }}
+                <span class="price">Complimentary</span>
               {{ end }}
-              <a class="link" href="{{ .RelPermalink }}">Detail &rarr;</a>
+
+              <div class="actions">
+                <a class="link" href="{{ .RelPermalink }}">View Details &rarr;</a>
+                {{ if and $isOpen $enroll.link }}
+                  <a class="btn btn-primary" href="{{ $enroll.link }}" target="_blank" rel="noopener">Register Now</a>
+                {{ end }}
+              </div>
             </footer>
           </article>
         </li>
       {{ end }}
     </ol>
+
+    {{ if gt $totalPages 1 }}
+      <nav class="pagination" aria-label="Timeline pagination" data-total-pages="{{ $totalPages }}">
+        <button type="button" class="page-link" data-page-prev disabled>&larr; Previous</button>
+
+        <ul class="page-list">
+          {{ range $p := seq 1 $totalPages }}
+            <li>
+              <button
+                type="button"
+                class="page-link"
+                data-page-btn="{{ $p }}"
+                {{ if eq $p 1 }}aria-current="page"{{ end }}
+              >{{ $p }}</button>
+            </li>
+          {{ end }}
+        </ul>
+
+        <button type="button" class="page-link" data-page-next>Next &rarr;</button>
+      </nav>
+    {{ end }}
   {{ else }}
     <p class="empty">
-      Tidak ada jadwal pada section bootup atau worker untuk {{ now.Format "January 2006" }}.
+      No bootcamp or workshop sessions are scheduled for {{ now.Format "January 2006" }}.
     </p>
   {{ end }}
 </section>

@@ -27,8 +27,10 @@ detail:
     addr: "Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415"
     maps: "https://share.google/kl6SkLY48xDbLrSdW"
 require:
-  - "Personal computer"
-  - "USB flash drive"
+  - name: Personal computer
+    icon: ph-desktop
+  - name: Personal computer
+    icon: ph-usb
 owners:
   name: "Radova Team"
   desc: "Radova Development Team"
