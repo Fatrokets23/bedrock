@@ -1,7 +1,7 @@
 ---
 date: 2026-12-01T08:00:00-07:00
 draft: false
-title: "Introduction to the Radova Ecosystem"
+title: "Assigne 1"
 stage: 1
 grade: 70
 group: true
