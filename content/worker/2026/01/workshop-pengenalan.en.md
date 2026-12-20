@@ -3,14 +3,19 @@ title: "Welcome to Radova: Introduction & Exploration of the Radova Ecosystem"
 feat:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+meta:
+  file: "image.webp"
+  desc: "Welcome to Radova Workshop Banner"
 term: dev/ops
 date: 2026-12-20T13:30:00+07:00
+draft: false
 detail:
   seats: 8
   start: 2026-12-20T13:30:00+07:00
   close: 2026-12-20T13:30:00+07:00
   label: "Offline Workshop"
   level: "Beginner"
+  certs: attende
   types: online/hybrid/onsite
   entry:
     - name: Google Meet

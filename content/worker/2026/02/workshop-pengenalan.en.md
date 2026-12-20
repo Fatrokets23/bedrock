@@ -1,38 +1,50 @@
 ---
 title: "Welcome to Radova: Introduction & Exploration of the Radova Ecosystem"
-subtitle: "Discover Radova's vision, technology, and ecosystem through an interactive introduction, product exploration, and community discussion."
-cover_image:
-  src: "image.webp"
-  alt: "Welcome to Radova Workshop Banner"
-category: "Workshop"
-level: "Beginner"
-status: "close"
-date: 2026-12-26T13:30:00+07:00
-time_schedule: "15:00 - 19:00 WIB"
-location:
-  session: "offline"
+feat:
+  file: "image.webp"
+  desc: "Welcome to Radova Workshop Banner"
+meta:
+  file: "image.webp"
+  desc: "Welcome to Radova Workshop Banner"
+term: dev/ops
+date: 2026-12-20T13:30:00+07:00
+draft: false
+detail:
+  seats: 8
+  start: 2026-12-20T13:30:00+07:00
+  close: 2026-12-20T13:30:00+07:00
   label: "Offline Workshop"
-  platform: "Google Meet / Zoom"
-  meeting_url: "https://meet.example.com/dummy-session"
-  venue: "Gol D Roger Bay"
-  address: "Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415"
-  maps_url: "https://share.google/kl6SkLY48xDbLrSdW"
-capacity: 8
-prerequisites:
+  level: "Beginner"
+  certs: attende
+  types: online/hybrid/onsite
+  entry:
+    - name: Google Meet
+      link: "https://meet.example.com/dummy-session"
+    - name: Zoom
+      link: "https://meet.example.com/dummy-session"
+  venue:
+    name: "Gol D Roger Bay"
+    addr: "Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415"
+    maps: "https://share.google/kl6SkLY48xDbLrSdW"
+require:
   - "Personal computer"
   - "USB flash drive"
-organizer:
+owners:
   name: "Radova Team"
-  bio: "Radova Development Team"
+  desc: "Radova Development Team"
+  repo: github.username
 mentor:
   name: "To Be Announced"
   role: "Radova Development Team"
-registration:
-  open_at: "2026-08-12 15:00 WIB"
-  close_at: "2026-08-22 23:59 WIB"
-  price: "Rp 150,000"
-  currency: "IDR"
-  url: "To Be Announced"
+  repo: github.username
+enroll:
+  stat: true
+  link: https://google.form.com/apalahs
+  apis: https://api.google.form.com/apalahs
+  start: 2026-12-20T13:30:00+07:00
+  close: 2026-12-20T13:30:00+07:00
+  price: 150000 
+Description: "Discover Radova's vision, technology, and ecosystem through an interactive introduction, product exploration, and community discussion."
 ---
 
 # Welcome to Radova: Introduction & Exploration of the Radova Ecosystem
