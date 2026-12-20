@@ -1,12 +1,12 @@
 ---
-date: 2023-01-01T08:00:00-07:00
+date: 2026-12-01T08:00:00-07:00
 draft: false
-title: "Assigne 1"
+title: "Introduction to the Radova Ecosystem"
 stage: 1
 grade: 70
 group: true
-lease: 2026-02-21T08:00:00-07:00
-close: 2026-03-28T08:00:00-07:00
+lease: 2026-12-01T08:00:00-07:00
+close: 2026-12-01T08:00:00-07:00
 index: 
     llm: false
     seo: true

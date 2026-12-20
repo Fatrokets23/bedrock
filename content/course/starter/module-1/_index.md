@@ -29,8 +29,8 @@ index:
     seo: true
 author:
   - almuhdikkarim
-report: "yuros-website/comment"
-github: "https://github.com/radova-core"
+report: "https://radova.org"
+github: "https://github.com/radova-core/padrock"
 require:
     - icon: book
       head: Operating System

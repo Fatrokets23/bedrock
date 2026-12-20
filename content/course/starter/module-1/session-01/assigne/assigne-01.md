@@ -1,7 +1,7 @@
 ---
 date: 2026-12-01T08:00:00-07:00
 draft: false
-title: "Digital Library Foundations: Organizing Collections with Radova"
+title: "Introduction to the Radova Ecosystem"
 stage: 1
 grade: 70
 group: true

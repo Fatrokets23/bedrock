@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "Introduction to the Radova Ecosystem"
 thumb: "cover.jpg"
 index: 
     llm: false
