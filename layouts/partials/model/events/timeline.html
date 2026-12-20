@@ -1,198 +1,263 @@
-{{ $nowMonth := now.Format "2006-01" }}
-{{ $events := where site.RegularPages "Section" "in" (slice "bootup" "worker") }}
-{{ $monthEvents := slice }}
+{{- $nowMonth := now.Format "2006-01" -}}
+{{- $events := where site.RegularPages "Section" "in" (slice "bootup" "worker") -}}
+{{- $monthEvents := slice -}}
 
-{{ range $events }}
-  {{ if eq (.Date.Format "2006-01") $nowMonth }}
-    {{ $monthEvents = $monthEvents | append . }}
-  {{ end }}
-{{ end }}
+{{- range $events -}}
+  {{- if eq (.Date.Format "2006-01") $nowMonth -}}
+    {{- $monthEvents = $monthEvents | append . -}}
+  {{- end -}}
+{{- end -}}
 
-{{ $sorted := sort $monthEvents "Date" "asc" }}
-{{ $perPage := 4 }}
-{{ $total := len $sorted }}
-{{ $totalPages := cond (gt $total 0) (int (math.Ceil (div (float $total) (float $perPage)))) 1 }}
+{{- $sorted := sort $monthEvents "Date" "asc" -}}
+{{- $perPage := 2 -}}
+{{- $total := len $sorted -}}
+{{- $totalPages := cond (gt $total 0) (int (math.Ceil (div (float $total) (float $perPage)))) 1 -}}
 
-<section class="timeline" aria-label="Monthly events timeline" data-per-page="{{ $perPage }}" data-page="1">
-  <header class="header">
-    <h2 class="title">Schedule — {{ now.Format "January 2006" }}</h2>
-    <p class="subtitle">Bootcamp (bootup) and Workshop (worker) sessions scheduled for the current month.</p>
-  </header>
+<section class="timeline" aria-label="Monthly events timeline" data-per-page="{{- $perPage -}}" data-page="1">
 
-  {{ if gt $total 0 }}
-    <ol class="list">
-      {{ range $idx, $page := $sorted }}
-        {{ $pageNum := add (div $idx $perPage) 1 }}
-        {{ $isBootup := eq .Section "bootup" }}
-        {{ $kind := cond $isBootup "bootup" "worker" }}
-        {{ $label := cond $isBootup "Bootcamp" "Workshop" }}
-        {{ $shortDate := lower (.Date.Format "02/Jan") }}
-        {{ $detail := .Params.detail }}
-        {{ $enroll := .Params.enroll }}
-        {{ $owners := .Params.owners }}
-        {{ $mentor := .Params.mentor }}
-        {{ $require := .Params.require }}
-        {{ $isOpen := false }}
-        {{ with $enroll }}
-          {{ $isOpen = eq .stat true }}
-        {{ end }}
+	<div class="header mb-12">
+		<h2 class="title">Schedule | {{ now.Format "January 2006" -}}</h2>
+		<p class="subtitle m-0">Bootcamp and Workshop sessions scheduled for the current month.</p>
+	</div>
 
-        <li class="item" data-kind="{{ $kind }}" data-page="{{ $pageNum }}" {{ if ne $pageNum 1 }}hidden{{ end }}>
-          <div class="axis">
-            <time class="date" datetime="{{ .Date.Format "2006-01-02" }}">
-              {{ $shortDate }}
-            </time>
+  	{{- if gt $total 0 -}}
+		<ol class="list relative p-0 m-0">
+		{{- range $idx, $event := $sorted -}}
+			{{- $pageNum := add (div $idx $perPage) 1 -}}
+			{{- $isBootup := eq $event.Section "bootup" -}}
+			{{- $kind := cond $isBootup "bootup" "worker" -}}
+			{{- $label := cond $isBootup "Bootcamp" "Workshop" -}}
+			{{- $dates := lower ($event.Date.Format "02") -}}
+			{{- $month := lower ($event.Date.Format "Jan") -}}
+			{{- $detail := $event.Params.detail -}}
+			{{- $enroll := $event.Params.enroll -}}
+			{{- $owners := $event.Params.owners -}}
+			{{- $mentor := $event.Params.mentor -}}
+			{{- $require := $event.Params.require -}}
+			{{- $isOpen := false -}}
+			{{- with $enroll -}}
+				{{- $isOpen = eq .stat true -}}
+			{{- end -}}
 
-            <span class="icon" aria-hidden="true">
-              {{ if $isBootup }}
-                <i class="ph ph-graduation-cap"></i>
-              {{ else }}
-                <i class="ph ph-wrench"></i>
-              {{ end }}
-            </span>
-          </div>
+			<li class="item grid relative gap-6 mb-6" data-kind="{{- $kind -}}" data-page="{{- $pageNum -}}" {{- if ne $pageNum 1 -}}hidden{{- end -}}>
+				<div class="axis relative flex items-center justify-between gap-2">
+					<time class="date fw-600" datetime="{{- $event.Date.Format "2006-01-02" -}}">
+						<div class="text-2xl top fw-900">{{- $dates -}}</div>
+						<div class="bot text-md fw-900 uppercase">{{- $month -}}</div>
+					</time>
+					<span class="icon relative grid round-all" aria-hidden="true">
+					{{- if $isBootup -}}
+						<i class="ph ph-tent"></i>
+					{{- else -}}
+						<i class="ph ph-presentation"></i>
+					{{- end -}}
+					</span>
+				</div>
+				<article class="card round-md mb-8">
+					<div class="meta flex flex-wrap items-center mb-3">
+						{{- with $enroll -}}
+							<span class="status round-all fw-600 uppercase" data-open="{{- $isOpen -}}">
+							{{- if $isOpen -}}Registration Open{{- else -}}Registration Closed{{- end -}}
+							</span>
+						{{- end -}}
+						<div class="tags flex flex-wrap items-center gap-2">
+							<span class="badge round-all fw-600 uppercase">{{- $label -}}</span>
+						</div>
+						
+					</div>
+					<h3 class="card-title pt-4 pb-2">
+						<a class="text-xl" href="{{- $event.RelPermalink -}}">{{- $event.Title -}}</a>
+					</h3>
+					{{- with (or $event.Params.description $event.Summary) -}}
+					<p class="desc pb-4">{{- . | plainify | truncate 160 -}}</p>
+					{{- end -}}
 
-          <article class="card">
-            <div class="meta">
-              <div class="tags">
-                <span class="badge">{{ $label }}</span>
-                {{ with $detail.level }}
-                  <span class="chip">{{ . }}</span>
-                {{ end }}
-                {{ with $detail.label }}
-                  <span class="chip">{{ . }}</span>
-                {{ end }}
-              </div>
+					{{- with $detail -}}
+					<dl class="specs grid gap-6 mb-4 pb-6">
+						{{- with .start -}}
+						<div class="spec">
+							<dt class="label uppercase mb-2 flex items-center"><i class="ph ph-clock text-md mr-1" aria-hidden="true"></i> Schedule</dt>
+							<dd class="value fw-600 capitalize">
+								{{- (time .).Format "15:04" -}}
+								{{- with $detail.close -}} – {{- (time .).Format "15:04" -}}{{- end -}} WIB
+							</dd>
+						</div>
+						{{- end -}}
 
-              {{ with $enroll }}
-                <span class="status" data-open="{{ $isOpen }}">
-                  {{ if $isOpen }}Registration Open{{ else }}Registration Closed{{ end }}
-                </span>
-              {{ end }}
-            </div>
+						{{- with .seats -}}
+						<div class="spec">
+							<dt class="label uppercase mb-2 flex items-center"><i class="ph ph-user-check text-md mr-1" aria-hidden="true"></i> Capacity</dt>
+							<dd class="value fw-600 capitalize">
+								<span>{{- . -}} participants</span>
+							</dd>
+						</div>
+						{{- end -}}
 
-            <h3 class="card-title">
-              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-            </h3>
+						{{- with .venue -}}
+						<div class="spec">
+							<dt class="label uppercase mb-2 flex items-center"><i class="ph ph-buildings text-md mr-1" aria-hidden="true"></i> Venue</dt>
+							<dd class="value fw-600 capitalize">{{- .name -}}</dd>
+						</div>
+						{{- end -}}
 
-            {{ with (or .Params.description .Summary) }}
-              <p class="desc">{{ . | plainify | truncate 160 }}</p>
-            {{ end }}
+						{{- with .label -}}
+						<div class="spec">
+							<dt class="label uppercase mb-2 flex items-center"><i class="ph ph-bookmarks text-md mr-1" aria-hidden="true"></i> Type</dt>
+							<dd class="value fw-600 capitalize">{{- . -}}</dd>
+						</div>
+						{{- end -}}
 
-            {{ with $detail }}
-              <dl class="specs">
-                {{ with .start }}
-                  <div class="spec">
-                    <dt><i class="ph ph-clock" aria-hidden="true"></i> Schedule</dt>
-                    <dd>
-                      {{ (time .).Format "15:04" }}
-                      {{- with $detail.close }} – {{ (time .).Format "15:04" }}{{ end }} WIB
-                    </dd>
-                  </div>
-                {{ end }}
+						{{- with .level -}}
+						<div class="spec">
+							<dt class="label uppercase mb-2 flex items-center"><i class="ph ph-chart-line-up text-md mr-1" aria-hidden="true"></i> Level</dt>
+							<dd class="value fw-600 capitalize">{{- . -}}</dd>
+						</div>
+						{{- end -}}
 
-                {{ with .seats }}
-                  <div class="spec">
-                    <dt><i class="ph ph-users" aria-hidden="true"></i> Capacity</dt>
-                    <dd>{{ . }} participants</dd>
-                  </div>
-                {{ end }}
+						{{- with .certs -}}
+						<div class="spec">
+							<dt class="label uppercase mb-2 flex items-center"><i class="ph ph-seal-check text-md mr-1" aria-hidden="true"></i> Certificate</dt>
+							<dd class="value fw-600 capitalize">{{- . -}}</dd>
+						</div>
+						{{- end -}}
+					</dl>
+					{{- end -}}
 
-                {{ with .venue }}
-                  <div class="spec">
-                    <dt><i class="ph ph-map-pin" aria-hidden="true"></i> Venue</dt>
-                    <dd>{{ .name }}</dd>
-                  </div>
-                {{ end }}
-              </dl>
-            {{ end }}
+					<dl class="users grid gap-6 mb-4 pb-6">
+					{{- with $owners -}}
+						<div class="role flex gap-1">
+							<dt class="label uppercase mb-2 flex items-center">Powered</dt>
+							<dd class="value fw-600 capitalize">{{- .name -}}</dd>
+							{{- with .desc -}}
+								<dd class="notes">{{- . -}}</dd>
+							{{- end -}}
+						</div>
+					{{- end -}}
 
-            <div class="people">
-              {{ with $owners }}
-                <div class="role">
-                  <span class="role-label">Organizing Body</span>
-                  <strong class="role-name">{{ .name }}</strong>
-                  {{ with .desc }}
-                    <span class="role-note">{{ . }}</span>
-                  {{ end }}
-                </div>
-              {{ end }}
+					{{- with $mentor -}}
+						<div class="role flex gap-1">
+							<dt class="label uppercase mb-2 flex items-center">Speaker</dt>
+							<dd class="value fw-600 capitalize">{{- .name -}}</dd>
+							{{- with .role -}}
+								<dd class="notes">{{- . -}}</dd>
+							{{- end -}}
+							</div>
+					{{- end -}}
+					</dl>
 
-              {{ with $mentor }}
-                <div class="role">
-                  <span class="role-label">Lead Mentor</span>
-                  <strong class="role-name">{{ .name }}</strong>
-                  {{ with .role }}
-                    <span class="role-note">{{ . }}</span>
-                  {{ end }}
-                </div>
-              {{ end }}
-            </div>
+					{{- if gt (len $require) 0 -}}
+					<dl class="reqs gap-2 mb-4 pb-6">
+						<dt class="label uppercase mb-4 flex items-center">Prerequisites</dt>
+						<div class="list grid m-0 p-0">
+						{{- range $require -}}
+							{{- $reqName := "" -}}
+							{{- $reqIcon := "ph-check-circle" -}}
+							{{- if reflect.IsMap . -}}
+							{{- $reqName = .name -}}
+							{{- with .icon -}}{{- $reqIcon = . -}}{{- end -}}
+							{{- else -}}
+							{{- $reqName = . -}}
+							{{- end -}}
+							<dd class="item flex items-center gap-2 value fw-600 capitalize">
+							<i class="ph {{- $reqIcon -}} text-md mr-1" aria-hidden="true"></i>
+							<span>{{- $reqName -}}</span>
+							</dd>
+						{{- end -}}
+						</div>
+					</dl>
+					{{- end -}}
 
-            {{ if gt (len $require) 0 }}
-              <div class="requirements">
-                <span class="req-label">Prerequisites</span>
-                <ul class="req-list">
-                  {{ range $require }}
-                    {{ $reqName := "" }}
-                    {{ $reqIcon := "ph-check-circle" }}
-                    {{ if reflect.IsMap . }}
-                      {{ $reqName = .name }}
-                      {{ with .icon }}{{ $reqIcon = . }}{{ end }}
-                    {{ else }}
-                      {{ $reqName = . }}
-                    {{ end }}
-                    <li class="req-item">
-                      <i class="ph {{ $reqIcon }}" aria-hidden="true"></i>
-                      <span>{{ $reqName }}</span>
-                    </li>
-                  {{ end }}
-                </ul>
-              </div>
-            {{ end }}
+					{{- if and $detail $detail.start -}}
+						{{- $startTime := time $detail.start -}}
+						{{- $endTime := cond (isset $detail "close") (time $detail.close) ($startTime.Add (time.ParseDuration "2h")) -}}
+						{{- $calStart := $startTime.UTC.Format "20060102T150405Z" -}}
+						{{- $calEnd := $endTime.UTC.Format "20060102T150405Z" -}}
+						{{- $calLocation := "" -}}
+						{{- with $detail.venue -}}
+							{{- $calLocation = cond (isset . "addr") (printf "%s, %s" .name .addr) .name -}}
+						{{- end -}}
+						{{- $descText := or $event.Params.description $event.Summary | plainify -}}
+						{{- $calDesc := printf "%s\n\nDetails: %s" $descText $event.Permalink -}}
+						{{- $uid := cond (ne $event.File nil) $event.File.UniqueID $event.RelPermalink -}}
+						{{- $icsName := cond (ne $event.File nil) $event.File.BaseFileName "event" -}}
 
-            <footer class="footer">
-              {{ with $enroll.price }}
-                <span class="price">IDR {{ lang.FormatNumber 0 . }}</span>
-              {{ else }}
-                <span class="price">Complimentary</span>
-              {{ end }}
+						{{- $gcalURL := printf "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%s&dates=%s/%s&details=%s&location=%s"
+							($event.Title | urlquery)
+							$calStart
+							$calEnd
+							($calDesc | urlquery)
+							($calLocation | urlquery)
+						}}
 
-              <div class="actions">
-                <a class="link" href="{{ .RelPermalink }}">View Details &rarr;</a>
-                {{ if and $isOpen $enroll.link }}
-                  <a class="btn btn-primary" href="{{ $enroll.link }}" target="_blank" rel="noopener">Register Now</a>
-                {{ end }}
-              </div>
-            </footer>
-          </article>
-        </li>
-      {{ end }}
-    </ol>
+						{{- $outlookURL := printf "https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=%s&startdt=%s&enddt=%s&body=%s&location=%s"
+							($event.Title | urlquery)
+							($startTime.UTC.Format "2006-01-02T15:04:05Z")
+							($endTime.UTC.Format "2006-01-02T15:04:05Z")
+							($calDesc | urlquery)
+							($calLocation | urlquery)
+						}}
 
-    {{ if gt $totalPages 1 }}
-      <nav class="pagination" aria-label="Timeline pagination" data-total-pages="{{ $totalPages }}">
-        <button type="button" class="page-link" data-page-prev disabled>&larr; Previous</button>
+						{{- $icsContent := printf "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Radova//Events//EN\r\nBEGIN:VEVENT\r\nUID:%s@radova\r\nDTSTAMP:%s\r\nDTSTART:%s\r\nDTEND:%s\r\nSUMMARY:%s\r\nDESCRIPTION:%s\r\nLOCATION:%s\r\nEND:VEVENT\r\nEND:VCALENDAR"
+							$uid
+							(now.UTC.Format "20060102T150405Z")
+							$calStart
+							$calEnd
+							$event.Title
+							($descText | replaceRE "\n" "\\n")
+							$calLocation
+						}}
+						{{- $icsDataURI := printf "data:text/calendar;charset=utf-8,%s" ($icsContent | urlquery) -}}
 
-        <ul class="page-list">
-          {{ range $p := seq 1 $totalPages }}
-            <li>
-              <button
-                type="button"
-                class="page-link"
-                data-page-btn="{{ $p }}"
-                {{ if eq $p 1 }}aria-current="page"{{ end }}
-              >{{ $p }}</button>
-            </li>
-          {{ end }}
-        </ul>
+						<div class="cals flex flex-wrap items-center mb-4" aria-label="Add event to calendar">
+								<span class="label uppercase flex items-center"><i class="ph ph-calendar-plus text-md mr-1" aria-hidden="true">
+									</i> Add to Calendar:
+								</span>
+								<a class="cal-link inline-flex items-center gap-2 round-md fw-600" href="{{- $gcalURL | safeURL -}}" target="_blank" rel="noopener">
+									<i class="ph ph-google-logo text-lg mr-1" aria-hidden="true"></i> Google
+								</a>
+								<a class="cal-link inline-flex items-center gap-2 round-md fw-600" href="{{- $outlookURL | safeURL -}}" target="_blank" rel="noopener">
+									<i class="ph ph-microsoft-outlook-logo text-lg mr-1" aria-hidden="true"></i> Outlook
+								</a>
+								<a class="cal-link inline-flex items-center gap-2 round-md fw-600" href="{{- $icsDataURI | safeURL -}}" download="{{- $icsName -}}.ics">
+									<i class="ph ph-download-simple text-lg mr-1" aria-hidden="true"></i> ICS
+								</a>
+						</div>
+					{{- end -}}
 
-        <button type="button" class="page-link" data-page-next>Next &rarr;</button>
-      </nav>
-    {{ end }}
-  {{ else }}
-    <p class="empty">
-      No bootcamp or workshop sessions are scheduled for {{ now.Format "January 2006" }}.
-    </p>
-  {{ end }}
+					<div class="footer flex flex-wrap items-center justify-between pt-3">
+						{{- with $enroll.price -}}
+							<span class="price fw-600">{{- lang.FormatCurrency 2 "USD" . -}}</span>
+						{{- else -}}
+							<span class="price fw-600">Free</span>
+						{{- end -}}
+
+						<div class="actions flex items-center gap-3">
+							{{- with $enroll.link -}}
+								<a class="btn btn-primary" target="_blank" href="{{- . -}}">Register</a>
+							{{- end -}}
+							<a class="btn btn-primary" href="{{- $event.RelPermalink -}}">View Details</a>
+						</div>
+					</div>
+				</article>
+			</li>
+			{{- end -}}
+		</ol>
+    	{{- if gt $totalPages 1 -}}
+			<nav class="paged flex flex-wrap items-center justify-between gap-3 mt-8 pt-6" aria-label="Timeline pagination" data-total-pages="{{- $totalPages -}}">
+				<button type="button" class="page-link" data-page-prev disabled>Previous</button>
+				<ul class="page-list flex flex-wrap items-center m-0 p-0 gap-2">
+				{{- range $p := seq 1 $totalPages -}}
+					<li>
+						<button type="button" class="page-link flex items-center justify-center round-md" data-page-btn="{{- $p -}}" {{- if eq $p 1 -}}aria-current="page"{{- end -}} >{{- $p -}}</button>
+					</li>
+				{{- end -}}
+				</ul>
+				<button type="button" class="page-link" data-page-next>Next</button>
+			</nav>
+    	{{- end -}}
+  	{{- else -}}
+		<p class="empty">
+		No bootcamp or workshop sessions are scheduled for {{- now.Format "January 2006" -}}.
+		</p>
+  	{{- end -}}
 </section>

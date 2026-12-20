@@ -153,6 +153,7 @@ $shadows: (
 	@each $key, $val in $spacings {
 		.#{$sel-prefix}gap-#{$key} { gap: $val; }
 		.#{$sel-prefix}p-#{$key} { padding: $val; }
+		.#{$sel-prefix}pt-#{$key} { padding-top: $val; }
 		.#{$sel-prefix}pb-#{$key} { padding-bottom: $val; }
 		.#{$sel-prefix}px-#{$key} { padding-inline: $val; }
 		.#{$sel-prefix}py-#{$key} { padding-block: $val; }

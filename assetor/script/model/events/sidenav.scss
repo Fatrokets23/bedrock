@@ -1,0 +1,33 @@
+.sidenav{
+    padding-right: 2rem;
+
+    .header{
+        color: var(--red-900);
+    }
+
+    
+    .desc, .header .subtitle{
+        color: var(--text-primary-400);
+    }
+
+    li{
+        border-top: 1px solid var(--border-line);
+    }
+
+    li:nth-last-child(1){
+        border-bottom: 1px solid var(--border-line);
+    }
+
+    .head{
+        color: var(--text-primary-900);
+    }
+
+    .cta {
+        display: inline-flex;
+        align-items: center;
+        gap: .35rem;
+        color: var(--text-accents-600);
+        text-decoration: none;
+        font-weight: 500;
+    }
+}

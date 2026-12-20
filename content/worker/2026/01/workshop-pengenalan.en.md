@@ -13,7 +13,7 @@ detail:
   seats: 8
   start: 2026-12-20T13:30:00+07:00
   close: 2026-12-20T13:30:00+07:00
-  label: "Offline Workshop"
+  label: "Offline"
   level: "Beginner"
   certs: attende
   types: online/hybrid/onsite
