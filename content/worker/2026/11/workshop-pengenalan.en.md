@@ -11,12 +11,12 @@ date: 2026-12-20T13:30:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
+  start: 2027-11-20T13:30:00+07:00
+  close: 2027-11-20T13:30:00+07:00
   label: "Offline Workshop"
   level: "Beginner"
   certs: attende
-  types: online
+  types: onsite
   entry:
     - name: Google Meet
       link: "https://meet.example.com/dummy-session"
@@ -37,14 +37,14 @@ owners:
   repo: github.username
 mentor:
   name: "Achmad Baihaqi"
-  role: "Radova Development Team"
+  role: "Cyber Security Backbone"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
+  start: 2027-11-20T13:30:00+07:00
+  close: 2027-11-20T13:30:00+07:00
   price: 150000 
 Description: "An Introduction to Linux System Administration covers the core skills needed to manage Linux servers from command-line navigation and user permissions to networking and troubleshooting."
 ---

@@ -36,15 +36,15 @@ owners:
   desc: "Radova Website development Team"
   repo: github.username
 mentor:
-  name: "To Be Announced"
+  name: "Ikhsan Adzani"
   role: "Radova Development Team"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
+  start: 2026-10-20T13:30:00+07:00
+  close: 2026-10-20T13:30:00+07:00
   price: 150000 
 Description: "Start your programming journey from basic"
 ---

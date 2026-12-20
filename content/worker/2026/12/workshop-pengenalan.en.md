@@ -1,22 +1,22 @@
 ---
-title: "Welcome to Radova: Introduction & Exploration of the Radova Ecosystem"
+title: "Network Advance Troubleshooting"
 feat:
   file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+  desc: "Network Advance Troubleshooting"
 meta:
   file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
-term: dev/ops
+  desc: "Network Advance Troubleshooting Banner"
+term: network
 date: 2026-12-20T13:30:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
-  label: "Offline Workshop"
-  level: "Beginner"
+  start: 2027-12-20T13:30:00+07:00
+  close: 2027-12-20T13:30:00+07:00
+  label: "Online Workshop"
+  level: "Intermediet"
   certs: attende
-  types: online/hybrid/onsite
+  types: online
   entry:
     - name: Google Meet
       link: "https://meet.example.com/dummy-session"
@@ -37,19 +37,19 @@ owners:
   repo: github.username
 mentor:
   name: "To Be Announced"
-  role: "Radova Development Team"
+  role: "Senior Network Engineer"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
+  start: 2027-12-20T13:30:00+07:00
+  close: 2027-12-20T13:30:00+07:00
   price: 150000 
 Description: "Discover Radova's vision, technology, and ecosystem through an interactive introduction, product exploration, and community discussion."
 ---
 
-# Welcome to Radova: Introduction & Exploration of the Radova Ecosystem
+# Network Advance Troubleshooting
 
 Welcome to Radova!
 
