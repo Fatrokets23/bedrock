@@ -4,10 +4,10 @@ feat:
     file: "cover.jpg"
     desc: "cover.jpg"
 draft: false
-title: "Module Kursus"
-label: "Pengenalan"
-group: "yuros"
-owner: "Al Muhdil Karim"
+title: "Linux Distribution Development & Engineering"
+label: "devops"
+group: "radova"
+owner: "Achmad Baihaqi"
 level: expert
 certs: false
 forum: "_-K1zvYW"
@@ -28,20 +28,20 @@ index:
     llm: false
     seo: true
 author:
-  - almuhdikkarim
-report: "yuros-website/comment"
-github: "https://github.com/yuros-rogerlabor/packers"
+  - achmadbaihaqi
+report: "radova.org/comment"
+github: "https://github.com/radova-core"
 require:
     - icon: book
       head: Operating System
-      info: Archlinux
+      info: Radova
     - icon: book
       head: Text Editor
       info: Visual Studio Code, Sublime, Neovim
     - icon: user
       head: Git Repository
       info: Github or Gitlab Account
-description: "Course ini memberikan pemahaman mengenai konsep, teknologi, dan aplikasi perpustakaan digital. Mahasiswa akan mempelajari bagaimana mengelola, menyimpan, mengakses, dan mendistribusikan informasi digital."
+description: "Learn to engineer an Arch-based Linux distribution, from package development and repository management to ISO construction and release engineering."
 ---
 
 Mata kuliah ini memberikan pemahaman mengenai konsep, teknologi, dan aplikasi perpustakaan digital. Mahasiswa akan mempelajari bagaimana mengelola, menyimpan, mengakses, dan mendistribusikan informasi digital. Pembahasan mencakup teknologi informasi yang digunakan dalam sistem perpustakaan dana arsip digital, metadata, hak cipta, serta tren terbaru dalam pengelolaan perpustakaan dan lembaga arsip berbasis digital.

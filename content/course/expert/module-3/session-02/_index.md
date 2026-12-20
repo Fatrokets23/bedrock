@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "networking"
 thumb: "cover.jpg"
 index: 
     llm: false
