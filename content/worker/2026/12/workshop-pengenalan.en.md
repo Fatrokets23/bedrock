@@ -46,7 +46,7 @@ enroll:
   start: 2027-12-20T13:30:00+07:00
   close: 2027-12-20T13:30:00+07:00
   price: 150000 
-Description: "Discover Radova's vision, technology, and ecosystem through an interactive introduction, product exploration, and community discussion."
+Description: "In this hands-on workshop, participants will master systematic methodologies, deep packet inspection, and telemetry analysis to isolate and resolve complex, real-world network failures."
 ---
 
 # Network Advance Troubleshooting
