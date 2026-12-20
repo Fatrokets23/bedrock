@@ -7,7 +7,7 @@ cover_image:
 category: "Workshop"
 level: "Beginner"
 status: "close"
-date: "2027-02-21"
+date: 2026-12-26T13:30:00+07:00
 time_schedule: "15:00 - 19:00 WIB"
 location:
   session: "offline"

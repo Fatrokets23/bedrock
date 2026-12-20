@@ -1,0 +1,62 @@
+{{ $nowMonth := now.Format "2006-01" }}
+{{ $events := where site.RegularPages "Section" "in" (slice "bootup" "worker") }}
+{{ $monthEvents := slice }}
+
+{{ range $events }}
+  {{ if eq (.Date.Format "2006-01") $nowMonth }}
+    {{ $monthEvents = $monthEvents | append . }}
+  {{ end }}
+{{ end }}
+
+{{ $sorted := sort $monthEvents "Date" "asc" }}
+
+<section class="timeline" aria-label="Timeline acara bulan ini">
+  <header class="header">
+    <h2 class="title">Agenda {{ now.Format "January 2006" }}</h2>
+    <p class="subtitle">Bootcamp (bootup) dan Workshop (worker)</p>
+  </header>
+
+  {{ if gt (len $sorted) 0 }}
+    <ol class="list">
+      {{ range $sorted }}
+        {{ $isBootup := eq .Section "bootup" }}
+        {{ $kind := cond $isBootup "bootup" "worker" }}
+        {{ $label := cond $isBootup "Bootcamp" "Workshop" }}
+
+        <li class="item" data-kind="{{ $kind }}">
+          <div class="marker" aria-hidden="true">
+            <span class="dot"></span>
+          </div>
+
+          <article class="card">
+            <div class="meta">
+              <time class="date" datetime="{{ .Date.Format "2006-01-02" }}">
+                {{ .Date.Format "02 Jan 2006" }}
+              </time>
+              <span class="badge">{{ $label }}</span>
+            </div>
+
+            <h3 class="card-title">
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </h3>
+
+            {{ with .Summary }}
+              <p class="desc">{{ . | plainify | truncate 140 }}</p>
+            {{ end }}
+
+            <footer class="footer">
+              {{ with .Params.location }}
+                <span class="location">{{ . }}</span>
+              {{ end }}
+              <a class="link" href="{{ .RelPermalink }}">Detail &rarr;</a>
+            </footer>
+          </article>
+        </li>
+      {{ end }}
+    </ol>
+  {{ else }}
+    <p class="empty">
+      Tidak ada jadwal pada section bootup atau worker untuk {{ now.Format "January 2006" }}.
+    </p>
+  {{ end }}
+</section>
