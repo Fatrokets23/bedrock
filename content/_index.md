@@ -4,8 +4,8 @@ heros:
     lead_bold: Just As Simple
     lead_base: As That
     feat:
-        darks: covers-dark.png
-        light: covers-light.png 
+        darks: home-dark.png
+        light: home-light.png 
     action_1:
         name: Explore
         icon: ph-rocket-launch

@@ -13,10 +13,10 @@ languages:
     title: Radova Linux
     menus:
       main:
-        - name: Packages
+        - name: Guides
           pageRef: /packer
           weight: 1
-        - name: Learning
+        - name: Academy
           pageRef: /course
           weight: 2
         - name: Events
@@ -44,10 +44,10 @@ languages:
     title: Linux Radova 
     menus:
       main:
-        - name: Packages
+        - name: Panduan
           pageRef: /packer
           weight: 1
-        - name: Learning
+        - name: Akademi
           pageRef: /course
           weight: 2
         - name: Events
