@@ -120,6 +120,14 @@ feat_1:
     - iter: "04"
       lead: Prevention
       desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+rice_1:
+  label: "Radova desktop preview"
+  preload: "metadata"
+  poster: "/videos/end_4_thumbnail.webp"
+  src: "/video.mp4"
+  credit:
+    label: "Setup by @null"
+    url: "https://github.com/almuhdilkarim/"
 feat_2:
     lead_bold: Keep It,
     lead_base: Simple Stupid

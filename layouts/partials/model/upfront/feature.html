@@ -17,7 +17,7 @@
             <li>
                 <div class="head flex mb-4">
                     {{- with .icon -}}<i class="icon ph {{ . }} mr-2 text-2xl" aria-hidden="true"></i>{{- end -}}
-                    {{- with .name -}}<h3 class="name text-md">{{ . }}</h3>{{- end -}}
+                    {{- with .name -}}<h3 class="name text-xl">{{ . }}</h3>{{- end -}}
                 </div>
                 <div class="stat mb-6 text-sm capitalize">
                     {{ $class := "" }}
@@ -29,7 +29,7 @@
                     <p class="chip inline-flex items-center m-0 round-all gap-1 text-xs {{ $class }}">{{- $label -}}</p>
                 </div>
                 <div class="desc">
-                    {{- with .desc -}}<p class="text-sm">{{ . }}</p>{{- end -}}
+                    {{- with .desc -}}<p class="md">{{ . }}</p>{{- end -}}
                 </div>
             </li>
             {{- end -}}{{- end -}}
