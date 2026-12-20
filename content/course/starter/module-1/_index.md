@@ -4,11 +4,11 @@ feat:
     file: "cover.jpg"
     desc: "cover.jpg"
 draft: false
-title: "Module Kursus"
-label: "Pengenalan"
-group: "yuros"
+title: "Getting Started with Radova OS & Core Apps"
+label: "Introduction"
+group: "radova"
 owner: "Al Muhdil Karim"
-level: expert
+level: starter
 certs: false
 forum: "_-K1zvYW"
 class:
@@ -30,7 +30,7 @@ index:
 author:
   - almuhdikkarim
 report: "yuros-website/comment"
-github: "https://github.com/yuros-rogerlabor/packers"
+github: "https://github.com/radova-core"
 require:
     - icon: book
       head: Operating System
