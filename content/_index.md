@@ -7,7 +7,7 @@ heros:
         darks: home-dark.png
         light: home-light.png 
     action_1:
-        name: Explore
+        name: Exploration
         icon: ph-rocket-launch
         link: https://test.com
     action_2:
