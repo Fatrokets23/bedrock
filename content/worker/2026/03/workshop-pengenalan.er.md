@@ -1,5 +1,5 @@
 ---
-title: "Radova Hands-On: Digital Archive & Library Management Fundamentals"
+title: "Radova Essentials: Navigating the Radova OS & Desktop Workflow"
 feat:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
@@ -7,12 +7,12 @@ meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
 term: dev/ops
-date: 2026-12-23T13:30:00+07:00
+date: 2026-12-25T13:30:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-23T13:30:00+07:00
-  close: 2026-12-23T13:30:00+07:00
+  start: 2026-12-25T13:30:00+07:00
+  close: 2026-12-25T13:30:00+07:00
   label: "Offline Workshop"
   level: "Beginner"
   certs: attende
