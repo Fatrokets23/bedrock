@@ -1,11 +1,11 @@
-<div id="primary-nav" class="header-menu flex items-center justify-center gap-6">
+<div class="md:flex md:items-center md:justify-center">
     {{- $currentPage := . -}}{{- with site.Menus.main -}}
-    <nav class="inline-flex justify-center" aria-label="Main Navigation">
-        <ul class="nav-list flex items-center gap-6">
+    <nav id="primary-nav" class="header-menu flex hidden md:flex items-center justify-center max-md:absolute max-md:p-2 max-md:round-md max-md:shadow-lg" aria-label="Main Navigation">
+        <ul class="nav-list flex flex-col md:flex-row items-start md:items-center w-full md:w-auto gap-1 md:gap-6">
         {{- range . -}}
             {{- $isActive := or ($currentPage.IsMenuCurrent .Menu .) ($currentPage.HasMenuCurrent .Menu .) -}}
-            <li>
-                <a href="{{ .URL }}" class="sm:text-sm fw-900" {{ if $isActive }} aria-current="page" {{ end }}>
+            <li class="w-full md:w-auto">
+                <a href="{{ .URL }}" class="ff-body block w-full py-2 px-3 md:p-0 text-sm fw-500" {{ if $isActive }} aria-current="page" {{ end }}>
                     {{ .Pre }}{{ .Name }}{{ .Post }}
                 </a>
             </li>
