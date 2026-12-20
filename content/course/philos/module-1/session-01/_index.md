@@ -1,14 +1,14 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
-thumb: "cover.jpg"
-index: 
-    llm: false
-    seo: true
+title: Multi-Workstation Architecture & Planning
+thumb: cover.jpg
+index:
+  llm: false
+  seo: true
 weight: 1
-author: 
-    - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+author:
+  - almuhdilkarim
+description: Design a clean institutional rollout plan covering hardware baselines, network topology, and shared service requirements.
 ---
 
 ## Heading

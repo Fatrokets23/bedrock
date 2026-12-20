@@ -1,14 +1,14 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
-thumb: "cover.jpg"
-index: 
-    llm: false
-    seo: true
+title: Building Simple Catalogs & Exhibits
+thumb: cover.jpg
+index:
+  llm: false
+  seo: true
 weight: 1
-author: 
-    - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+author:
+  - almuhdilkarim
+description: Group related books, photos, or archives into easy-to-browse categories and thematic showcases using Radova's tools.
 ---
 
 ## Heading

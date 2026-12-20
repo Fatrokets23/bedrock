@@ -1,14 +1,14 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
-thumb: "cover.jpg"
-index: 
-    llm: false
-    seo: true
+title: Keeping Files Updated & Avoiding Conflicts
+thumb: cover.jpg
+index:
+  llm: false
+  seo: true
 weight: 1
-author: 
-    - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+author:
+  - almuhdilkarim
+description: Practice basic habits for syncing changes across devices and preventing accidental overwrites or missing files.
 ---
 
 ## Heading

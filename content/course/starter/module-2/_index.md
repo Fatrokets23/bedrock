@@ -4,11 +4,11 @@ feat:
     file: "cover.jpg"
     desc: "cover.jpg"
 draft: false
-title: "Module Kursus"
-label: "Pengenalan"
-group: "yuros"
+title: "Digital Library & Archive Foundations"
+label: "foundation"
+group: "radova"
 owner: "Al Muhdil Karim"
-level: expert
+level: starter
 certs: false
 forum: "_-K1zvYW"
 class:
@@ -29,8 +29,8 @@ index:
     seo: true
 author:
   - almuhdikkarim
-report: "yuros-website/comment"
-github: "https://github.com/yuros-rogerlabor/packers"
+report: "https://radova.org"
+github: "https://github.com/radova-core/padrocks"
 require:
     - icon: book
       head: Operating System

@@ -1,14 +1,14 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
-thumb: "cover.jpg"
-index: 
-    llm: false
-    seo: true
+title: Audit Logging & Security Reviews
+thumb: cover.jpg
+index:
+  llm: false
+  seo: true
 weight: 1
-author: 
-    - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+author:
+  - almuhdilkarim
+description: Track repository changes, monitor access anomalies, and generate clean audit reports for institutional governance.
 ---
 
 ## Heading

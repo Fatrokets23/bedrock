@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "Introduction to the Radova Ecosystem"
 thumb: "cover.jpg"
 index: 
     llm: false
@@ -8,7 +8,7 @@ index:
 weight: 1
 author: 
     - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+description: "Explore Radova's vision, architecture, and how its integrated ecosystem supports library, archive, and digital asset management."
 ---
 
 ## Heading

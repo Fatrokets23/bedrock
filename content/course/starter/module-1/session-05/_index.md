@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "Essential Built-in Institutional Apps"
 thumb: "cover.jpg"
 index: 
     llm: false
@@ -8,7 +8,7 @@ index:
 weight: 1
 author: 
     - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+description: "Get hands-on with Radova's built-in applications for managing documents, organizing files, and handling everyday collection tasks."
 ---
 
 ## Heading
