@@ -13,18 +13,24 @@ languages:
     title: Radova Linux
     menus:
       main:
-        - name: Guides
-          pageRef: /packer
+        - name: Events
+          pageRef: /events
           weight: 1
         - name: Academy
           pageRef: /course
           weight: 2
-        - name: Events
-          pageRef: /events
+        - name: Security
+          pageRef: /secure
           weight: 3
         - name: Latest
           pageRef: /update
           weight: 4
+        - name: Tutorial
+          pageRef: /tutorial
+          weight: 5
+        - name: Documentation
+          pageRef: /guides
+          weight: 6
       drop:
         - name: About
           pageRef: /involve
@@ -44,18 +50,24 @@ languages:
     title: Linux Radova 
     menus:
       main:
-        - name: Panduan
-          pageRef: /packer
+        - name: Agenda
+          pageRef: /events
           weight: 1
         - name: Akademi
           pageRef: /course
           weight: 2
-        - name: Events
-          pageRef: /events
+        - name: Keamanan
+          pageRef: /secure
           weight: 3
-        - name: Latest
+        - name: Berita
           pageRef: /update
           weight: 4
+        - name: Tutorial
+          pageRef: /tutorial
+          weight: 5
+        - name: Dokumentasi
+          pageRef: /guides
+          weight: 6
       drop:
         - name: About
           pageRef: /involve
@@ -75,18 +87,24 @@ languages:
     title: Linux Radova 
     menus:
       main:
-        - name: Packages
-          pageRef: /packer
+        - name: Agenda
+          pageRef: /events
           weight: 1
-        - name: Learning
+        - name: Akademi
           pageRef: /course
           weight: 2
-        - name: Events
-          pageRef: /events
+        - name: Keamanan
+          pageRef: /secure
           weight: 3
-        - name: Latest
+        - name: Berita
           pageRef: /update
           weight: 4
+        - name: Tutorial
+          pageRef: /tutorial
+          weight: 5
+        - name: Dokumentasi
+          pageRef: /guides
+          weight: 6
       drop:
         - name: About
           pageRef: /involve
