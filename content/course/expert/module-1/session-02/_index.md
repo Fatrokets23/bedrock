@@ -1,14 +1,14 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "Network Security for Radova Linux"
 thumb: "cover.jpg"
 index: 
     llm: false
     seo: true
 weight: 1
 author: 
-    - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+    - "achmadbaihaqi"
+description: "learn path for network security in radova linux"
 ---
 
 ## Heading
