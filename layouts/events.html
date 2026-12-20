@@ -20,7 +20,7 @@
 
         <div class="siderow grid grid-cols-12 gap-12 mb-12">
             <div class="left col-span-4">
-               MENU
+                {{- partial "model/events/sidenav.html" . -}}
             </div>
             <div class="main col-span-8">
                 {{- partial "model/events/timeline.html" . -}}
