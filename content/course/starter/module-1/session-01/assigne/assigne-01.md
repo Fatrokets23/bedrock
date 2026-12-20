@@ -1,7 +1,7 @@
 ---
-date: 2023-01-01T08:00:00-07:00
+date: 2026-12-01T08:00:00-07:00
 draft: false
-title: "Assigne 1"
+title: "Digital Library Foundations: Organizing Collections with Radova"
 stage: 1
 grade: 70
 group: true
