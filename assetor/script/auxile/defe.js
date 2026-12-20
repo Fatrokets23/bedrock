@@ -23,6 +23,21 @@ document.addEventListener("click", (event) => {
     list.hidden = true;
     document.getElementById("lang-toggle")?.setAttribute("aria-expanded", "false");
   }
+
+  const navToggle = event.target.closest("#nav-toggle");
+  const nav = document.getElementById("primary-nav");
+
+  if (navToggle && nav) {
+    const nextOpen = nav.classList.contains("hidden");
+    nav.classList.toggle("hidden", !nextOpen);
+    navToggle.setAttribute("aria-expanded", String(nextOpen));
+    return;
+  }
+
+  if (nav && !nav.classList.contains("hidden") && !event.target.closest("#primary-nav")) {
+    nav.classList.add("hidden");
+    document.getElementById("nav-toggle")?.setAttribute("aria-expanded", "false");
+  }
 });
 
 document.addEventListener("htmx:afterSwap", (event) => {
@@ -40,4 +55,9 @@ document.addEventListener("htmx:afterSwap", (event) => {
   const toggle = document.getElementById("lang-toggle");
   if (list) list.hidden = true;
   if (toggle) toggle.setAttribute("aria-expanded", "false");
+
+  const nav = document.getElementById("primary-nav");
+  const navToggle = document.getElementById("nav-toggle");
+  if (nav) nav.classList.add("hidden");
+  if (navToggle) navToggle.setAttribute("aria-expanded", "false");
 });

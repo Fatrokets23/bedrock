@@ -1,7 +1,5 @@
 header {
-    top: 0;
     min-height: 58px;
-    position: sticky;
     box-sizing: border-box;
     background: var(--surface-900);
     padding-inline: var(--section-gaps);
@@ -13,26 +11,22 @@ header {
     color: var(--text-primary-900);
 }
 
-
-:root[data-theme="dark"] .brand-name,
-:root[data-theme="dark"] .nav-list a {
+.nav-toggle {
+    background: transparent;
     color: var(--text-primary-900);
+    border: 1px solid var(--border-line);
+    cursor: pointer;
 }
 
-
 .header-menu {
-
-    flex: 1;
-
-    .nav-list {
-        list-style: none;
-    }
+    flex-grow: 1;
+    min-width: 11rem;
+    top: calc(100% + 0.5rem);
+    inset-inline-end: var(--section-gaps);
+    background: var(--surface-900);
 
     .nav-list a {
-        font-weight: 500;
-        padding: 6px 0;
-        color: var(--navy-900);
-        font-family: var(--font-body);
+        color: var(--text-primary-900);
     }
 
     .nav-list a:hover {
@@ -40,11 +34,20 @@ header {
     }
 
     .nav-list a[aria-current="page"] {
-        text-decoration: underline;
         text-decoration-color: var(--red-600);
         text-decoration-thickness: 2px;
-        text-underline-offset: 6px;
     }
+}
+
+header .peel {
+    border: 1px solid var(--border-line);
+}
+
+.theme-mode-change {
+    background: transparent;
+    color: var(--text-primary-900);
+    border: 0;
+    cursor: pointer;
 }
 
 :root[data-theme="dark"] .site-header .nav-list a[aria-current="page"] {
@@ -75,7 +78,6 @@ header .peel {
 
 /* laguage */
 .navi-lang {
-
     .lang-list {
         min-width: 11rem;
         inset-inline-end: 0;
@@ -89,25 +91,24 @@ header .peel {
 
     .lang-menu .lang-list a {
         padding: 0.55rem 0.75rem;
-        cursor: pointer;
-    }
-
-    :root[data-theme="dark"] .lang-menu .lang-list a {
         color: var(--text-primary-900);
+        cursor: pointer;
     }
 
     .btn-lang {
         border: 0;
+        color: var(--text-primary-900);
         background-color: var(--surface-900);
         padding: 8px 14px;
         cursor: pointer;
     }
 
     .btn-lang:hover {
-        border-color: var(--red-600);
         color: var(--red-600);
+        background-color: var(--surface-800);
     }
 }
+
 
 :root[data-theme="dark"] button.btn-lang:hover {
     background-color: #17111F;
