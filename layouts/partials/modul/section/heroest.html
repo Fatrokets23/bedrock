@@ -5,13 +5,13 @@
 				{{- $page := $ -}}
 				<div class="hero-media">
 					{{- with .light -}}
-						{{- $light := $page.Resources.Get . | default (resources.Get .) -}}
+						{{- $light := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
 						{{- with $light -}}
 							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-light w-full" loading="eager" decoding="async">
 						{{- end -}}
 					{{- end -}}
 					{{- with .darks -}}
-						{{- $dark := $page.Resources.Get . | default (resources.Get .) -}}
+						{{- $dark := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
 						{{- with $dark -}}
 							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-darks w-full" loading="eager" decoding="async">
 						{{- end -}}

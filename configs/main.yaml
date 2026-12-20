@@ -17,20 +17,17 @@ languages:
           pageRef: /events
           weight: 1
         - name: Academy
-          pageRef: /course
+          pageRef: /learner
           weight: 2
         - name: Security
           pageRef: /secure
           weight: 3
         - name: Latest
-          pageRef: /update
+          pageRef: /latest
           weight: 4
-        - name: Tutorial
-          pageRef: /tutorial
-          weight: 5
-        - name: Documentation
+        - name: Guides
           pageRef: /guides
-          weight: 6
+          weight: 5
       drop:
         - name: About
           pageRef: /involve
@@ -54,20 +51,17 @@ languages:
           pageRef: /events
           weight: 1
         - name: Akademi
-          pageRef: /course
+          pageRef: /learner
           weight: 2
         - name: Keamanan
           pageRef: /secure
           weight: 3
         - name: Berita
-          pageRef: /update
+          pageRef: /latest
           weight: 4
-        - name: Tutorial
-          pageRef: /tutorial
-          weight: 5
-        - name: Dokumentasi
+        - name: Guides
           pageRef: /guides
-          weight: 6
+          weight: 5
       drop:
         - name: About
           pageRef: /involve
@@ -91,20 +85,17 @@ languages:
           pageRef: /events
           weight: 1
         - name: Akademi
-          pageRef: /course
+          pageRef: /learner
           weight: 2
         - name: Keamanan
           pageRef: /secure
           weight: 3
         - name: Berita
-          pageRef: /update
+          pageRef: /latest
           weight: 4
-        - name: Tutorial
-          pageRef: /tutorial
-          weight: 5
-        - name: Dokumentasi
+        - name: Guides
           pageRef: /guides
-          weight: 6
+          weight: 5
       drop:
         - name: About
           pageRef: /involve
