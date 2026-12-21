@@ -68,7 +68,7 @@
 					<h3 class="card-title pt-4 pb-2">
 						<a class="text-xl" href="{{- $event.RelPermalink -}}">{{- $event.Title -}}</a>
 					</h3>
-					{{- with (or $event.Params.description $event.Summary) -}}
+					{{- with (or $event.Description $event.Summary) -}}
 					<p class="desc pb-4">{{- . | plainify | truncate 160 -}}</p>
 					{{- end -}}
 
@@ -176,7 +176,7 @@
 						{{- with $detail.venue -}}
 							{{- $calLocation = cond (isset . "addr") (printf "%s, %s" .name .addr) .name -}}
 						{{- end -}}
-						{{- $descText := or $event.Params.description $event.Summary | plainify -}}
+						{{- $descText := or $event.Description $event.Summary | plainify -}}
 						{{- $calDesc := printf "%s\n\nDetails: %s" $descText $event.Permalink -}}
 						{{- $uid := cond (ne $event.File nil) $event.File.UniqueID $event.RelPermalink -}}
 						{{- $icsName := cond (ne $event.File nil) $event.File.BaseFileName "event" -}}
