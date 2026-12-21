@@ -5,11 +5,12 @@ feat:
   desc: cover.jpg
 draft: false
 title: Working Together with Radova
-label: Team Collaboration
+chors: Team Collaboration
 group: radova
 owner: Al Muhdil Karim
 level: starter
 certs: false
+price: 0
 forum: _-K1zvYW
 class:
   - room: A

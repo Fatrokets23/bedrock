@@ -5,11 +5,12 @@ feat:
   desc: cover.jpg
 draft: false
 title: Digitizing Collections with Radova
-label: Digital Preservation
+chors: Digital Preservation
 group: radova
 owner: Al Muhdil Karim
 level: starter
 certs: false
+price: 0
 forum: _-K1zvYW
 class:
   - room: A

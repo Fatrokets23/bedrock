@@ -5,11 +5,11 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Getting Started with Radova OS & Core Apps"
-label: "Introduction"
+chors: "Introduction"
 group: "radova"
 owner: "Al Muhdil Karim"
 level: starter
-certs: false
+certs: 'Profesional'
 forum: "_-K1zvYW"
 class:
     - room: A

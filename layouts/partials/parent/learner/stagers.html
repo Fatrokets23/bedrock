@@ -10,7 +10,7 @@
                 <div class="suber mx-8">
                     <h2 class="flex items-start leads text-2xl fw-400 pt-4">{{ .lead }}</h2>
                 </div>
-                <ul class="porto grid grid-cols-3 gap-12 py-8 px-8">
+                <ul class="porto grid grid-cols-4 gap-6 py-8 px-8">
                     
                     {{- $lists := where (where site.Pages "Section" "course") "Kind" "section" -}}
                     {{- $match := where $lists "Params.level" .name -}}
@@ -20,42 +20,61 @@
                             <article>
                                 <a href="{{ .RelPermalink }}" aria-label="Buka {{ .Title }}">
 
-                                    {{- $cover := "" -}}
-                                    {{- if .Params.feat.file -}}
-                                        {{- with .Resources.GetMatch .Params.feat.file -}}
+                                    {{- $cover := "/fallback/course.jpg" | relURL -}}
+                                    {{- with .Params.feat.file -}}
+                                        {{- with or ($.Resources.GetMatch .) (resources.Get .) -}}
                                             {{- $cover = .RelPermalink -}}
-                                        {{- else -}}
-                                            {{- $cover = printf "%s%s" .RelPermalink .Params.feat.file -}}
                                         {{- end -}}
                                     {{- end -}}
 
-                                    <div class="card-body">
-                                        <div class="card-meta-top">
-                                            {{- with .Params.group -}}
-                                            <span class="group">{{ . | upper }}</span>
+                                    <div class="card-body p-3 flex">
+                                        <div class="meta-top mb-3 flex justify-between items-center">
+                                            {{- with .Params.chors -}}
+                                                <span class="group fw-600 text-xss">{{ . | upper }}</span>
                                             {{- end -}}
                                             {{- if .Sections -}}
-                                            <span class="sessions">{{ len .Sections }} Session</span>
+                                                <span class="sessions text-xs">{{ len .Sections }} Session</span>
                                             {{- end -}}
                                         </div>
 
-                                        <h3 class="card-title">
-                                            {{ .Title }}
-                                        </h3>
+                                        <figure class="feat mb-3">
+                                            <img class="w-full" src="{{ $cover }}" alt="Radova course thumb for {{ .Title }}">
+                                        </figure>
+
+                                        <h3 class="lead text-md mb-1 fw-600">{{ .Title }}</h3>
 
                                         {{- with .Description -}}
-                                        <p class="card-desc">{{ . }}</p>
+                                            <p class="desc text-sm mb-2">{{ . }}</p>
                                         {{- end -}}
 
-                                        <div class="card-footer">
-                                            {{- with .Params.owner -}}
-                                            <div class="instructor">
-                                                <span class="label-small">Instruktur</span>
-                                                <span class="instructor-name">{{ . }}</span>
+                                        {{- if or ( .Params.owner ) ( .Params.certs ) -}}
+                                            <div class="flex gain justify-between pt-3 pb-4">
+                                                {{- with .Params.owner -}}
+                                                <div class="owner">
+                                                    <div class="label text-xs">Instructor</div>
+                                                    <span class="name fw-600 text-xs">{{ . }}</span>
+                                                </div>
+                                                {{- end -}}
+                                                <div class="certs">
+                                                    <div class="label text-xs">Certificate</div>
+                                                    {{- with .Params.certs -}}
+                                                        <span class="name fw-600 text-xs">{{ . }}</span>
+                                                    {{- else -}}
+                                                        <span class="name fw-600 text-xs">None</span>
+                                                    {{- end -}}
+                                                </div>
                                             </div>
-                                            {{- end -}}
+                                        {{- end -}}
 
-                                            <div href="{{ .RelPermalink }}" class="card-cta" aria-label="Buka {{ .Title }}">
+                                        <div class="foot flex justify-between items-end pt-4 gap-3 fw-600">
+                                            <div class="acted text-sm" aria-label="Course Price">
+                                                {{- with .Params.price -}}
+                                                    {{- lang.FormatCurrency 2 "USD" . -}}
+                                                {{- else -}}
+                                                    Open Access
+                                                {{- end -}}
+                                            </div>
+                                            <div href="{{ .RelPermalink }}" class="acted text-sm" aria-label="Open {{ .Title }}">
                                                 Enroll <i class="ph ph-arrow-right"></i>
                                             </div>
                                         </div>

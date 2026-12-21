@@ -10,6 +10,7 @@ group: "radova"
 owner: "Achmad Baihaqi"
 level: expert
 certs: false
+price: 10
 forum: "_-K1zvYW"
 class:
     - room: A

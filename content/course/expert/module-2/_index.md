@@ -4,12 +4,13 @@ feat:
     file: "cover.jpg"
     desc: "cover.jpg"
 draft: false
-title: "Advanced Linux System Architecture"
-label: "system"
-group: "radova"
-owner: "Achmad Baihaqi"
+title: "Module Kursus"
+chors: "Pengenalan"
+group: "yuros"
+owner: "Al Muhdil Karim"
 level: expert
 certs: false
+price: 0
 forum: "_-K1zvYW"
 class:
     - room: A
