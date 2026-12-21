@@ -14,10 +14,10 @@ title: "Security Administration for Radova"
 location: "Padang"
 documentation:
 image:
-    src: ""
-    alt: ""
+    src: "mp.4"
+    alt: "mp.4"
 video:
-    src: ""
+    src: "mp.4"
     type: "video/mp4"
 terms: "Advance Security"
 owner: "Achmad Baihaqi"
