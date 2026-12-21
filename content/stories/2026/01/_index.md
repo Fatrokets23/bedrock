@@ -1,25 +1,25 @@
 ---
-date: 2025-08-09T07:00:00-07:00
+date: 2025-08-10T09:00:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
-  capt: "caption data"
+  file: "network-banner.webp"
+  desc: "Radova Network & Firewall Workshop Banner"
+  capt: "Networking basics with Radova"
 draft: false
-title: "Security Administration for Radova"
+title: "Network & Firewall Configuration on Radova"
 category:
   - "linux"
-  - "package"
+  - "networking"
   - "tech"
 tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
-read_duration: 2m
-terms: "Advance Security"
-owner: "Hydar Kamil"
-description: "This is contain security administration for radova linux, include data security, network security and security audit"
+  - "firewall"
+  - "nftables"
+  - "linux networking"
+read_duration: 4m
+terms: "Network Security"
+owner: "Ahmad Bayhaqi"
+description: "A practical guide to managing network interfaces, configuring nftables firewalls, and securing remote access on Radova Linux."
 ---
