@@ -1,11 +1,18 @@
 ---
+date: 2026-12-09T07:00:00-07:00
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
+meta:
+  file: "image.webp"
+  desc: "Why Radova Chose a Modern Icon Design for Visual Consistency on Linux Banner"
+  capt: "caption data"
+draft: false
 title: "Why Radova Chose a Modern Icon Design for Visual Consistency on Linux"
-author: "Hisyam Habiburahman"
-date: "2026-12-11"
-location: "Bambu Apus, Tangerang Selatan, Indonesia"
-sources: "Haidar Kamil"
-keywords: [technology, Linux, opensource]
-status: "draft"
+terms: "technology, Linux, opensource"
+owner: "Hisyam Habiburahman"
+description: "Why Radova chose a modern, unified icon design to improve visual consistency across mixed toolkits and high-DPI displays on Linux."
 ---
 
 # Why Radova Chose a Modern Icon Design for Visual Consistency on Linux
