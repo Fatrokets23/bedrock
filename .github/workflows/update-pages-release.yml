@@ -45,3 +45,5 @@ jobs:
           git add -A
           git commit -m "chore: deploy build output"
           git push --force "https://x-access-token:${{ steps.app-token.outputs.token }}@https://github.com{{ secrets.APPS_HOST }}/${{ secrets.APPS_REPO }}.git" webi
+
+
