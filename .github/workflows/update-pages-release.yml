@@ -21,11 +21,11 @@ jobs:
 
       - name: Install Hugo & Dart Sass
         run: |
-          # Install Hugo v0.171.1 (Standard edition)
-          curl -sL https://github.com | sudo tar -xz -C /usr/local/bin hugo
+          # Install Hugo v0.171.1
+          curl -fsSL https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_Linux-64bit.tar.gz | sudo tar -xz -C /usr/local/bin hugo
           
           # Install Dart Sass
-          curl -sL https://github.com | sudo tar -xz -C /usr/local
+          curl -fsSL https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-android-x64.tar.gz | sudo tar -xz -C /usr/local
           echo "/usr/local/dart-sass" >> "$GITHUB_PATH"
 
       - name: Build site
