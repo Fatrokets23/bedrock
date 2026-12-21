@@ -1,0 +1,72 @@
+
+<section class="stagers">
+    <ul class="wrap">
+    {{- range .Params.level -}}
+        <li class="struct flex items-start">
+            <div class="boxes level px-4 py-12">
+                <h2 class="title text-xl capitalize">{{ .name }}</h2>
+            </div>
+            <div class="boxes lists">
+                <div class="suber mx-8">
+                    <h2 class="flex items-start leads text-2xl fw-400 pt-4">{{ .lead }}</h2>
+                </div>
+                <ul class="porto grid grid-cols-3 gap-12 py-8 px-8">
+                    
+                    {{- $lists := where (where site.Pages "Section" "course") "Kind" "section" -}}
+                    {{- $match := where $lists "Params.level" .name -}}
+
+                    {{- range $match -}}
+                        <li class="item card">
+                            <article>
+                                <a href="{{ .RelPermalink }}" aria-label="Buka {{ .Title }}">
+
+                                    {{- $cover := "" -}}
+                                    {{- if .Params.feat.file -}}
+                                        {{- with .Resources.GetMatch .Params.feat.file -}}
+                                            {{- $cover = .RelPermalink -}}
+                                        {{- else -}}
+                                            {{- $cover = printf "%s%s" .RelPermalink .Params.feat.file -}}
+                                        {{- end -}}
+                                    {{- end -}}
+
+                                    <div class="card-body">
+                                        <div class="card-meta-top">
+                                            {{- with .Params.group -}}
+                                            <span class="group">{{ . | upper }}</span>
+                                            {{- end -}}
+                                            {{- if .Sections -}}
+                                            <span class="sessions">{{ len .Sections }} Session</span>
+                                            {{- end -}}
+                                        </div>
+
+                                        <h3 class="card-title">
+                                            {{ .Title }}
+                                        </h3>
+
+                                        {{- with .Description -}}
+                                        <p class="card-desc">{{ . }}</p>
+                                        {{- end -}}
+
+                                        <div class="card-footer">
+                                            {{- with .Params.owner -}}
+                                            <div class="instructor">
+                                                <span class="label-small">Instruktur</span>
+                                                <span class="instructor-name">{{ . }}</span>
+                                            </div>
+                                            {{- end -}}
+
+                                            <div href="{{ .RelPermalink }}" class="card-cta" aria-label="Buka {{ .Title }}">
+                                                Enroll <i class="ph ph-arrow-right"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+                        </li>
+                    {{- end -}}
+                </ul>
+            </div>
+        </li>
+    {{- end -}}
+    </ul>
+</section>

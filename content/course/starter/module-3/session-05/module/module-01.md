@@ -1,13 +1,13 @@
 ---
 draft: false
-title: "Module 1 Session 1"
+title: Getting Help & Joining the Radova Community
 stage: 1
 lease: 2026-02-21T08:00:00-07:00
 close: 2026-02-24T08:00:00-07:00
-author: 
-    - "almuhdilkarim"
+author:
+  - almuhdilkarim
 lastmod: 2026-02-21T08:00:00-07:00
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+description: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor.
 ---
 
 
