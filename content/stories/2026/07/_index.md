@@ -1,25 +1,25 @@
 ---
-date: 2025-08-14T13:15:00-07:00
+date: 2025-07-19T14:40:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "pkg-banner.webp"
-  desc: "Radova Package Management Workshop Banner"
-  capt: "Software installation guide"
+  file: "noctalia-story-banner.webp"
+  desc: "From Broken Rice to Clean Noctalia Desktop"
+  capt: "How our daily desktop workflow finally clicked"
 draft: false
-title: "Managing Packages and Apps in Radova Linux"
+title: "Why I Stopped Hopping Distros After Building on Noctalia"
 category:
-  - "linux"
-  - "package"
-  - "tutorial"
+  - "stories"
+  - "desktop"
+  - "lifestyle"
 tags:
-  - "flatpak"
-  - "appimage"
-  - "package manager"
-read_duration: 3m
-terms: "Package Management"
-owner: "Iksan"
-description: "Learn how to install, update, and isolate applications cleanly using native packages, Flatpak, and AppImage on Radova Linux."
+  - "noctalia"
+  - "wayland"
+  - "reflection"
+read_duration: 4m
+terms: "Personal Story"
+owner: "Rakha Herlambang"
+description: "After years of endlessly tweaking config files and breaking things right before deadlines, I finally found a calm, distraction-free flow on Radova."
 ---
