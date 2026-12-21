@@ -1,11 +1,13 @@
 ---
 date: 2025-08-09T07:00:00-07:00
 feat: 
-    file: "cover.jpg"
-    desc: "cover.jpg"
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 draft: false
 title: "Security Administration for Radova"
 terms: "Advance Security"
