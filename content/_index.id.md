@@ -30,7 +30,7 @@ rail_1:
       lead: "Pemakaian Untuk Kebutuhan Harian"
       icon: "ph-desktop"
       desc:
-        - "Raskan kemudahan akses ke berbagai aplikasi open source dan toolchain yang populer."
+        - Nikmati sistem operasi yang simpel dan ringan, lengkap dengan akses mudah ke beragam aplikasi open source dan toolchain populer.
       path:
         - name: "Jelajahi"
           link: "/download/desktop"
@@ -46,7 +46,7 @@ rail_1:
       lead: "Sistem Audit Keamanan dan Pengujian Penetrasi"
       icon: "ph-desktop"
       desc:
-        - "Gunakan sistem operasi yang sama sejak tahap pengembangan hingga penerapan, dengan risiko celah serangan yang minimal."
+        - "Nikmati sistem operasi yang sama sejak tahap pengembangan hingga penerapan, dengan risiko celah serangan yang minimal."
       path:
         - name: "Jelajahi"
           link: "/core"
@@ -54,10 +54,10 @@ rail_1:
           link: "/download/desktop"
     - type: "Server"
       name: "SUMATERA"
-      lead: "Otomasi Galeri, Arsip, Perpustakaan, dan Museum"
+      lead: "Sistem Otomasi Galeri, Arsip, Perpustakaan, dan Museum"
       icon: "ph-hard-drives"
       desc:
-        - "Jalankan beban kerja secara cepat, efisien, dan mudah diskalakan."
+        - "Jalankan berbagai pekerjaan anda secara cepat, efisien, dan mudah."
         - "Sudah terintegrasi dengan berbagai layanan open source dan komersial terbaik, termasuk PostgreSQL, Ceph, dan Kubernetes."
       path:
         - name: "Jelajahi"
@@ -71,7 +71,7 @@ rail_1:
       lead: "Sistem Otomasi Bisnis Skala Kecil"
       icon: "ph-hard-drives"
       desc:
-        - "Image siap pakai untuk berbagai penyedia cloud utama dengan fondasi sistem yang telah diperkuat keamanannya."
+        - "Image siap pakai untuk berbagai penyedia cloud dengan fondasi sistem yang telah diperkuat keamanannya."
       path:
         - name: "Jelajahi"
           link: "/cloud/public-cloud"
@@ -84,7 +84,7 @@ rail_1:
       lead: "Samapaikan Apa Yang Anda Butuhkan"
       icon: "ph-table"
       desc:
-        - "Gunakan OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minimal."
+        - "Nikmati OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minim."
       path:
         - name: "Ajukan Ide Mu"
           link: "/core"
@@ -93,7 +93,7 @@ rail_1:
       lead: "Samapaikan Apa Yang Anda Butuhkan"
       icon: "ph-table"
       desc:
-        - "Gunakan OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minimal."
+        - "Nikmati OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minim."
       path:
         - name: "Ajukan Ide Mu"
           link: "/core"
@@ -106,13 +106,13 @@ lead_2:
 feat_1:
     - iter: "01"
       lead: Performance
-      desc: Bebas proses latar belakang yang membebani — perangkat jadi lebih gesit mengolah katalog besar dan file media.
+      desc: Minim beban di latar belakang perangkat sehingga tetap ringan dan cepat saat mengelola arsip serta file media berukuran besar.
     - iter: "02"
       lead: Hardening
-      desc: Melindungi basis data institusi dan arsip lokal dengan keamanan kernel Linux serta kontrol akses yang ketat.
+      desc: Melindungi data institusi dan arsip lokal anda dengan keamanan kernel Linux serta kontrol akses yang ketat.
     - iter: "03"
       lead: Hackable
-      desc: Unggah, tandai, dan telusuri kembali seluruh aset institusi melalui aplikasi terpusat.
+      desc: Nikmati kemudahan mengelola seluruh aset, katalog, dan arsip institusi dari satu aplikasi, dengan mudah.
     - iter: "04"
       lead: Prevention
       desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
