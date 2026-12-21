@@ -5,11 +5,12 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Security Administration for Radova"
-label: "Advance Security"
+chors: "Advance Security"
 group: "radova"
 owner: "Achmad Baihaqi"
 level: expert
 certs: false
+price: 10
 forum: "_-K1zvYW"
 class:
     - room: A

@@ -5,11 +5,12 @@ feat:
   desc: cover.jpg
 draft: false
 title: Long-Term Digital Preservation & Archival Integrity
-label: Archival Integrity
+chors: Archival Integrity
 group: radova
 owner: Al Muhdil Karim
 level: philos
 certs: false
+price: 0
 forum: _-K1zvYW
 class:
   - room: A

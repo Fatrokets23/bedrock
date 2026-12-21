@@ -1,5 +1,6 @@
 ---
 title: "Awal Mula Ide Sistem Operasi"
+date: 
 location: "Padang"
 description:
   "Berawal dari obrolan bersama teman kuliah jurusan Sistem Informasi saat hujan

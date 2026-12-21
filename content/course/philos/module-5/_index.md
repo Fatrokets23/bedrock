@@ -5,11 +5,12 @@ feat:
   desc: cover.jpg
 draft: false
 title: Developing & Packaging for the Radova Ecosystem
-label: Ecosystem Dev
+chors: Ecosystem Dev
 group: radova
 owner: Al Muhdil Karim
 level: philos
 certs: false
+price: 0
 forum: _-K1zvYW
 class:
   - room: A

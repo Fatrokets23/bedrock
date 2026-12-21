@@ -5,11 +5,12 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Linux Security & Reliability Engineering"
-label: "Security"
+chors: "Security"
 group: "radova"
 owner: "Achmad Baihaqi"
 level: legion
 certs: false
+price: 0
 forum: "_-K1zvYW"
 class:
     - room: A

@@ -5,11 +5,12 @@ feat:
   desc: cover.jpg
 draft: false
 title: Automating Metadata & Ingestion Pipelines
-label: Data Automation
+chors: Data Automation
 group: radova
 owner: Al Muhdil Karim
 level: philos
 certs: false
+price: 0
 forum: _-K1zvYW
 class:
   - room: A
