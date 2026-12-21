@@ -10,7 +10,6 @@ meta:
   capt: "caption data"
 draft: false
 title: "Security Administration for Radova"
-thumbnail: "/home/image.jpg"
 category:
   - "linux"
   - "package"
@@ -22,5 +21,5 @@ tags:
 read_duration: 2m
 terms: "Advance Security"
 owner: "Hydar Kamil"
-description: "This course is contain security administration for radova linux, include data security, network security and security audit"
+description: "This is contain security administration for radova linux, include data security, network security and security audit"
 ---
