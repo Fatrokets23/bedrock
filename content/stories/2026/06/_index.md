@@ -1,25 +1,25 @@
 ---
-date: 2025-08-09T07:00:00-07:00
+date: 2025-06-11T21:15:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "security-banner.webp"
-  desc: "Welcome to Radova Security Workshop Banner"
-  capt: "Advance security overview"
+  file: "ssh-story-banner.webp"
+  desc: "Late Night Server Rescue Story"
+  capt: "The night we locked down our first Radova server"
 draft: false
-title: "Security Administration for Radova"
+title: "The Night We Almost Locked Ourselves Out of the Server"
 category:
+  - "stories"
   - "linux"
-  - "security"
-  - "tech"
+  - "journey"
 tags:
-  - "hardening"
-  - "audit"
-  - "zero-trust"
-read_duration: 5m
-terms: "Advance Security"
-owner: "Haydar Kamil"
-description: "Covers essential security administration for Radova Linux, including kernel access controls, data protection, and routine security audits."
+  - "ssh"
+  - "behind-the-scenes"
+  - "experience"
+read_duration: 3m
+terms: "Community Story"
+owner: "Ahmad Bayhaqi"
+description: "A candid story about testing strict SSH rules at 2 AM, making a tiny typo in the config, and the lesson that changed how we deploy Radova."
 ---
