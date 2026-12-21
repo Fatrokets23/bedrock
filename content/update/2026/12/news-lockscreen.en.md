@@ -1,15 +1,18 @@
 ---
+date: 2026-12-11T07:00:00-07:00
+feat:
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
+meta:
+  file: "image.webp"
+  desc: "Radova Linux Login and Lockscreen Interface Banner"
+  capt: "caption data"
+draft: true
 title: "Cleaner and More Distinctive, Radova Linux Overhauls Its Login and Lockscreen Interface to Match Its Signature Design"
-author: "Sultan Fajar Ramadhan"
-date: "2026-12-11"
-location: "bambu apus, Pamulang, Tangerang Selatan, Banten, Indonesia"
-media:
-    filename: [image.jpg, video.mp4]
-    caption: "foto seorang sedang makan"
-    credit: "sumber gambar"
-sources: [https://linksumber, orang yang di wawancara]
-keywords: [sports, technology, politics]
-status: [draft, published, aborted]
+terms: "technology, Linux, design"
+owner: "Sultan Fajar Ramadhan"
+description: "Radova Linux refreshes its login and lockscreen interfaces with a cleaner, more cohesive design aligned with the platform's signature visual identity."
 ---
 
 ## Cleaner and More Distinctive, Radova Linux Overhauls Its Login and Lockscreen Interface to Match Its Signature Design
