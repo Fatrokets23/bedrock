@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "System Auditing & Vulnerability Research"
 thumb: "cover.jpg"
 index: 
     llm: false
@@ -8,7 +8,7 @@ index:
 weight: 1
 author: 
     - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+description: "Attack surface analysis, CVE research, auditd, vulnerability assessment"
 ---
 
 ## Heading

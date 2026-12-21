@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "Advanced Linux Networking"
 thumb: "cover.jpg"
 index: 
     llm: false
@@ -8,7 +8,7 @@ index:
 weight: 1
 author: 
     - "almuhdilkarim"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam libero et magna suscipit vestibulum. Suspendisse condimentum ipsum vel mi luctus, nec ornare est porttitor."
+description: "Network namespaces, nftables, routing, VLAN, VXLAN, eBPF"
 ---
 
 ## Heading
