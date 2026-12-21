@@ -11,6 +11,13 @@ meta:
 draft: false
 title: "Launching the Very First Radova Package Mirror"
 location: "Bandung"
+documentation:
+  image:
+    src: ""
+    alt: ""
+  video:
+    src: ""
+    type: "video/mp4"
 terms: "Infrastructure"
 owner: "Iksan"
 description: "The story behind setting up our first public repository mirror and shipping native, Flatpak, and AppImage support to early testers."
