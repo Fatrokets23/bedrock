@@ -7,15 +7,15 @@ heros:
         darks: home-dark.png
         light: home-light.png 
     action_1:
-        name: Exploration
+        name: Download Radova
         icon: ph-rocket-launch
         link: https://test.com
     action_2:
-        name: Community
+        name: Explore Radovers
         icon: ph-users
         link: https://test.com 
     init: init 1
-    peel: Ready to Rock
+    peel: RADOVA LINUX
     desc: Radova Linux is engineered for libraries, archives, museums, and institutional repositories — combining zero-trust security with -to-use information management out of the box.
 lead_1:
     lead_bold: No Single Blueprint

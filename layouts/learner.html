@@ -2,7 +2,7 @@
 
 {{- define "inline" -}}
 
-    {{- with resources.Get "script/model/upfront/head.scss" -}}
+    {{- with resources.Get "script/parent/learner/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -15,20 +15,21 @@
 {{- define "main" -}}
 
     {{- partial "modul/section/heroest.html" . -}}
-    
+    {{- partial "parent/learner/stagers.html" . -}}
     
 {{- end -}}
 
 
 {{- define "defers" -}}
 
-    {{- with resources.Get "script/model/upfront/defe.scss" -}}
+    {{- with resources.Get "script/parent/learner/defe.scss" -}}
+    OK
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
 
-    {{- with resources.Get "script/model/upfront/defe.js" -}}
+    {{- with resources.Get "script/parent/learner/defe.js" -}}
         {{- $jsx := . -}}
         {{- if hugo.IsProduction -}}
         {{- $jsx = . | minify | fingerprint -}}

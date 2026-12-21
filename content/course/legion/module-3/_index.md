@@ -8,7 +8,7 @@ title: "Module Kursus"
 label: "Pengenalan"
 group: "yuros"
 owner: "Al Muhdil Karim"
-level: expert
+level: legion
 certs: false
 forum: "_-K1zvYW"
 class:

@@ -154,6 +154,8 @@ $shadows: (
 		.#{$sel-prefix}gap-#{$key} { gap: $val; }
 		.#{$sel-prefix}p-#{$key} { padding: $val; }
 		.#{$sel-prefix}pt-#{$key} { padding-top: $val; }
+		.#{$sel-prefix}pr-#{$key} { padding-right: $val; }
+		.#{$sel-prefix}pl-#{$key} { padding-left: $val; }
 		.#{$sel-prefix}pb-#{$key} { padding-bottom: $val; }
 		.#{$sel-prefix}px-#{$key} { padding-inline: $val; }
 		.#{$sel-prefix}py-#{$key} { padding-block: $val; }
