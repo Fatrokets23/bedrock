@@ -1,22 +1,22 @@
 ---
-date: 2026-02-10T07:00:00Z
+date: 2026-01-08T07:00:00Z
 feat:
-  file: "cover.jpg"
-  desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-  capt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  file: "image-wallpaper-1.png"
+  desc: "How to change wallpaper in Noctalia thumbnail"
+  capt: "Change desktop wallpaper in Noctalia (Radova OS)"
 meta:
-  file: "image.webp"
-  desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  file: "image-wallpaper-1.png"
+  desc: "How to change wallpaper in Noctalia banner"
   capt: "Radova OS Tutorial"
 draft: false
-title: "How to Install Desktop Apps with Flatpak and Flathub on Radova OS"
-terms: "Linux"
+title: "How to Change the Wallpaper in Noctalia (Radova OS)"
+terms: "Desktop"
 owner: "Muhammad Fathi Rakha"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-author: "Muhammad Fathi Rakha"
-published: "2026-02-10"
-modified: "2026-02-10"
+description: "Step-by-step guide to changing and positioning your desktop wallpaper in the Noctalia desktop environment on Radova OS."
+published: 2026-01-08T07:00:00Z
+modified: 2026-01-08T07:00:00Z
 ---
+
 # How to Change the Wallpaper in Noctalia (Radova OS)
 
 Customizing your desktop background is one of the easiest ways to personalize your **Radova OS** experience. Follow this step-by-step guide to change and adjust your wallpaper using the built-in **Noctalia** desktop environment settings.
