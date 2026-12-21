@@ -1,25 +1,25 @@
 ---
-date: 2025-08-12T10:30:00-07:00
+date: 2025-04-18T13:15:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "noctalia-banner.webp"
-  desc: "Customizing Noctalia Shell on Radova OS"
-  capt: "Desktop rice and workflow guide"
+  file: "pkg-banner.webp"
+  desc: "Radova Package Management Workshop Banner"
+  capt: "Software installation guide"
 draft: false
-title: "Mastering Noctalia Desktop Customization on Radova"
+title: "Managing Packages and Apps in Radova Linux"
 category:
   - "linux"
-  - "desktop"
-  - "guide"
+  - "package"
+  - "tutorial"
 tags:
-  - "noctalia"
-  - "wayland"
-  - "customization"
+  - "flatpak"
+  - "appimage"
+  - "package manager"
 read_duration: 3m
-terms: "Desktop Environment"
-owner: "Rakha Herlambang"
-description: "Step-by-step instructions to personalize wallpapers, panels, color themes, and keyboard shortcuts in the Noctalia shell on Radova OS."
+terms: "Package Management"
+owner: "Iksan"
+description: "Learn how to install, update, and isolate applications cleanly using native packages, Flatpak, and AppImage on Radova Linux."
 ---
