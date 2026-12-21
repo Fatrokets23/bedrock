@@ -38,6 +38,6 @@ jobs:
           git config user.name "almuhdilkarim"
           git add -A
           git commit -m "chore: deploy build output"
-          git push --force "https://github.com/radova-core/posture.git" webi
+          git push --force "https://github.com/radova-core/posture.git"
 
 
