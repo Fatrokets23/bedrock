@@ -1,11 +1,13 @@
 ---
 title: "System Monitoring, Log Auditing & Troubleshooting Lab"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: sys/ops
 date: 2027-08-15T13:30:00+07:00
 draft: false

@@ -1,11 +1,13 @@
 ---
 title: "Running Rootless Containers & Local Web Stacks"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: dev/ops
 date: 2027-09-19T14:00:00+07:00
 draft: false

@@ -1,11 +1,13 @@
 ---
 title: "Customizing Noctalia Desktop & Wayland Workflows"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: desktop/ui
 date: 2027-07-18T14:00:00+07:00
 draft: false

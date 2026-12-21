@@ -1,11 +1,13 @@
 ---
 title: "Radova Year-End Meetup: Showcase & 2028 Roadmap"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: community/event
 date: 2027-12-19T15:00:00+07:00
 draft: false

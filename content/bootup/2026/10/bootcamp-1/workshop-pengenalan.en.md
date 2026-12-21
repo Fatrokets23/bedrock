@@ -1,11 +1,13 @@
 ---
 title: "Reviving Older Hardware & Performance Tuning on Radova"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: sys/perf
 date: 2027-10-17T13:30:00+07:00
 draft: false

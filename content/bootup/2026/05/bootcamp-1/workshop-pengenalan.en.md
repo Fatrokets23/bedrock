@@ -1,11 +1,13 @@
 ---
 title: "Storage, LVM/LUKS Encryption & Automated Backups"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: sys/admin
 date: 2027-05-16T13:30:00+07:00
 draft: false

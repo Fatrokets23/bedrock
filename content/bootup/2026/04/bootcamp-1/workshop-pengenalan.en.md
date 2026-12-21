@@ -1,11 +1,13 @@
 ---
 title: "Package Management: Native, Flatpak & AppImage on Radova"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: linux/packages
 date: 2027-04-18T14:00:00+07:00
 draft: false
