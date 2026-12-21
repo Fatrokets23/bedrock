@@ -1,25 +1,25 @@
 ---
-date: 2025-08-18T08:45:00-07:00
+date: 2025-08-07T08:05:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "ssh-story-banner.webp"
-  desc: "Late Night Server Rescue Story"
-  capt: "The night we locked down our first Radova server"
+  file: "audit-story-banner.webp"
+  desc: "Tracing a Mystery CPU Spike"
+  capt: "Hunting down a quiet bug in the system logs"
 draft: false
-title: "The Night We Almost Locked Ourselves Out of the Server"
+title: "Chasing a Ghost Process Through Three Hours of Logs"
 category:
   - "stories"
-  - "linux"
-  - "journey"
+  - "security"
+  - "engineering"
 tags:
-  - "ssh"
-  - "behind-the-scenes"
-  - "experience"
-read_duration: 3m
-terms: "Community Story"
-owner: "Ahmad Bayhaqi"
-description: "A candid story about testing strict SSH rules at 2 AM, making a tiny typo in the config, and the lesson that changed how we deploy Radova."
+  - "debugging"
+  - "journalctl"
+  - "war-story"
+read_duration: 5m
+terms: "Engineering Story"
+owner: "Haydar Kamil"
+description: "What started as a slightly loud laptop fan turned into a three-hour detective mission through kernel logs that made Radova more stable."
 ---
