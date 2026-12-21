@@ -1,11 +1,8 @@
-name: Build Radova Sites
+name: Build Hugo (Arch Linux)
 
 on:
   push:
     branches: [ main ]
-
-permissions:
-  contents: write
 
 jobs:
   build:
@@ -13,6 +10,16 @@ jobs:
     container:
       image: archlinux:latest
     steps:
+      - name: Generate dispatch token for app host
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          permission-contents: write
+          owner: ${{ secrets.APPS_HOST }}
+          client-id: ${{ secrets.APPS_UNIQ }}
+          private-key: ${{ secrets.APPS_KEYS }}
+          repositories: ${{ secrets.APPS_REPO }}
+
       - name: Install Hugo, Dart Sass, and Git
         run: |
           pacman -Syu --noconfirm hugo dart-sass git
@@ -31,13 +38,10 @@ jobs:
 
       - name: Deploy publish contents only to webi branch
         run: |
-          git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          REMOTE_URL=$(git remote get-url origin)
-
           cd publish
           git init -b webi
           git config user.email "null@yuros.org"
           git config user.name "almuhdilkarim"
           git add -A
           git commit -m "chore: deploy build output"
-          git push --force "$REMOTE_URL" webi
+          git push --force "https://x-access-token:${{ steps.app-token.outputs.token }}@https://github.com{{ secrets.APPS_HOST }}/${{ secrets.APPS_REPO }}.git" webi
