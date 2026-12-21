@@ -1,17 +1,17 @@
 ---
-date: 2025-02-14T10:15:00-07:00
+date: 2025-03-11T09:30:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "history-feb.webp"
-  desc: "First Boot of Radova Core System"
-  capt: "Screenshot of the earliest terminal login"
+  file: "history-mar.webp"
+  desc: "Early Security Model Drafts"
+  capt: "Building zero-trust foundations from scratch"
 draft: false
-title: "First Successful Boot on Bare Metal"
-location: "Ciputat"
-terms: "Milestone"
-owner: "Rakha Herlambang"
-description: "Recalling the moment Radova finally booted past the kernel panic screen onto a real laptop for the first time without crashing."
+title: "Designing Our Security Baseline from Scratch"
+location: "Jakarta"
+terms: "Security History"
+owner: "Haydar Kamil"
+description: "How an early security review reshaped Radova's default firewall, kernel access controls, and package verification process."
 ---
