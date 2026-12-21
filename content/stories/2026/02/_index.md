@@ -1,25 +1,25 @@
 ---
-date: 2025-08-09T07:00:00-07:00
+date: 2025-02-14T10:30:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
-  capt: "caption data"
+  file: "noctalia-banner.webp"
+  desc: "Customizing Noctalia Shell on Radova OS"
+  capt: "Desktop rice and workflow guide"
 draft: false
-title: "Security Administration for Radova"
+title: "Mastering Noctalia Desktop Customization on Radova"
 category:
   - "linux"
-  - "package"
-  - "tech"
+  - "desktop"
+  - "guide"
 tags:
   - "noctalia"
   - "wayland"
-  - "linux desktop"
-read_duration: 2m
-terms: "Advance Security"
-owner: "Hydar Kamil"
-description: "This is contain security administration for radova linux, include data security, network security and security audit"
+  - "customization"
+read_duration: 3m
+terms: "Desktop Environment"
+owner: "Rakha Herlambang"
+description: "Step-by-step instructions to personalize wallpapers, panels, color themes, and keyboard shortcuts in the Noctalia shell on Radova OS."
 ---
