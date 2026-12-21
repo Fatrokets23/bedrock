@@ -1,18 +1,21 @@
 ---
-title: "Lorem Ipsum Dolor Sit Amet"
-author: 
-  - "Jhon Doe"
-  - "Jane Doe"
-published: "2026-12-08T15:00:00+07:00"
-modified: "2026-12-08T15:00:00+07:00"
-thumbnail: "/home/image.jpg"
-category:
-  - "linux"
-  - "package"
-  - "tech"
+date: 2026-02-14T10:30:00-07:00
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
+meta:
+  file: "noctalia-banner.webp"
+  desc: "Customizing Noctalia Shell on Radova OS"
+  capt: "Desktop rice and workflow guide"
+draft: false
+title: "Mastering Noctalia Desktop Customization on Radova"
 tags:
   - "noctalia"
   - "wayland"
-  - "linux desktop"
-read_duration: 2m
+  - "customization"
+read_duration: 3m
+terms: "Desktop Environment"
+owner: "Rakha Herlambang"
+description: "Step-by-step instructions to personalize wallpapers, panels, color themes, and keyboard shortcuts in the Noctalia shell on Radova OS."
 ---
