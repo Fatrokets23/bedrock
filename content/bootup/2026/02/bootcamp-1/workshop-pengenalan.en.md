@@ -7,12 +7,12 @@ meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
 term: dev/ops
-date: 2026-12-20T13:30:00+07:00
+date: 2027-02-21T15:00:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
+  start: 2027-02-21T15:00:00+07:00
+  close: 2027-02-21T19:00:00+07:00
   label: "Offline Workshop"
   level: "Beginner"
   certs: technical
@@ -29,23 +29,23 @@ detail:
 require:
   - name: Personal computer
     icon: ph-desktop
-  - name: Personal computer
+  - name: USB flash drive
     icon: ph-usb
 owners:
   name: "Radova Team"
   desc: "Radova Development Team"
   repo: github.username
 mentor:
-  name: "To Be Announced"
+  name: "Rakha Herlambang"
   role: "Radova Development Team"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
-  price: 150000 
+  start: 2027-02-01T15:00:00+07:00
+  close: 2027-02-20T23:59:00+07:00
+  price: 150000
 Description: "Discover Radova's vision, technology, and ecosystem through an interactive introduction, product exploration, and community discussion."
 ---
 
@@ -67,7 +67,7 @@ This workshop is open to anyone interested in learning about Radova, including t
 - **Format:** Offline Workshop
 - **Capacity:** 8 participants
 - **Ticket Price:** Rp150,000
-- **Mentor:** To be announced (TBA).
+- **Mentor:** Rakha Herlambang
 
 ## What You Will Learn
 
