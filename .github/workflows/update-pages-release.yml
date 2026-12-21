@@ -33,15 +33,10 @@ jobs:
           gh auth status
           gh auth setup-git
 
-          # create backup
+          # prepare metas
           release_time="$(TZ='Asia/Jakarta' date '+%Y%m%d-%H%M%S')"
           archive_name="website-${release_time}.tar.gz"
           tar -czf "${archive_name}" -C publish .
-
-          gh release create "backup" "${archive_name}" \
-            --repo "radova-core/posture" \
-            --title "radove website backup ${release_time}" \
-            --notes "radova wutomated backup on ${release_time}"
 
           # update upstream
           cd publish
@@ -52,6 +47,11 @@ jobs:
           git commit -m "website update $(TZ='Asia/Jakarta' date '+%Y-%m-%d %H:%M:%S %Z (UTC+7)')"
           git push --force "https://github.com/radova-core/posture.git"
 
+          # create backup
+          gh release create "backup" "${archive_name}" \
+            --repo "radova-core/posture" \
+            --title "radove website backup ${release_time}" \
+            --notes "radova wutomated backup on ${release_time}"
          
           
 
