@@ -10,26 +10,9 @@ jobs:
     container:
       image: archlinux:latest
     steps:
-      - name: Generate dispatch token for app host
-        id: app-token
-        uses: actions/create-github-app-token@v3
-        with:
-          permission-contents: write
-          owner: ${{ secrets.APPS_HOST }}
-          client-id: ${{ secrets.APPS_UNIQ }}
-          private-key: ${{ secrets.APPS_KEYS }}
-          repositories: ${{ secrets.APPS_REPO }}
-      
       - name: Install Hugo, Dart Sass, and Git
         run: |
           pacman -Syu --noconfirm hugo dart-sass git github-cli
-
-      - name: Debug App Token Permissions
-        env:
-          GH_TOKEN: ${{ steps.app-token.outputs.token }}
-        run: |
-          gh api /installation/repositories --jq '.repositories[] | "\(.full_name) -> permissions: \(.permissions)"'
-
 
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -44,6 +27,8 @@ jobs:
         run: hugo --config configs/main.yaml -d publish --minify
 
       - name: Deploy publish contents only to webi branch
+        env:
+          GH_TOKEN: ${{ secrets.BEDROCKER }}
         run: |
           cd publish
           git init -b webi
