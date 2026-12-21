@@ -50,7 +50,6 @@ enroll:
   price: 150000
 Description: "Discover Radova's vision, technology, and ecosystem through an interactive introduction, product exploration, and community discussion."
 ---
-
 # Welcome to Radova: Introduction & Exploration of the Radova Ecosystem
 
 Welcome to Radova!
