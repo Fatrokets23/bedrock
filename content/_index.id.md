@@ -16,7 +16,7 @@ heros:
         link: https://test.com 
     init: init 1
     peel: RADOVA LINUX
-    desc: Radova Linux hadir untuk setiap kebutuhan Anda — satu sistem desktop yang bersih, ringan, stabil, dan fleksibel, memberikan pengalaman yang nyaman dan langsung siap pakai sejak awal tanpa ribet.
+    desc: Radova Linux hadir untuk setiap kebutuhan Anda, Satu inovasi untuk setiap kebutuhan, ringan, stabil, dan fleksibel, Memberikan kenyamanan dan kemudahan, untuk semua orang.
 lead_1:
     lead_bold: No Single Blueprint
     lead_base: Fits Every Need
@@ -30,7 +30,7 @@ rail_1:
       lead: "Pemakaian Untuk Kebutuhan Harian"
       icon: "ph-desktop"
       desc:
-        - "Nikmati akses ke berbagai aplikasi open source dan toolchain paling populer di dunia. Rasakan inovasi tanpa batas dalam lingkungan kerja yang nyaman dan mudah dikenali."
+        - "Raskan kemudahan akses ke berbagai aplikasi open source dan toolchain yang populer."
       path:
         - name: "Jelajahi"
           link: "/download/desktop"
