@@ -1,18 +1,21 @@
 ---
-title: "How to Change the Wallpaper in Noctalia (Radova OS)"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
+date: 2026-02-10T07:00:00Z
+feat:
+  file: "cover.jpg"
+  desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  capt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+meta:
+  file: "image.webp"
+  desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  capt: "Radova OS Tutorial"
+draft: false
+title: "How to Install Desktop Apps with Flatpak and Flathub on Radova OS"
+terms: "Linux"
+owner: "Muhammad Fathi Rakha"
+description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
 author: "Muhammad Fathi Rakha"
-published: "2026-12-08"
-modified: "2026-12-08"
-thumbnail: ""
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+published: "2026-02-10"
+modified: "2026-02-10"
 ---
 # How to Change the Wallpaper in Noctalia (Radova OS)
 
