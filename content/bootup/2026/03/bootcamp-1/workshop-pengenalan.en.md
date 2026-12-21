@@ -1,5 +1,13 @@
 ---
 title: "Security Administration & Hardening on Radova"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
+meta:
+  file: "image.webp"
+  desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: security/audit
 date: 2027-03-14T13:00:00+07:00
 draft: false
