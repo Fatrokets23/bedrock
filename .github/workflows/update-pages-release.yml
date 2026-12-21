@@ -49,7 +49,6 @@ jobs:
 
           # prepare backup
           cd ..
-          gh release delete "backup" --repo "radova-core/posture" --yes --cleanup-tag || true
 
           # create backup
           gh release create "backup" "${archive_name}" \
