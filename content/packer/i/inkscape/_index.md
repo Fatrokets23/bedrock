@@ -15,28 +15,13 @@ owner: "Inkscape Project"
 description: "Professional open-source vector graphics editor for Linux, Windows, and macOS."
 package: "org.inkscape.Inkscape"
 version: "1.4"
-release: "1"
-repository: "flathub"
 install_command: "flatpak install flathub org.inkscape.Inkscape"
 architectures:
   - "x86_64"
   - "aarch64"
 license: "GPL-3.0"
-maintainer: "Inkscape Project"
 upstream: "https://inkscape.org/"
 source: "https://gitlab.com/inkscape/inkscape"
-bugs: "https://gitlab.com/inkscape/inkscape/-/issues"
-depends:
-  - "org.gnome.Platform//47"
-makedepends:
-  - "org.gnome.Sdk//47"
-provides:
-  - "inkscape"
-conflicts: []
-download_size: "~95 MB"
-installed_size: "~310 MB"
-build_date: "2026-12-21"
-last_updated: "2026-12-21"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

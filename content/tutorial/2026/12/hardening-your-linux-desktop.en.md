@@ -13,9 +13,8 @@ title: "Essential Security Checklist for Hardening Radova OS"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "A concise checklist of practical steps to strengthen account, network, and application security on Radova OS."
-author: "Muhammad Fathi Rakha"
-published: "2026-12-10"
-modified: "2026-12-10"
+published: 2026-12-10T07:00:00Z
+modified: 2026-12-10T07:00:00Z
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

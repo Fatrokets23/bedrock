@@ -13,9 +13,8 @@ title: "How to Monitor CPU, Memory, and Disk Usage from the Terminal"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "Quick command-line tools to diagnose high CPU load, memory pressure, and low disk space on Linux."
-author: "Muhammad Fathi Rakha"
-published: "2026-09-10"
-modified: "2026-09-10"
+published: 2026-09-10T07:00:00Z
+modified: 2026-09-10T07:00:00Z
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

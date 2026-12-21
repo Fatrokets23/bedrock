@@ -13,9 +13,8 @@ title: "How to Deploy Multi-Container Apps with Docker Compose"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "Define and run multi-service applications cleanly using a single docker-compose.yml file."
-author: "Muhammad Fathi Rakha"
-published: "2026-07-09"
-modified: "2026-07-09"
+published: 2026-07-09T07:00:00Z
+modified: 2026-07-09T07:00:00Z
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

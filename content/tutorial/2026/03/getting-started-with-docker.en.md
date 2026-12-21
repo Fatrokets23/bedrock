@@ -13,9 +13,8 @@ title: "Getting Started with Docker Containers on Radova OS"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "A beginner-friendly guide to pulling images, running containers, and inspecting logs with Docker on Radova OS."
-author: "Muhammad Fathi Rakha"
-published: "2026-03-12"
-modified: "2026-03-12"
+published: 2026-03-12T07:00:00Z
+modified: 2026-03-12T07:00:00Z
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

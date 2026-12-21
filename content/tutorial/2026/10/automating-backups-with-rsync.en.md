@@ -13,9 +13,8 @@ title: "How to Automate Local and Remote Backups with rsync"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "Use rsync to create fast, incremental backups of your files to an external drive or remote SSH server."
-author: "Muhammad Fathi Rakha"
-published: "2026-10-15"
-modified: "2026-10-15"
+published: 2026-10-15T07:00:00Z
+modified: 2026-10-15T07:00:00Z
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

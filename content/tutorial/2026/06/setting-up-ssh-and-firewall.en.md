@@ -13,9 +13,8 @@ title: "How to Set Up SSH Access and a Basic Firewall on Linux"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "Configure key-based SSH authentication and restrict incoming network traffic with a host firewall on Linux."
-author: "Muhammad Fathi Rakha"
-published: "2026-06-11"
-modified: "2026-06-11"
+published: 2026-06-11T07:00:00Z
+modified: 2026-06-11T07:00:00Z
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

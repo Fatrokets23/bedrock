@@ -15,28 +15,13 @@ owner: "GNOME Project"
 description: "Lightweight document viewer supporting PDF, PostScript, DjVu, TIFF, and XPS."
 package: "org.gnome.Evince"
 version: "46.3.1"
-release: "1"
-repository: "flathub"
 install_command: "flatpak install flathub org.gnome.Evince"
 architectures:
   - "x86_64"
   - "aarch64"
 license: "GPL-2.0"
-maintainer: "GNOME Project"
 upstream: "https://apps.gnome.org/Evince/"
 source: "https://gitlab.gnome.org/GNOME/evince"
-bugs: "https://gitlab.gnome.org/GNOME/evince/-/issues"
-depends:
-  - "org.gnome.Platform//47"
-makedepends:
-  - "org.gnome.Sdk//47"
-provides:
-  - "evince"
-conflicts: []
-download_size: "~8 MB"
-installed_size: "~24 MB"
-build_date: "2026-12-21"
-last_updated: "2026-12-21"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
