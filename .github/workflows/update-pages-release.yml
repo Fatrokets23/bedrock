@@ -36,5 +36,5 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config --local user.email "null@yuros.org"
           git config --local user.name "almuhdilkarim"
-          git add publish/
+          git add -f publish/
           git diff --staged --quiet || (git commit -m "chore: build site to publish" && git push)
