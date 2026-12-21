@@ -20,15 +20,16 @@ jobs:
           private-key: ${{ secrets.APPS_KEYS }}
           repositories: ${{ secrets.APPS_REPO }}
       
+      - name: Install Hugo, Dart Sass, and Git
+        run: |
+          pacman -Syu --noconfirm hugo dart-sass git github-cli
+
       - name: Debug App Token Permissions
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           gh api /installation/repositories --jq '.repositories[] | "\(.full_name) -> permissions: \(.permissions)"'
 
-      - name: Install Hugo, Dart Sass, and Git
-        run: |
-          pacman -Syu --noconfirm hugo dart-sass git
 
       - name: Checkout repository
         uses: actions/checkout@v4
