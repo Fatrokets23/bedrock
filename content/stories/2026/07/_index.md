@@ -1,5 +1,5 @@
 ---
-date: 2025-07-19T14:40:00-07:00
+date: 2026-07-19T14:40:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
