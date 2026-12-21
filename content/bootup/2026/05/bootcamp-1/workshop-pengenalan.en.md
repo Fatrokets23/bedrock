@@ -32,11 +32,7 @@ require:
   - name: Personal computer
     icon: ph-desktop
   - name: USB flash drive (16GB+)
-    icon: ph-usb
-owners:
-  name: "Radova Team"
-  desc: "Radova Development Team"
-  repo: github.username
+owners: Radova Team
 mentor:
   name: "Gibran"
   role: "Radova Development Team"

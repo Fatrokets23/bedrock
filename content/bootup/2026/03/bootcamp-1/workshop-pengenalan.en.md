@@ -33,10 +33,7 @@ require:
     icon: ph-desktop
   - name: Basic Linux CLI knowledge
     icon: ph-terminal
-owners:
-  name: "Radova Team"
-  desc: "Radova Development Team"
-  repo: github.username
+owners: Radova Team
 mentor:
   name: "Haydar Kamil"
   role: "Radova Development Team"

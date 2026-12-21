@@ -33,10 +33,7 @@ require:
     icon: ph-desktop
   - name: USB Wi-Fi adapter (optional)
     icon: ph-wifi-high
-owners:
-  name: "Radova Team"
-  desc: "Radova Development Team"
-  repo: github.username
+owners: Radova Team
 mentor:
   name: "Achmad Baihaqi"
   role: "Radova Development Team"

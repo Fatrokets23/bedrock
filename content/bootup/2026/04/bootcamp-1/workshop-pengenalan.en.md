@@ -33,10 +33,7 @@ require:
     icon: ph-desktop
   - name: Stable internet connection
     icon: ph-wifi-high
-owners:
-  name: "Radova Team"
-  desc: "Radova Development Team"
-  repo: github.username
+owners: Radova Team
 mentor:
   name: "Iksan"
   role: "Radova Development Team"

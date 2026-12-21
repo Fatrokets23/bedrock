@@ -33,10 +33,7 @@ require:
     icon: ph-desktop
   - name: Questions & ideas for 2028
     icon: ph-chats
-owners:
-  name: "Radova Team"
-  desc: "Radova Development Team"
-  repo: github.username
+owners: Radova Team
 mentor:
   name: "Rakha Herlambang"
   role: "Radova Development Team"

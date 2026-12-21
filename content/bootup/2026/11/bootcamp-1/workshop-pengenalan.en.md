@@ -33,10 +33,7 @@ require:
     icon: ph-desktop
   - name: Git account (GitHub/Codeberg)
     icon: ph-git-branch
-owners:
-  name: "Radova Team"
-  desc: "Radova Development Team"
-  repo: github.username
+owners: Radova Team
 mentor:
   name: "Achmad Baihaqi"
   role: "Radova Development Team"
