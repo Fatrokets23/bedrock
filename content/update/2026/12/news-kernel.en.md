@@ -1,12 +1,18 @@
 ---
+date: 2026-12-10T07:00:00-07:00
+feat:
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
+meta:
+  file: "image.webp"
+  desc: "Linux Radova Kernel Officially Released Banner"
+  capt: "caption data"
+draft: false
 title: "Linux Radova Kernel Officially Released, Combining Performance Optimization, Security, and AI Computing"
-author: "Muhammad Ridho Nur Islam"
-date: "2026-12-10"
-location: "bambu apus, Pamulang, Tangerang Selatan, Banten, Indonesia"
-language: "en"
-sources: []
-keywords: [Kernel, Linux, Technology]
-status: "draft"
+terms: "Kernel, Linux, Technology"
+owner: "Muhammad Ridho Nur Islam"
+description: "Radova officially releases its custom Linux kernel, combining performance tuning, hardened security, and readiness for local AI computing workloads."
 --- 
 
 The Radova operating system development team has introduced a custom kernel named Linux Radova, designed to unify high performance, system security, and artificial intelligence (AI) computing into a single integrated configuration. Built on the Linux-tkg base sourced directly from upstream Linux version 7.3.2, the kernel is modified by merging patches and settings from three distinct kernel projects.

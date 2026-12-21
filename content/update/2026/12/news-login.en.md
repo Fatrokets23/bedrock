@@ -1,15 +1,18 @@
 ---
-title: "Radova Linux release with  noctalia greeter login theme"
-author: "Dimas yoga irtanto"
-date: "2026-12-11"
-location: "bambu apus, Pamulang, Tangerang Selatan, Banten, Indonesia"
-media:
-  filename: "logintheme"
-  caption: "Tampilan login screen radova Linux"
-  credit: "source image"
-sources: "Muhammad Ridho"
-keywords: [technology, Linux, opensource]
-status: "draft"
+date: 2026-12-11T07:00:00-07:00
+feat:
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
+meta:
+  file: "image.webp"
+  desc: "Radova Linux Noctalia Greeter Login Theme Banner"
+  capt: "caption data"
+draft: false
+title: "Radova Linux Release with Noctalia Greeter Login Theme"
+terms: "technology, Linux, opensource"
+owner: "Dimas Yoga Irtanto"
+description: "Radova Linux introduces a new release featuring the Noctalia Greeter login theme, delivering a clean, unified entry screen for its desktop environment."
 ---
 
 # How Does Radova Create a More Personalized Login Experience with Noctalia Greeter?
