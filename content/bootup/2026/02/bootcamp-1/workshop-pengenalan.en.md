@@ -1,11 +1,13 @@
 ---
 title: "Welcome to Radova: Introduction & Exploration of the Radova Ecosystem"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: dev/ops
 date: 2027-02-21T15:00:00+07:00
 draft: false
