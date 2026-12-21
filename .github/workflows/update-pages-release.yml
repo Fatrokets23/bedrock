@@ -1,4 +1,4 @@
-name: Build Hugo (Arch Linux)
+name: Radova Upstream Publisher
 
 on:
   push:
@@ -10,7 +10,7 @@ jobs:
     container:
       image: archlinux:latest
     steps:
-      - name: Install Hugo, Dart Sass, and Git
+      - name: 1. Prepare Dependencies
         run: |
           pacman -Syu --noconfirm hugo dart-sass git github-cli
 
@@ -20,24 +20,41 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
-      - name: Build site
+      - name: 2. Generate Website Content
         env:
           HUGO_ASSETDIR: assetor
           HUGO_STATICDIR: storage
         run: hugo --config configs/main.yaml -d publish --minify
 
-      - name: Deploy publish contents only to webi branch
+      - name: 3. Deploy To Upstream
         env:
           GH_TOKEN: ${{ secrets.BEDROCKER }}
         run: |
           gh auth status
           gh auth setup-git
+
+          # prepare metas
+          release_time="$(TZ='Asia/Jakarta' date '+%Y%m%d-%H%M%S')"
+          archive_name="website-recovery.tar.gz"
+          tar -czf "${archive_name}" -C publish .
+
+          # update upstream
           cd publish
-          git init -b webi
-          git config user.email "null@yuros.org"
+          git init -b main
+          git config user.email "almuhdilkarim2@gmail.com"
           git config user.name "almuhdilkarim"
           git add -A
-          git commit -m "chore: deploy build output"
-          git push --force "https://github.com/radova-core/posture.git" webi
+          git commit -m "website update ${release_time}"
+          git push --force "https://github.com/radova-core/posture.git"
 
+          # prepare backup
+          cd ..
+
+          # create backup
+          gh release create "backup-${release_time}" "${archive_name}" \
+            --repo "radova-core/posture" \
+            --title "backup ${release_time}" \
+            --notes "radova website backup on ${release_time}"
+         
+          
 

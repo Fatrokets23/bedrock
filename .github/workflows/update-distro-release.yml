@@ -1,4 +1,4 @@
-name: Update Distro Release
+name: Radova Installation Release
 
 on:
   workflow_dispatch:
