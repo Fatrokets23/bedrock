@@ -33,7 +33,6 @@ jobs:
           gh auth status
           gh auth setup-git
           cd publish
-          git init -b webi
           git config user.email "null@yuros.org"
           git config user.name "almuhdilkarim"
           git add -A
