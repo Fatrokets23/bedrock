@@ -1,4 +1,3 @@
-
 ---
 title: "Linux Hardening & Zero-Trust Basics on Radova"
 feat: 
