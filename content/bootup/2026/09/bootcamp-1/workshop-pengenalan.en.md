@@ -37,7 +37,6 @@ owners:
   name: "Radova Team"
   desc: "Radova Development Team"
   repo: github.username
-owners: Radova Team
 enroll:
   stat: true
   link: https://google.form.com/apalahs
