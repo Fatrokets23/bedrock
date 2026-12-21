@@ -14,19 +14,19 @@ jobs:
         run: |
           pacman -Syu --noconfirm hugo dart-sass git github-cli
 
-      - name: Checkout repository
+      - name: 2. Checkout repository
         uses: actions/checkout@v4
         with:
           submodules: recursive
           fetch-depth: 0
 
-      - name: 2. Generate Website Content
+      - name: 3. Generate Website Content
         env:
           HUGO_ASSETDIR: assetor
           HUGO_STATICDIR: storage
         run: hugo --config configs/main.yaml -d publish --minify
 
-      - name: 3. Deploy To Upstream
+      - name: 4. Deploy To Upstream
         env:
           GH_TOKEN: ${{ secrets.BEDROCKER }}
         run: |
