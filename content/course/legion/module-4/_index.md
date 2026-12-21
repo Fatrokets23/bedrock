@@ -4,11 +4,11 @@ feat:
     file: "cover.jpg"
     desc: "cover.jpg"
 draft: false
-title: "Module Kursus"
-chors: "Pengenalan"
-group: "yuros"
-owner: "Al Muhdil Karim"
-level: expert
+title: "Linux Security & Reliability Engineering"
+label: "Security"
+group: "radova"
+owner: "Achmad Baihaqi"
+level: legion
 certs: false
 price: 0
 forum: "_-K1zvYW"
@@ -29,13 +29,13 @@ index:
     llm: false
     seo: true
 author:
-  - almuhdikkarim
-report: "yuros-website/comment"
-github: "https://github.com/yuros-rogerlabor/packers"
+  - Achmad Baihaqi
+report: "radova.org"
+github: "https://github.com/radova-core"
 require:
     - icon: book
       head: Operating System
-      info: Archlinux
+      info: Radova
     - icon: book
       head: Text Editor
       info: Visual Studio Code, Sublime, Neovim

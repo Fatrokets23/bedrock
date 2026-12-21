@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "process management"
 thumb: "cover.jpg"
 index: 
     llm: false

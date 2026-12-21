@@ -1,2 +1,2 @@
-# Padrock
+# Bedrock
 Linux Radova Puslihing

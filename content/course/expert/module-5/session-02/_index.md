@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "pacman"
 thumb: "cover.jpg"
 index: 
     llm: false

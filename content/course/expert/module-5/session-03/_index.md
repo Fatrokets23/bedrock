@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "mkarchiso"
 thumb: "cover.jpg"
 index: 
     llm: false

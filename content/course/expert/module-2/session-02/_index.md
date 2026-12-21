@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Persiapan Pembelajaran"
+title: "systemd and bootloader"
 thumb: "cover.jpg"
 index: 
     llm: false
