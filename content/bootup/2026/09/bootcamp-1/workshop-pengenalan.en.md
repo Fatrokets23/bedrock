@@ -1,22 +1,22 @@
 ---
-title: "Security Administration & Hardening on Radova"
+title: "Running Rootless Containers & Local Web Stacks"
 feat:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
-term: security/audit
-date: 2027-03-14T13:00:00+07:00
+term: dev/ops
+date: 2027-09-19T14:00:00+07:00
 draft: false
 detail:
-  seats: 8
-  start: 2027-03-14T13:00:00+07:00
-  close: 2027-03-14T17:00:00+07:00
-  label: "Offline Workshop"
+  seats: 10
+  start: 2027-09-19T14:00:00+07:00
+  close: 2027-09-19T18:00:00+07:00
+  label: "Hybrid Workshop"
   level: "Intermediate"
   certs: technical
-  types: onsite
+  types: online/hybrid/onsite
   entry:
     - name: Google Meet
       link: "https://meet.example.com/dummy-session"
@@ -29,90 +29,90 @@ detail:
 require:
   - name: Personal computer
     icon: ph-desktop
-  - name: Basic Linux CLI knowledge
-    icon: ph-terminal
+  - name: 8GB RAM recommended
+    icon: ph-cpu
 owners:
   name: "Radova Team"
   desc: "Radova Development Team"
   repo: github.username
 mentor:
-  name: "Haydar Kamil"
+  name: "Iksan"
   role: "Radova Development Team"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2027-03-01T15:00:00+07:00
-  close: 2027-03-13T23:59:00+07:00
+  start: 2027-09-01T15:00:00+07:00
+  close: 2027-09-18T23:59:00+07:00
   price: 175000
-Description: "Hands-on security administration covering kernel access controls, nftables firewalls, SSH hardening, and routine security audits on Radova."
+Description: "Deploy isolated development environments, databases, and web apps using rootless containers without risking your host Radova OS."
 ---
 
-# Security Administration & Hardening on Radova
+# Running Rootless Containers & Local Web Stacks
 
 Welcome to Radova!
 
-Protecting digital archives and institutional servers starts with a hardened operating system baseline. Radova incorporates modern security practices to ensure data integrity, safe remote management, and transparent system auditing.
+Modern development often requires running multiple web servers, databases, and tools side by side. Containers let you isolate every project cleanly so your main operating system stays spotless.
 
-Through this workshop, you will walk through practical security controls that can be applied immediately on Radova Linux. In addition to guided explanations, the event features live configuration labs and interactive security discussions.
+Through this workshop, you will build and manage rootless container stacks on Radova OS. In addition to clear architectural overviews, participants will deploy a working database and web app live.
 
-This workshop is open to anyone interested in Linux security, including system administrators, university students, IT professionals, and technology enthusiasts.
+This workshop is open to anyone interested in containers and local development, including web developers, students, and system enthusiasts.
 
 ## Event Details
 
-- **Date:** Sunday, March 14, 2027
-- **Time:** 13:00–17:00 WIB (UTC+7)
+- **Date:** Sunday, September 19, 2027
+- **Time:** 14:00–18:00 WIB (UTC+7)
 - **Location:** Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415
-- **Format:** Offline Workshop
-- **Capacity:** 8 participants
+- **Format:** Hybrid Workshop
+- **Capacity:** 10 participants
 - **Ticket Price:** Rp175,000
-- **Mentor:** Haydar Kamil
+- **Mentor:** Iksan
 
 ## What You Will Learn
 
-### 1. Kernel Access Controls
+### 1. Why Rootless Containers
 
-Configure user permissions, sudo policies, and basic kernel hardening flags to minimize your system's attack surface.
+Understand the security and maintainability advantages of running containers without root privileges.
 
-### 2. Network Security & nftables
+### 2. Spin Up a Database & Web App
 
-Set up clean firewall rules and disable unnecessary exposed ports to keep local and remote traffic secure.
+Launch a local PostgreSQL database alongside a lightweight web server in minutes.
 
-### 3. SSH & Remote Access Hardening
+### 3. Persistent Volumes & Networks
 
-Switch to key-based authentication and protect remote endpoints from unauthorized login attempts.
+Keep project data intact across container rebuilds and connect services cleanly.
 
-### 4. Security Auditing
+### 4. Cleanup & Image Management
 
-Use built-in logging and audit tools to inspect system integrity and detect unusual activity early.
+Prune unused images and containers to keep your local storage tidy and fast.
 
 ## Event Schedule
 
 |Time|Activity|
 |---|---|
-|13:00–13:30|Check-in and environment check|
-|13:30–14:30|Threat modeling & access control basics|
-|14:30–15:45|Hands-on firewall & SSH hardening lab|
-|15:45–16:00|Coffee break and networking|
-|16:00–16:45|Log auditing & security checklist|
-|16:45–17:00|Closing and documentation|
+|14:00–14:30|Check-in and pull container images|
+|14:30–15:30|Rootless container basics|
+|15:30–16:45|Hands-on multi-container web stack|
+|16:45–17:00|Coffee break and networking|
+|17:00–17:45|Q&A and debugging|
+|17:45–18:00|Closing and documentation|
 
 ## Participant Requirements
 
-- Have a basic familiarity with the Linux command line.
-- Bring a personal laptop to follow the hands-on firewall and SSH hardening labs.
-- Have an interest in system security, networking, or server administration.
+- Have an interest in web development, DevOps, or Linux containers.
+- Basic familiarity with running commands in a terminal is helpful.
+- Bring a personal laptop (8GB RAM recommended) for smooth container performance.
 - Be enthusiastic about discussions, sharing ideas, and connecting with new people.
 
 ## Registration Information
 
-Workshop registration will open on **March 1, 2027, at 15:00 WIB** and close on **March 13, 2027, at 23:59 WIB**.
+Workshop registration will open on **September 1, 2027, at 15:00 WIB** and close on **September 18, 2027, at 23:59 WIB**.
 
-With a limited capacity of only 8 participants, make sure to complete your registration before the registration period ends.
+With a limited capacity of only 10 participants, make sure to complete your registration before the registration period ends.
 
 The workshop ticket price is **Rp175,000 per participant**.
 
-Don't miss this opportunity to strengthen your security skills, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
+Don't miss this opportunity to level up your development workflow, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
 
-**See you at Security Administration & Hardening on Radova!**
+**See you at Rootless Containers on Radova!**
