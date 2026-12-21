@@ -9,7 +9,7 @@ meta:
   desc: "Welcome to Radova Workshop Banner"
   capt: "caption data"
 draft: false
-title: "Security Administration for Radova"
+title: "Technical Freelancing"
 terms: "Advance Security"
 owner: "Achmad Baihaqi"
 description: "This course is contain security administration for radova linux, include data security, network security and security audit"
