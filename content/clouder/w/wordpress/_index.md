@@ -15,7 +15,6 @@ owner: "WordPress"
 description: "WordPress is a widely used open-source content management system for building websites, blogs, and applications."
 image: "wordpress"
 pull_command: "docker pull wordpress:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "php8.3-apache"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "GPL-2.0"
-official: true
-verified: true
-size: "~250 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/docker-library/wordpress"
 docs: "https://developer.wordpress.org/"
 ---

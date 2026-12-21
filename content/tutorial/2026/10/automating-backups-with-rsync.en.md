@@ -16,14 +16,6 @@ description: "Use rsync to create fast, incremental backups of your files to an 
 author: "Muhammad Fathi Rakha"
 published: "2026-10-15"
 modified: "2026-10-15"
-category:
-  - "linux"
-  - "backup"
-  - "cli"
-tags:
-  - "rsync"
-  - "backup"
-  - "automation"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

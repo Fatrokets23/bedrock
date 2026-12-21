@@ -16,14 +16,6 @@ description: "Define and run multi-service applications cleanly using a single d
 author: "Muhammad Fathi Rakha"
 published: "2026-07-09"
 modified: "2026-07-09"
-category:
-  - "linux"
-  - "docker"
-  - "devops"
-tags:
-  - "docker compose"
-  - "containers"
-  - "deployment"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

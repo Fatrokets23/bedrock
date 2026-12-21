@@ -15,7 +15,6 @@ owner: "HAProxy"
 description: "HAProxy is a high-performance, reliable TCP/HTTP load balancer and reverse proxy server."
 image: "haproxy"
 pull_command: "docker pull haproxy:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "3.0"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "GPL-2.0"
-official: true
-verified: true
-size: "~35 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/docker-library/haproxy"
 docs: "https://docs.haproxy.org/"
 ---

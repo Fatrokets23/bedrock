@@ -16,14 +16,6 @@ description: "Learn how to enable Flathub, search for desktop applications, inst
 author: "Muhammad Fathi Rakha"
 published: "2026-02-10"
 modified: "2026-02-10"
-category:
-  - "linux"
-  - "package"
-  - "flatpak"
-tags:
-  - "flatpak"
-  - "flathub"
-  - "radova os"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

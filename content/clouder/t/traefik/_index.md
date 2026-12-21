@@ -15,7 +15,6 @@ owner: "Traefik Labs"
 description: "Traefik is a modern cloud-native HTTP reverse proxy and load balancer with automatic service discovery."
 image: "traefik"
 pull_command: "docker pull traefik:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "v3.2"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "MIT"
-official: true
-verified: true
-size: "~55 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/traefik/traefik-library-image"
 docs: "https://doc.traefik.io/traefik/"
 ---

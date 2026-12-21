@@ -15,7 +15,6 @@ owner: "OpenSearch Project"
 description: "OpenSearch is a scalable, flexible, open-source search and analytics suite derived from Elasticsearch."
 image: "opensearchproject/opensearch"
 pull_command: "docker pull opensearchproject/opensearch:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "2.18.0"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "Apache-2.0"
-official: false
-verified: true
-size: "~750 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/opensearch-project/OpenSearch"
 docs: "https://opensearch.org/docs/latest/"
 ---

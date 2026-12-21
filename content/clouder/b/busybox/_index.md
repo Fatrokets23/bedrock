@@ -15,7 +15,6 @@ owner: "BusyBox"
 description: "BusyBox combines tiny versions of many common UNIX utilities into a single small executable."
 image: "busybox"
 pull_command: "docker pull busybox:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "musl"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "GPL-2.0"
-official: true
-verified: true
-size: "~2 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/docker-library/busybox"
 docs: "https://busybox.net/documentation.html"
 ---

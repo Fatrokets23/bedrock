@@ -15,7 +15,6 @@ owner: "Alpine Linux"
 description: "A minimal Docker image based on Alpine Linux with a complete package index and only ~5 MB in size."
 image: "alpine"
 pull_command: "docker pull alpine:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "3.21"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "MIT"
-official: true
-verified: true
-size: "~3.5 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/alpinelinux/docker-alpine"
 docs: "https://wiki.alpinelinux.org/"
 ---

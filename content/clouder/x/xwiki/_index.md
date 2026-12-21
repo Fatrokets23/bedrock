@@ -15,7 +15,6 @@ owner: "XWiki"
 description: "XWiki is a free, open-source enterprise wiki software platform written in Java for collaborative documentation."
 image: "xwiki"
 pull_command: "docker pull xwiki:lts-postgres-tomcat"
-registry: "hub.docker.com"
 tags:
   - "lts-postgres-tomcat"
   - "stable-mysql-tomcat"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "LGPL-2.1"
-official: true
-verified: true
-size: "~520 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/xwiki/xwiki-docker"
 docs: "https://www.xwiki.org/xwiki/bin/view/Documentation/"
 ---

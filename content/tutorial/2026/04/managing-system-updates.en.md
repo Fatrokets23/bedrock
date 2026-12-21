@@ -16,14 +16,6 @@ description: "Practical tips for safely updating packages, checking changelogs, 
 author: "Muhammad Fathi Rakha"
 published: "2026-04-08"
 modified: "2026-04-08"
-category:
-  - "linux"
-  - "maintenance"
-  - "package"
-tags:
-  - "updates"
-  - "maintenance"
-  - "radova os"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

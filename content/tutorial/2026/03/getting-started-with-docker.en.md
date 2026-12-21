@@ -16,14 +16,6 @@ description: "A beginner-friendly guide to pulling images, running containers, a
 author: "Muhammad Fathi Rakha"
 published: "2026-03-12"
 modified: "2026-03-12"
-category:
-  - "linux"
-  - "docker"
-  - "containers"
-tags:
-  - "docker"
-  - "containers"
-  - "radova os"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

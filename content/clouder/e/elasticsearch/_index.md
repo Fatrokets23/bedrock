@@ -15,7 +15,6 @@ owner: "Elastic"
 description: "Elasticsearch is a distributed, RESTful search and analytics engine for logs, metrics, and full-text search."
 image: "docker.elastic.co/elasticsearch/elasticsearch"
 pull_command: "docker pull docker.elastic.co/elasticsearch/elasticsearch:8.17.0"
-registry: "docker.elastic.co"
 tags:
   - "8.17.0"
   - "8.16.0"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "Elastic-2.0 / AGPL-3.0"
-official: false
-verified: true
-size: "~700 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/elastic/elasticsearch"
 docs: "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html"
 ---

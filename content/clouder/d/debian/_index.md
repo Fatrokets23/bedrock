@@ -15,7 +15,6 @@ owner: "Debian"
 description: "Debian is a free, stable Linux distribution widely used as a base image for production containers."
 image: "debian"
 pull_command: "docker pull debian:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "bookworm"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "DFSG"
-official: true
-verified: true
-size: "~48 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/debuerreotype/docker-debian-artifacts"
 docs: "https://www.debian.org/doc/"
 ---

@@ -15,7 +15,6 @@ owner: "Redis"
 description: "Redis is an open-source, in-memory data structure store used as a database, cache, and message broker."
 image: "redis"
 pull_command: "docker pull redis:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "7"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "RSALv2 / SSPLv1"
-official: true
-verified: true
-size: "~16 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/docker-library/redis"
 docs: "https://redis.io/docs/"
 ---

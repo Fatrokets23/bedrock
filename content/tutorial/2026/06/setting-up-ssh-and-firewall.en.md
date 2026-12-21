@@ -16,14 +16,6 @@ description: "Configure key-based SSH authentication and restrict incoming netwo
 author: "Muhammad Fathi Rakha"
 published: "2026-06-11"
 modified: "2026-06-11"
-category:
-  - "linux"
-  - "security"
-  - "networking"
-tags:
-  - "ssh"
-  - "firewall"
-  - "security"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

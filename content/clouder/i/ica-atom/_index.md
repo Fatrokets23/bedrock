@@ -15,7 +15,6 @@ owner: "Artefactual Systems"
 description: "AtoM (Access to Memory) is a web-based, open-source application for standards-based archival description and access in a multilingual, multi-repository environment."
 image: "radova/ica-atom"
 pull_command: "docker pull radova/ica-atom:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "2.8"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "AGPL-3.0"
-official: false
-verified: false
-size: "TBD"
-pulls: "0"
-stars: 0
 source: "https://github.com/artefactual/atom"
 docs: "https://www.accesstomemory.org/docs/"
 ---

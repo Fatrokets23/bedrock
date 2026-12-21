@@ -15,7 +15,6 @@ owner: "MariaDB Foundation"
 description: "MariaDB is a community-developed, commercially supported fork of the MySQL relational database management system."
 image: "mariadb"
 pull_command: "docker pull mariadb:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "11.4"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "GPL-2.0"
-official: true
-verified: true
-size: "~120 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/MariaDB/mariadb-docker"
 docs: "https://mariadb.com/kb/en/"
 ---

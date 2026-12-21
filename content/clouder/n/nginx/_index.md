@@ -15,7 +15,6 @@ owner: "NGINX"
 description: "NGINX is an open-source HTTP server, reverse proxy, mail proxy, and generic TCP/UDP proxy server."
 image: "nginx"
 pull_command: "docker pull nginx:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "stable"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "BSD-2-Clause"
-official: true
-verified: true
-size: "~20 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/nginxinc/docker-nginx"
 docs: "https://nginx.org/en/docs/"
 ---

@@ -15,7 +15,6 @@ owner: "Jenkins Project"
 description: "Jenkins is an open-source automation server supporting building, deploying, and automating software projects."
 image: "jenkins/jenkins"
 pull_command: "docker pull jenkins/jenkins:lts"
-registry: "hub.docker.com"
 tags:
   - "lts"
   - "lts-jdk17"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "MIT"
-official: false
-verified: true
-size: "~470 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/jenkinsci/docker"
 docs: "https://www.jenkins.io/doc/"
 ---

@@ -15,7 +15,6 @@ owner: "CNCF / Fluentd"
 description: "Fluentd is an open-source data collector for unified logging layers across distributed systems."
 image: "fluent/fluentd"
 pull_command: "docker pull fluent/fluentd:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "v1.17-1"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "Apache-2.0"
-official: false
-verified: true
-size: "~60 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/fluent/fluentd-docker-image"
 docs: "https://docs.fluentd.org/"
 ---

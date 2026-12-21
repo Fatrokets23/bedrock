@@ -15,7 +15,6 @@ owner: "Grafana Labs"
 description: "Grafana is an open-source analytics and interactive visualization platform for metrics, logs, and traces."
 image: "grafana/grafana"
 pull_command: "docker pull grafana/grafana:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "11.4.0"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "AGPL-3.0"
-official: false
-verified: true
-size: "~180 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/grafana/grafana"
 docs: "https://grafana.com/docs/grafana/latest/"
 ---

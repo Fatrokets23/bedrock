@@ -16,14 +16,6 @@ description: "Quick command-line tools to diagnose high CPU load, memory pressur
 author: "Muhammad Fathi Rakha"
 published: "2026-09-10"
 modified: "2026-09-10"
-category:
-  - "linux"
-  - "monitoring"
-  - "cli"
-tags:
-  - "terminal"
-  - "performance"
-  - "monitoring"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

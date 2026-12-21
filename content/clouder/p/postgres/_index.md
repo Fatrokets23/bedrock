@@ -15,7 +15,6 @@ owner: "PostgreSQL Global Development Group"
 description: "PostgreSQL is a powerful, open-source object-relational database system known for reliability and standards compliance."
 image: "postgres"
 pull_command: "docker pull postgres:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "17"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "PostgreSQL"
-official: true
-verified: true
-size: "~95 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/docker-library/postgres"
 docs: "https://www.postgresql.org/docs/"
 ---

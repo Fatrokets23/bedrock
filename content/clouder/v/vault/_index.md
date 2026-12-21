@@ -15,7 +15,6 @@ owner: "HashiCorp"
 description: "Vault is a tool for securely accessing secrets, managing encryption keys, and controlling access to sensitive data."
 image: "hashicorp/vault"
 pull_command: "docker pull hashicorp/vault:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "1.18"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "BUSL-1.1"
-official: false
-verified: true
-size: "~130 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/hashicorp/vault"
 docs: "https://developer.hashicorp.com/vault/docs"
 ---

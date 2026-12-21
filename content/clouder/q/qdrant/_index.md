@@ -15,7 +15,6 @@ owner: "Qdrant"
 description: "Qdrant is an open-source vector similarity search engine and database built in Rust for AI and RAG workloads."
 image: "qdrant/qdrant"
 pull_command: "docker pull qdrant/qdrant:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "v1.12.5"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "Apache-2.0"
-official: false
-verified: true
-size: "~65 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/qdrant/qdrant"
 docs: "https://qdrant.tech/documentation/"
 ---

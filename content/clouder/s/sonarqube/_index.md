@@ -15,7 +15,6 @@ owner: "SonarSource"
 description: "SonarQube is an automated static analysis platform for continuous inspection of code quality and security."
 image: "sonarqube"
 pull_command: "docker pull sonarqube:lts-community"
-registry: "hub.docker.com"
 tags:
   - "lts-community"
   - "community"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "LGPL-3.0"
-official: true
-verified: true
-size: "~450 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/SonarSource/docker-sonarqube"
 docs: "https://docs.sonarsource.com/sonarqube/"
 ---

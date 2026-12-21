@@ -16,14 +16,6 @@ description: "Start, stop, enable, and troubleshoot background services using sy
 author: "Muhammad Fathi Rakha"
 published: "2026-11-12"
 modified: "2026-11-12"
-category:
-  - "linux"
-  - "systemd"
-  - "administration"
-tags:
-  - "systemd"
-  - "systemctl"
-  - "journalctl"
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

@@ -15,7 +15,6 @@ owner: "Caddy"
 description: "Caddy is an extensible, enterprise-ready, open-source web server with automatic HTTPS written in Go."
 image: "caddy"
 pull_command: "docker pull caddy:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "2"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "Apache-2.0"
-official: true
-verified: true
-size: "~20 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/caddyserver/caddy-docker"
 docs: "https://caddyserver.com/docs/"
 ---

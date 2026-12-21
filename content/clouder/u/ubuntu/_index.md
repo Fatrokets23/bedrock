@@ -15,7 +15,6 @@ owner: "Canonical"
 description: "Ubuntu is a Debian-based Linux operating system providing a familiar base image for containers and development."
 image: "ubuntu"
 pull_command: "docker pull ubuntu:latest"
-registry: "hub.docker.com"
 tags:
   - "latest"
   - "24.04"
@@ -24,11 +23,6 @@ architectures:
   - "linux/amd64"
   - "linux/arm64"
 license: "Ubuntu License"
-official: true
-verified: true
-size: "~30 MB"
-pulls: "TBD"
-stars: 0
 source: "https://github.com/tianon/docker-brew-ubuntu-core"
 docs: "https://documentation.ubuntu.com/"
 ---
