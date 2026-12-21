@@ -1,22 +1,22 @@
 ---
-title: "Security Administration & Hardening on Radova"
+title: "Writing Technical Docs & Contributing to Radova"
 feat:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
-term: security/audit
-date: 2027-03-14T13:00:00+07:00
+term: community/docs
+date: 2027-11-21T15:00:00+07:00
 draft: false
 detail:
-  seats: 8
-  start: 2027-03-14T13:00:00+07:00
-  close: 2027-03-14T17:00:00+07:00
-  label: "Offline Workshop"
-  level: "Intermediate"
-  certs: technical
-  types: onsite
+  seats: 12
+  start: 2027-11-21T15:00:00+07:00
+  close: 2027-11-21T19:00:00+07:00
+  label: "Hybrid Workshop"
+  level: "Beginner"
+  certs: community
+  types: online/hybrid/onsite
   entry:
     - name: Google Meet
       link: "https://meet.example.com/dummy-session"
@@ -29,90 +29,90 @@ detail:
 require:
   - name: Personal computer
     icon: ph-desktop
-  - name: Basic Linux CLI knowledge
-    icon: ph-terminal
+  - name: Git account (GitHub/Codeberg)
+    icon: ph-git-branch
 owners:
   name: "Radova Team"
   desc: "Radova Development Team"
   repo: github.username
 mentor:
-  name: "Haydar Kamil"
+  name: "Achmad Baihaqi"
   role: "Radova Development Team"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2027-03-01T15:00:00+07:00
-  close: 2027-03-13T23:59:00+07:00
-  price: 175000
-Description: "Hands-on security administration covering kernel access controls, nftables firewalls, SSH hardening, and routine security audits on Radova."
+  start: 2027-11-01T15:00:00+07:00
+  close: 2027-11-20T23:59:00+07:00
+  price: 100000
+Description: "Learn Markdown documentation standards, YAML frontmatter schemas, and Git pull request workflows to make your first contribution to Radova."
 ---
 
-# Security Administration & Hardening on Radova
+# Writing Technical Docs & Contributing to Radova
 
 Welcome to Radova!
 
-Protecting digital archives and institutional servers starts with a hardened operating system baseline. Radova incorporates modern security practices to ensure data integrity, safe remote management, and transparent system auditing.
+You don't need to be a kernel developer to make a meaningful open-source contribution. Clear tutorials, accurate metadata, and bilingual guides help every single person in the Radova community.
 
-Through this workshop, you will walk through practical security controls that can be applied immediately on Radova Linux. In addition to guided explanations, the event features live configuration labs and interactive security discussions.
+Through this workshop, you will learn how Radova organizes its documentation and submit your very first contribution. The event mixes practical Markdown/YAML lessons with a friendly pull-request sprint.
 
-This workshop is open to anyone interested in Linux security, including system administrators, university students, IT professionals, and technology enthusiasts.
+This workshop is open to anyone interested in open-source collaboration, including writers, students, librarians, developers, and the general public.
 
 ## Event Details
 
-- **Date:** Sunday, March 14, 2027
-- **Time:** 13:00–17:00 WIB (UTC+7)
+- **Date:** Sunday, November 21, 2027
+- **Time:** 15:00–19:00 WIB (UTC+7)
 - **Location:** Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415
-- **Format:** Offline Workshop
-- **Capacity:** 8 participants
-- **Ticket Price:** Rp175,000
-- **Mentor:** Haydar Kamil
+- **Format:** Hybrid Workshop
+- **Capacity:** 12 participants
+- **Ticket Price:** Rp100,000
+- **Mentor:** Achmad Baihaqi
 
 ## What You Will Learn
 
-### 1. Kernel Access Controls
+### 1. Markdown & YAML Frontmatter
 
-Configure user permissions, sudo policies, and basic kernel hardening flags to minimize your system's attack surface.
+Structure tutorials, workshop pages, and metadata schemas cleanly for the Radova documentation portal.
 
-### 2. Network Security & nftables
+### 2. Git Workflow for Docs
 
-Set up clean firewall rules and disable unnecessary exposed ports to keep local and remote traffic secure.
+Clone repositories, create branches, commit changes, and open pull requests safely.
 
-### 3. SSH & Remote Access Hardening
+### 3. Writing Clear Tutorials
 
-Switch to key-based authentication and protect remote endpoints from unauthorized login attempts.
+Turn terminal outputs and screenshots into easy-to-follow English and Indonesian guides.
 
-### 4. Security Auditing
+### 4. First Contribution Sprint
 
-Use built-in logging and audit tools to inspect system integrity and detect unusual activity early.
+Submit a real documentation improvement and receive live feedback before the session ends.
 
 ## Event Schedule
 
 |Time|Activity|
 |---|---|
-|13:00–13:30|Check-in and environment check|
-|13:30–14:30|Threat modeling & access control basics|
-|14:30–15:45|Hands-on firewall & SSH hardening lab|
-|15:45–16:00|Coffee break and networking|
-|16:00–16:45|Log auditing & security checklist|
-|16:45–17:00|Closing and documentation|
+|15:00–15:30|Check-in and Git setup|
+|15:30–16:30|Markdown & YAML frontmatter guide|
+|16:30–17:30|Mini contribution sprint|
+|17:30–18:00|Coffee break and networking|
+|18:00–18:45|PR review and feedback|
+|18:45–19:00|Closing and documentation|
 
 ## Participant Requirements
 
-- Have a basic familiarity with the Linux command line.
-- Bring a personal laptop to follow the hands-on firewall and SSH hardening labs.
-- Have an interest in system security, networking, or server administration.
+- Have an interest in technical writing, documentation, or open-source communities.
+- No prior programming experience is required.
+- Bring a personal laptop and have a free GitHub or Codeberg account ready.
 - Be enthusiastic about discussions, sharing ideas, and connecting with new people.
 
 ## Registration Information
 
-Workshop registration will open on **March 1, 2027, at 15:00 WIB** and close on **March 13, 2027, at 23:59 WIB**.
+Workshop registration will open on **November 1, 2027, at 15:00 WIB** and close on **November 20, 2027, at 23:59 WIB**.
 
-With a limited capacity of only 8 participants, make sure to complete your registration before the registration period ends.
+With a limited capacity of only 12 participants, make sure to complete your registration before the registration period ends.
 
-The workshop ticket price is **Rp175,000 per participant**.
+The workshop ticket price is **Rp100,000 per participant**.
 
-Don't miss this opportunity to strengthen your security skills, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
+Don't miss this opportunity to make your first open-source contribution, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
 
-**See you at Security Administration & Hardening on Radova!**
+**See you at the Docs & Contribution Workshop!**
