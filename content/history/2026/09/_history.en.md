@@ -11,13 +11,6 @@ meta:
 draft: false
 title: "Hosting Our First Full-Day Security Workshop"
 location: "Depok"
-documentation:
-  image:
-    src: ""
-    alt: ""
-  video:
-    src: ""
-    type: "video/mp4"
 terms: "Workshop History"
 owner: "Kamil"
 description: "Looking back at our first public workshop where students and sysadmins practiced hardening and auditing on live Radova instances."

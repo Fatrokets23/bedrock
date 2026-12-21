@@ -11,13 +11,6 @@ meta:
 draft: false
 title: "Designing Our Security Baseline from Scratch"
 location: "Jakarta"
-documentation:
-  image:
-    src: ""
-    alt: ""
-  video:
-    src: ""
-    type: "video/mp4"
 terms: "Security History"
 owner: "Haydar Kamil"
 description: "How an early security review reshaped Radova's default firewall, kernel access controls, and package verification process."
