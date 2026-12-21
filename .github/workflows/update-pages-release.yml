@@ -4,10 +4,10 @@ on:
   push:
     branches: [ main ]
     paths-ignore:
-      - 'publish/**' # Mencegah workflow berjalan berulang kali (infinite loop)
+      - 'publish/**'
 
 permissions:
-  contents: write # Memberi izin ke GitHub Actions untuk push ke repo
+  contents: write
 
 jobs:
   build:
@@ -19,11 +19,14 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
-      - name: Setup Hugo & Dart Sass
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: 'v0.171.1'
-          dart-sass-version: '1.108.2'
+      - name: Install Hugo & Dart Sass
+        run: |
+          # Install Hugo v0.171.1 (Standard edition)
+          curl -sL https://github.com | sudo tar -xz -C /usr/local/bin hugo
+          
+          # Install Dart Sass
+          curl -sL https://github.com | sudo tar -xz -C /usr/local
+          echo "/usr/local/dart-sass" >> "$GITHUB_PATH"
 
       - name: Build site
         env:
