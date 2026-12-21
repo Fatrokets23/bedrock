@@ -1,22 +1,22 @@
 ---
-title: "Security Administration & Hardening on Radova"
+title: "Package Management: Native, Flatpak & AppImage on Radova"
 feat:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
-term: security/audit
-date: 2027-03-14T13:00:00+07:00
+term: linux/packages
+date: 2027-04-18T14:00:00+07:00
 draft: false
 detail:
-  seats: 8
-  start: 2027-03-14T13:00:00+07:00
-  close: 2027-03-14T17:00:00+07:00
-  label: "Offline Workshop"
-  level: "Intermediate"
+  seats: 12
+  start: 2027-04-18T14:00:00+07:00
+  close: 2027-04-18T18:00:00+07:00
+  label: "Hybrid Workshop"
+  level: "Beginner"
   certs: technical
-  types: onsite
+  types: online/hybrid/onsite
   entry:
     - name: Google Meet
       link: "https://meet.example.com/dummy-session"
@@ -29,90 +29,90 @@ detail:
 require:
   - name: Personal computer
     icon: ph-desktop
-  - name: Basic Linux CLI knowledge
-    icon: ph-terminal
+  - name: Stable internet connection
+    icon: ph-wifi-high
 owners:
   name: "Radova Team"
   desc: "Radova Development Team"
   repo: github.username
 mentor:
-  name: "Haydar Kamil"
+  name: "Iksan"
   role: "Radova Development Team"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2027-03-01T15:00:00+07:00
-  close: 2027-03-13T23:59:00+07:00
-  price: 175000
-Description: "Hands-on security administration covering kernel access controls, nftables firewalls, SSH hardening, and routine security audits on Radova."
+  start: 2027-04-01T15:00:00+07:00
+  close: 2027-04-17T23:59:00+07:00
+  price: 125000
+Description: "Learn how to install, update, and isolate software cleanly on Radova using native repositories, Flatpak sandboxes, and portable AppImages."
 ---
 
-# Security Administration & Hardening on Radova
+# Package Management: Native, Flatpak & AppImage on Radova
 
 Welcome to Radova!
 
-Protecting digital archives and institutional servers starts with a hardened operating system baseline. Radova incorporates modern security practices to ensure data integrity, safe remote management, and transparent system auditing.
+Managing software cleanly is one of the most important habits for keeping a Linux desktop fast and reliable. Radova supports multiple packaging formats so users can choose the right tool for every application.
 
-Through this workshop, you will walk through practical security controls that can be applied immediately on Radova Linux. In addition to guided explanations, the event features live configuration labs and interactive security discussions.
+Through this workshop, you will learn when to use native packages, Flatpak, or AppImage to avoid dependency conflicts. The session combines clear conceptual breakdowns with hands-on installation and permission exercises.
 
-This workshop is open to anyone interested in Linux security, including system administrators, university students, IT professionals, and technology enthusiasts.
+This workshop is open to anyone interested in Linux software management, including beginners, students, developers, and the general public.
 
 ## Event Details
 
-- **Date:** Sunday, March 14, 2027
-- **Time:** 13:00–17:00 WIB (UTC+7)
+- **Date:** Sunday, April 18, 2027
+- **Time:** 14:00–18:00 WIB (UTC+7)
 - **Location:** Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415
-- **Format:** Offline Workshop
-- **Capacity:** 8 participants
-- **Ticket Price:** Rp175,000
-- **Mentor:** Haydar Kamil
+- **Format:** Hybrid Workshop
+- **Capacity:** 12 participants
+- **Ticket Price:** Rp125,000
+- **Mentor:** Iksan
 
 ## What You Will Learn
 
-### 1. Kernel Access Controls
+### 1. Native Package Workflows
 
-Configure user permissions, sudo policies, and basic kernel hardening flags to minimize your system's attack surface.
+Install, query, and safely roll back packages from official Radova repositories with confidence.
 
-### 2. Network Security & nftables
+### 2. Sandboxed Apps with Flatpak
 
-Set up clean firewall rules and disable unnecessary exposed ports to keep local and remote traffic secure.
+Manage permissions and isolate desktop applications cleanly to protect your personal files.
 
-### 3. SSH & Remote Access Hardening
+### 3. Portable Tools via AppImage
 
-Switch to key-based authentication and protect remote endpoints from unauthorized login attempts.
+Run standalone applications anywhere without cluttering system directories or leaving leftover files.
 
-### 4. Security Auditing
+### 4. Update & Cleanup Routines
 
-Use built-in logging and audit tools to inspect system integrity and detect unusual activity early.
+Keep your system lean, up to date, and conflict-free over the long term.
 
 ## Event Schedule
 
 |Time|Activity|
 |---|---|
-|13:00–13:30|Check-in and environment check|
-|13:30–14:30|Threat modeling & access control basics|
-|14:30–15:45|Hands-on firewall & SSH hardening lab|
-|15:45–16:00|Coffee break and networking|
-|16:00–16:45|Log auditing & security checklist|
-|16:45–17:00|Closing and documentation|
+|14:00–14:30|Check-in and online room setup|
+|14:30–15:30|Native vs Flatpak vs AppImage deep dive|
+|15:30–16:45|Hands-on installation & permission lab|
+|16:45–17:00|Coffee break and networking|
+|17:00–17:45|Q&A and troubleshooting|
+|17:45–18:00|Closing and documentation|
 
 ## Participant Requirements
 
-- Have a basic familiarity with the Linux command line.
-- Bring a personal laptop to follow the hands-on firewall and SSH hardening labs.
-- Have an interest in system security, networking, or server administration.
+- Have an interest in Linux operating systems and software management.
+- No prior technical experience or programming skills are required.
+- Bring a personal laptop with a stable internet connection to follow the live lab.
 - Be enthusiastic about discussions, sharing ideas, and connecting with new people.
 
 ## Registration Information
 
-Workshop registration will open on **March 1, 2027, at 15:00 WIB** and close on **March 13, 2027, at 23:59 WIB**.
+Workshop registration will open on **April 1, 2027, at 15:00 WIB** and close on **April 17, 2027, at 23:59 WIB**.
 
-With a limited capacity of only 8 participants, make sure to complete your registration before the registration period ends.
+With a limited capacity of only 12 participants, make sure to complete your registration before the registration period ends.
 
-The workshop ticket price is **Rp175,000 per participant**.
+The workshop ticket price is **Rp125,000 per participant**.
 
-Don't miss this opportunity to strengthen your security skills, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
+Don't miss this opportunity to master package management on Radova, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
 
-**See you at Security Administration & Hardening on Radova!**
+**See you at Package Management on Radova!**
