@@ -1,13 +1,13 @@
 ---
 title: "Radova Release Chapters"
 heros:
-    lead_bold: Hanya
-    lead_base: Semudah Itu
+    lead_bold: Just As Simple
+    lead_base: As That
     feat:
         darks: home-dark.png
         light: home-light.png 
     action_1:
-        name: Download Radova
+        name: Unduh Radova
         icon: ph-rocket-launch
         link: https://test.com
     action_2:
@@ -16,11 +16,10 @@ heros:
         link: https://test.com 
     init: init 1
     peel: RADOVA LINUX
-    desc: Radova Linux dirancang khusus untuk perpustakaan, arsip, museum, dan repositori institusi — memadukan keamanan zero-trust dengan sistem manajemen informasi siap pakai.
+    desc: Radova Linux hadir untuk setiap kebutuhan Anda — satu sistem desktop yang bersih, ringan, stabil, dan fleksibel, memberikan pengalaman yang nyaman dan langsung siap pakai sejak awal tanpa ribet.
 lead_1:
     lead_bold: No Single Blueprint
     lead_base: Fits Every Need
-
     head: Step Into The Journey
     iter: "02"
     foot: SYS // INIT 5
@@ -28,14 +27,14 @@ rail_1:
   items:
     - type: "Desktop"
       name: "IKARIA"
-      lead: "Daily Personal Used"
+      lead: "Pemakaian Untuk Kebutuhan Harian"
       icon: "ph-desktop"
       desc:
         - "Nikmati akses ke berbagai aplikasi open source dan toolchain paling populer di dunia. Rasakan inovasi tanpa batas dalam lingkungan kerja yang nyaman dan mudah dikenali."
       path:
-        - name: "Explore"
+        - name: "Jelajahi"
           link: "/download/desktop"
-        - name: "Download"
+        - name: "Unduh"
           link: "/download/desktop"
       apps:
         - name: "GitKraken"
@@ -44,59 +43,59 @@ rail_1:
           src: "apps/vscode.png"
     - type: "Desktop"
       name: "COMODO"
-      lead: "Security Audit and Petesting Framework"
+      lead: "Sistem Audit Keamanan dan Pengujian Penetrasi"
       icon: "ph-desktop"
       desc:
         - "Gunakan sistem operasi yang sama sejak tahap pengembangan hingga penerapan, dengan risiko celah serangan yang minimal."
       path:
-        - name: "Explore"
+        - name: "Jelajahi"
           link: "/core"
-        - name: "Download"
+        - name: "Unduh"
           link: "/download/desktop"
     - type: "Server"
       name: "SUMATERA"
-      lead: "Galery Archive Library and Museum Automation"
+      lead: "Otomasi Galeri, Arsip, Perpustakaan, dan Museum"
       icon: "ph-hard-drives"
       desc:
         - "Jalankan beban kerja secara cepat, efisien, dan mudah diskalakan."
         - "Sudah terintegrasi dengan berbagai layanan open source dan komersial terbaik, termasuk PostgreSQL, Ceph, dan Kubernetes."
       path:
-        - name: "Explore"
+        - name: "Jelajahi"
           link: "/server"
-        - name: "Download Client"
+        - name: "Unduh Client"
           link: "/download/desktop"
-        - name: "Download Server"
+        - name: "Unduh Server"
           link: "/download/desktop"
     - type: "Desktop"
       name: "OKINAWA"
-      lead: "Small Business Automation"
+      lead: "Sistem Otomasi Bisnis Skala Kecil"
       icon: "ph-hard-drives"
       desc:
         - "Image siap pakai untuk berbagai penyedia cloud utama dengan fondasi sistem yang telah diperkuat keamanannya."
       path:
-        - name: "Explore"
+        - name: "Jelajahi"
           link: "/cloud/public-cloud"
-        - name: "Download Client"
+        - name: "Unduh Client"
           link: "/download/desktop"
-        - name: "Download Server"
+        - name: "Unduh Server"
           link: "/download/desktop"
     - type: "Desktop"
       name: "NICORIA"
-      lead: "Tell Us Your Need"
+      lead: "Samapaikan Apa Yang Anda Butuhkan"
       icon: "ph-table"
       desc:
         - "Gunakan OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minimal."
       path:
-        - name: "Idea Registration"
+        - name: "Ajukan Ide Mu"
           link: "/core"
     - type: "Desktop"
       name: "NICOYA"
-      lead: "Tell Us Your Need"
+      lead: "Samapaikan Apa Yang Anda Butuhkan"
       icon: "ph-table"
       desc:
         - "Gunakan OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minimal."
       path:
-        - name: "Idea Registration"
+        - name: "Ajukan Ide Mu"
           link: "/core"
 lead_2:
     lead_bold: Four Core Pillars Built
@@ -126,8 +125,8 @@ rice_1:
     label: "Setup by @null"
     url: "https://github.com/almuhdilkarim/"
 feat_2:
-    lead_bold: Buat Tetap Simpel,
-    lead_base: Nggak Usah Ribet.
+    lead_bold: Keep It,
+    lead_base: Simple Stupid.
     head: APPLICATION 
     foot: FROM MULTIPLE SOURCE
     iter: "03"
