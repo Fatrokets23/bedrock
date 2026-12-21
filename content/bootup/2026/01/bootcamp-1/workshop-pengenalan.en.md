@@ -1,11 +1,13 @@
 ---
 title: "Radova Foundations: Linux Architecture & Daily Workflow"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 term: linux/basics
 date: 2027-01-17T13:30:00+07:00
 draft: false
