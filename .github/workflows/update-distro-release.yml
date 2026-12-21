@@ -1,4 +1,4 @@
-name: Radova Installer Release
+name: Radova Installation Release
 
 on:
   workflow_dispatch:
