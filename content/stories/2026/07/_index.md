@@ -10,10 +10,6 @@ meta:
   capt: "How our daily desktop workflow finally clicked"
 draft: false
 title: "Why I Stopped Hopping Distros After Building on Noctalia"
-category:
-  - "stories"
-  - "desktop"
-  - "lifestyle"
 tags:
   - "noctalia"
   - "wayland"

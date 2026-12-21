@@ -10,10 +10,6 @@ meta:
   capt: "Giving a seven-year-old machine a second life"
 draft: false
 title: "Giving My Old College Laptop a Second Life with Radova"
-category:
-  - "stories"
-  - "hardware"
-  - "journey"
 tags:
   - "revival"
   - "systemd"

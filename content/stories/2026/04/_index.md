@@ -10,10 +10,6 @@ meta:
   capt: "Software installation guide"
 draft: false
 title: "Managing Packages and Apps in Radova Linux"
-category:
-  - "linux"
-  - "package"
-  - "tutorial"
 tags:
   - "flatpak"
   - "appimage"

@@ -11,13 +11,6 @@ meta:
 draft: false
 title: "Our First Offline Meetup with Early Contributors"
 location: "Yogyakarta"
-documentation:
-  image:
-    src: ""
-    alt: ""
-  video:
-    src: ""
-    type: "video/mp4"
 terms: "Community History"
 owner: "Gibran"
 description: "A memorable afternoon meeting fellow Linux enthusiasts offline for the first time to share feedback, stickers, and install media."

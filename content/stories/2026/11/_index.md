@@ -10,10 +10,6 @@ meta:
   capt: "The day privacy stopped being just a buzzword"
 draft: false
 title: "What Public Wi-Fi Taught Me About Digital Privacy"
-category:
-  - "stories"
-  - "privacy"
-  - "thoughts"
 tags:
   - "dns"
   - "privacy"

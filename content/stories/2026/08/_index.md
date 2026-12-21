@@ -10,10 +10,6 @@ meta:
   capt: "Hunting down a quiet bug in the system logs"
 draft: false
 title: "Chasing a Ghost Process Through Three Hours of Logs"
-category:
-  - "stories"
-  - "security"
-  - "engineering"
 tags:
   - "debugging"
   - "journalctl"

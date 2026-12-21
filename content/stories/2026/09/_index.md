@@ -10,10 +10,6 @@ meta:
   capt: "Keeping my main system clean for a full year"
 draft: false
 title: "How One Broken Dependency Converted Me to Containers"
-category:
-  - "stories"
-  - "linux"
-  - "workflow"
 tags:
   - "containers"
   - "flatpak"

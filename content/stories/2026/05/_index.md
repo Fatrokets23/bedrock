@@ -10,10 +10,6 @@ meta:
   capt: "Storage management guide"
 draft: false
 title: "Storage, Backup, and Performance Tuning on Radova"
-category:
-  - "linux"
-  - "system"
-  - "tech"
 tags:
   - "storage"
   - "systemd"

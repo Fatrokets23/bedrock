@@ -10,10 +10,6 @@ meta:
   capt: "Sketching palettes late into the night"
 draft: false
 title: "Small Details: The Story Behind Our Default Color Palette"
-category:
-  - "stories"
-  - "design"
-  - "behind-the-scenes"
 tags:
   - "theming"
   - "ui"

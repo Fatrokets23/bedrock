@@ -10,10 +10,6 @@ meta:
   capt: "Desktop rice and workflow guide"
 draft: false
 title: "Mastering Noctalia Desktop Customization on Radova"
-category:
-  - "linux"
-  - "desktop"
-  - "guide"
 tags:
   - "noctalia"
   - "wayland"

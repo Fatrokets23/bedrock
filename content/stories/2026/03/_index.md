@@ -10,10 +10,6 @@ meta:
   capt: "Advance security overview"
 draft: false
 title: "Security Administration for Radova"
-category:
-  - "linux"
-  - "security"
-  - "tech"
 tags:
   - "hardening"
   - "audit"

@@ -10,10 +10,6 @@ meta:
   capt: "The night we locked down our first Radova server"
 draft: false
 title: "The Night We Almost Locked Ourselves Out of the Server"
-category:
-  - "stories"
-  - "linux"
-  - "journey"
 tags:
   - "ssh"
   - "behind-the-scenes"

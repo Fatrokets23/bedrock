@@ -10,10 +10,6 @@ meta:
   capt: "Networking basics with Radova"
 draft: false
 title: "Network & Firewall Configuration on Radova"
-category:
-  - "linux"
-  - "networking"
-  - "tech"
 tags:
   - "firewall"
   - "nftables"
