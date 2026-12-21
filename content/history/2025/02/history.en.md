@@ -11,6 +11,13 @@ meta:
 draft: false
 title: "First Successful Boot on Bare Metal"
 location: "Ciputat"
+documentation:
+  image:
+    src: ""
+    alt: ""
+  video:
+    src: ""
+    type: "video/mp4"
 terms: "Milestone"
 owner: "Rakha Herlambang"
 description: "Recalling the moment Radova finally booted past the kernel panic screen onto a real laptop for the first time without crashing."
