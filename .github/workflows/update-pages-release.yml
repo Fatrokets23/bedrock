@@ -30,12 +30,14 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.BEDROCKER }}
         run: |
+          gh auth status
+          gh auth setup-git
           cd publish
           git init -b webi
           git config user.email "null@yuros.org"
           git config user.name "almuhdilkarim"
           git add -A
           git commit -m "chore: deploy build output"
-          git push --force "https://x-access-token:${{ steps.app-token.outputs.token }}@github.com/radova-core/bedrock.git" webi
+          git push --force "https://github.com/radova-core/bedrock.git" webi }}@github.com/radova-core/bedrock.git" webi
 
 
