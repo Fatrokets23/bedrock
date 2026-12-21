@@ -1,10 +1,8 @@
-name: Build Hugo (Arch Linux)
+name: Build Radova Sites
 
 on:
   push:
     branches: [ main ]
-    paths-ignore:
-      - 'publish/**'
 
 permissions:
   contents: write
@@ -31,10 +29,15 @@ jobs:
           HUGO_STATICDIR: storage
         run: hugo --config configs/main.yaml -d publish --minify
 
-      - name: Commit and push publish folder
+      - name: Deploy publish contents only to webi branch
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          git config --local user.email "null@yuros.org"
-          git config --local user.name "almuhdilkarim"
-          git add -f publish/
-          git diff --staged --quiet || (git commit -m "chore: build site to publish" && git push)
+          REMOTE_URL=$(git remote get-url origin)
+
+          cd publish
+          git init -b webi
+          git config user.email "null@yuros.org"
+          git config user.name "almuhdilkarim"
+          git add -A
+          git commit -m "chore: deploy build output"
+          git push --force "$REMOTE_URL" webi
