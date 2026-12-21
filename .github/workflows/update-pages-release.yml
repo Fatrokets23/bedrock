@@ -35,7 +35,7 @@ jobs:
 
           # prepare metas
           release_time="$(TZ='Asia/Jakarta' date '+%Y%m%d-%H%M%S')"
-          archive_name="website-${release_time}.tar.gz"
+          archive_name="website-recovery.tar.gz"
           tar -czf "${archive_name}" -C publish .
 
           # update upstream
