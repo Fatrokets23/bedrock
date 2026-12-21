@@ -42,7 +42,7 @@ jobs:
 
           release_time="$(TZ='Asia/Jakarta' date '+%Y%m%d-%H%M%S')"
           archive_name="website-${release_time}.tar.gz"
-          tar -czf "${ARCHIVE_NAME}" -C publish .
+          tar -czf "${archive_name}" -C publish .
 
           gh release create "backup" "${archive_name}" \
             --repo "radova-core/posture" \
