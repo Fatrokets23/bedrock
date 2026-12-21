@@ -1,0 +1,29 @@
+---
+date: 2026-12-21T13:29:58
+feat:
+  file: "cover.jpg"
+  desc: "Nextcloud Desktop Flathub package banner"
+  capt: "Nextcloud Desktop Flatpak application"
+meta:
+  file: "image.webp"
+  desc: "Nextcloud Desktop package metadata and installation guide"
+  capt: "Install Nextcloud Desktop via Flatpak"
+draft: false
+title: "Nextcloud Desktop"
+terms: "Cloud Storage"
+owner: "Nextcloud"
+description: "Desktop synchronization client for connecting your files to a Nextcloud server."
+package: "com.nextcloud.desktopclient.nextcloud"
+version: "3.15.0"
+install_command: "flatpak install flathub com.nextcloud.desktopclient.nextcloud"
+architectures:
+  - "x86_64"
+  - "aarch64"
+license: "GPL-2.0"
+upstream: "https://nextcloud.com/"
+source: "https://github.com/nextcloud/desktop"
+---
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

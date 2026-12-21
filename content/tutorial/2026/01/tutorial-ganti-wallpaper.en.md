@@ -1,19 +1,22 @@
 ---
+date: 2026-01-08T07:00:00
+feat:
+  file: "image-wallpaper-1.png"
+  desc: "How to change wallpaper in Noctalia thumbnail"
+  capt: "Change desktop wallpaper in Noctalia (Radova OS)"
+meta:
+  file: "image-wallpaper-1.png"
+  desc: "How to change wallpaper in Noctalia banner"
+  capt: "Radova OS Tutorial"
+draft: false
 title: "How to Change the Wallpaper in Noctalia (Radova OS)"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-author: "Muhammad Fathi Rakha"
-published: "2026-12-08"
-modified: "2026-12-08"
-thumbnail: ""
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+terms: "Desktop"
+owner: "Muhammad Fathi Rakha"
+description: "Step-by-step guide to changing and positioning your desktop wallpaper in the Noctalia desktop environment on Radova OS."
+published: 2026-01-08T07:00:00
+modified: 2026-01-08T07:00:00
 ---
+
 # How to Change the Wallpaper in Noctalia (Radova OS)
 
 Customizing your desktop background is one of the easiest ways to personalize your **Radova OS** experience. Follow this step-by-step guide to change and adjust your wallpaper using the built-in **Noctalia** desktop environment settings.
