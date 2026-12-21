@@ -1,10 +1,13 @@
-name: Update Content Release
+name: Build Hugo
 
 on:
   push:
     branches: [ main ]
-  pull_request:
-    branches: [ main ]
+    paths-ignore:
+      - 'publish/**' # Mencegah workflow berjalan berulang kali (infinite loop)
+
+permissions:
+  contents: write # Memberi izin ke GitHub Actions untuk push ke repo
 
 jobs:
   build:
@@ -28,8 +31,9 @@ jobs:
           HUGO_STATICDIR: storage
         run: hugo --config configs/main.yaml -d publish --minify
 
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: hugo-publish
-          path: publish/
+      - name: Commit and push publish folder
+        run: |
+          git config --local user.email "null@yuros.org"
+          git config --local user.name "almuhdilkarim"
+          git add publish/
+          git diff --staged --quiet || (git commit -m "chore: build site to publish" && git push)
