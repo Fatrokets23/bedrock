@@ -5,7 +5,7 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Module Kursus"
-chors: "Pengenalan"
+cohor: "Pengenalan"
 group: "yuros"
 owner: "Al Muhdil Karim"
 level: expert

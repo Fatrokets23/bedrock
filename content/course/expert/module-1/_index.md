@@ -5,7 +5,7 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Security Administration for Radova"
-chors: "Advance Security"
+cohor: "Advance Security"
 group: "radova"
 owner: "Achmad Baihaqi"
 level: expert
