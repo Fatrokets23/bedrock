@@ -51,7 +51,7 @@ jobs:
           cd ..
 
           # create backup
-          gh release create "backup" "${archive_name}" \
+          gh release create "backup-${release_time}" "${archive_name}" \
             --repo "radova-core/posture" \
             --title "radove website backup ${release_time}" \
             --notes "radova wutomated backup on ${release_time}"
