@@ -1,29 +1,34 @@
-name: Build Hugo
+name: Build Hugo (Arch Linux)
 
 on:
   push:
     branches: [ main ]
-    paths-ignore:
-      - 'publish/**' # Mencegah workflow berjalan berulang kali (infinite loop)
-
-permissions:
-  contents: write # Memberi izin ke GitHub Actions untuk push ke repo
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    container:
+      image: archlinux:latest
     steps:
+      - name: Generate dispatch token for app host
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          permission-contents: write
+          owner: ${{ secrets.APPS_HOST }}
+          client-id: ${{ secrets.APPS_UNIQ }}
+          private-key: ${{ secrets.APPS_KEYS }}
+          repositories: ${{ secrets.APPS_REPO }}
+
+      - name: Install Hugo, Dart Sass, and Git
+        run: |
+          pacman -Syu --noconfirm hugo dart-sass git
+
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           submodules: recursive
           fetch-depth: 0
-
-      - name: Setup Hugo & Dart Sass
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: '0.160.1'
-          dart-sass-version: '1.108.2'
 
       - name: Build site
         env:
@@ -31,9 +36,14 @@ jobs:
           HUGO_STATICDIR: storage
         run: hugo --config configs/main.yaml -d publish --minify
 
-      - name: Commit and push publish folder
+      - name: Deploy publish contents only to webi branch
         run: |
-          git config --local user.email "null@yuros.org"
-          git config --local user.name "almuhdilkarim"
-          git add publish/
-          git diff --staged --quiet || (git commit -m "chore: build site to publish" && git push)
+          cd publish
+          git init -b webi
+          git config user.email "null@yuros.org"
+          git config user.name "almuhdilkarim"
+          git add -A
+          git commit -m "chore: deploy build output"
+          git push --force "https://x-access-token:${{ steps.app-token.outputs.token }}@https://github.com{{ secrets.APPS_HOST }}/${{ secrets.APPS_REPO }}.git" webi
+
+
