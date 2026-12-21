@@ -1,11 +1,22 @@
 ---
 title: "Security Administration & Hardening on Radova"
-feat:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
+---
+date: 2025-08-09T07:00:00-07:00
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
+draft: false
+title: "Security Administration for Radova"
+terms: "Advance Security"
+owner: "Achmad Baihaqi"
+description: "This course is contain security administration for radova linux, include data security, network security and security audit"
+---
+
 term: security/audit
 date: 2027-03-14T13:00:00+07:00
 draft: false
