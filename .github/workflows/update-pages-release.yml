@@ -1,22 +1,14 @@
-name: Update Content Release
+name: Build Hugo (Arch Linux)
 
 on:
-  workflow_dispatch:
   push:
-    branches:
-      - work
-    paths:
-      - 'marker/**'
-  repository_dispatch:
-    types: [pages-release-updated]
+    branches: [ main ]
 
 jobs:
-  dispatch:
-    if: github.event_name != 'repository_dispatch'
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pull-requests: write
+    container:
+      image: archlinux:latest
     steps:
       - name: Generate dispatch token for app host
         id: app-token
@@ -28,24 +20,30 @@ jobs:
           private-key: ${{ secrets.APPS_KEYS }}
           repositories: ${{ secrets.APPS_REPO }}
 
-      - name: Send dispatch signal to app host
-        env:
-          host: ${{ secrets.APPS_HOST }}
-          apps: ${{ secrets.APPS_REPO }}
+      - name: Install Hugo, Dart Sass, and Git
         run: |
-          curl --fail --show-error --request POST \
-            --url "https://api.github.com/repos/${host}/${apps}/dispatches" \
-            --header "Accept: application/vnd.github+json" \
-            --header "Authorization: Bearer ${{ steps.app-token.outputs.token }}" \
-            --header "X-GitHub-Api-Version: 2022-11-28" \
-            --data '{"event_type":"pages-release-updater","client_payload":{"task_id":"${{ github.run_id }}", "node_repo":"${{ github.repository }}","sha":"${{ github.sha }}"}}'
+          pacman -Syu --noconfirm hugo dart-sass git
 
-  handler:
-    if: github.event_name == 'repository_dispatch'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Display Output Value
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Build site
+        env:
+          HUGO_ASSETDIR: assetor
+          HUGO_STATICDIR: storage
+        run: hugo --config configs/main.yaml -d publish --minify
+
+      - name: Deploy publish contents only to webi branch
         run: |
-          echo "task: ${{ github.event.client_payload.task }}"
-          echo "date: ${{ github.event.client_payload.date }}"
-          echo "stat: ${{ github.event.client_payload.stat }}"
+          cd publish
+          git init -b webi
+          git config user.email "null@yuros.org"
+          git config user.name "almuhdilkarim"
+          git add -A
+          git commit -m "chore: deploy build output"
+          git push --force "https://x-access-token:${{ steps.app-token.outputs.token }}@github.com/radova-core/bedrock.git" webi
+
+
