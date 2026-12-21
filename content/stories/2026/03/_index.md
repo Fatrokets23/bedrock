@@ -1,25 +1,25 @@
 ---
-date: 2025-08-09T07:00:00-07:00
+date: 2025-03-09T07:00:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
   capt: "caption data"
 meta:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
-  capt: "caption data"
+  file: "security-banner.webp"
+  desc: "Welcome to Radova Security Workshop Banner"
+  capt: "Advance security overview"
 draft: false
 title: "Security Administration for Radova"
 category:
   - "linux"
-  - "package"
+  - "security"
   - "tech"
 tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
-read_duration: 2m
+  - "hardening"
+  - "audit"
+  - "zero-trust"
+read_duration: 5m
 terms: "Advance Security"
-owner: "Hydar Kamil"
-description: "This is contain security administration for radova linux, include data security, network security and security audit"
+owner: "Haydar Kamil"
+description: "Covers essential security administration for Radova Linux, including kernel access controls, data protection, and routine security audits."
 ---
