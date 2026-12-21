@@ -5,7 +5,7 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Linux Customization & Desktop Engineering"
-label: "devops"
+chors: "devops"
 group: "radova"
 owner: "Achmad Baihaqi"
 level: expert

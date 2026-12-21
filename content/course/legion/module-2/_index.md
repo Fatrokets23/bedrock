@@ -5,7 +5,7 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Systems Programming & Desktop Environment Engineering"
-label: "Desktop"
+chors: "Desktop"
 group: "radova"
 owner: "Achmad Baihaqi"
 level: legion

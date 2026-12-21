@@ -5,7 +5,7 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Advanced Infrastructure & Distributed Systems Engineering"
-label: "Infrastructure"
+chors: "Infrastructure"
 group: "radova"
 owner: "Achmad Baihaqi"
 level: legion

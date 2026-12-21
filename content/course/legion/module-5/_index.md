@@ -5,7 +5,7 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Linux Distribution Architecture & Release Engineering"
-label: "System"
+chors: "System"
 group: "radova"
 owner: "Achmad Baihaqi"
 level: legion
