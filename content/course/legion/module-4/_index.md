@@ -5,11 +5,12 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Module Kursus"
-label: "Pengenalan"
+chors: "Pengenalan"
 group: "yuros"
 owner: "Al Muhdil Karim"
 level: expert
 certs: false
+price: 0
 forum: "_-K1zvYW"
 class:
     - room: A
