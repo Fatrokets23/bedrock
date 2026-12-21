@@ -11,9 +11,17 @@ meta:
 draft: false
 title: "Security Administration for Radova"
 location: "Padang"
+documentation:
+  image:
+    src: ""
+    alt: ""
+  video:
+    src: ""
+    type: "video/mp4"
 terms: "Advance Security"
 owner: "Achmad Baihaqi"
 description: "This course is contain security administration for radova linux, include data security, network security and security audit"
+
 ---
 
 
