@@ -36,11 +36,11 @@
     }
 
     .card-media {
-        position: relative;
         display: block;
+        overflow: hidden;
+        position: relative;
         aspect-ratio: 16 / 9;
         background-color: #f4f4f5;
-        overflow: hidden;
         border-bottom: 1px solid #e4e4e7;
     }
 
