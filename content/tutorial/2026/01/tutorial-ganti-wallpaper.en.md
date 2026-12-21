@@ -1,5 +1,5 @@
 ---
-date: 2026-01-08T07:00:00Z
+date: 2026-01-08T07:00:00
 feat:
   file: "image-wallpaper-1.png"
   desc: "How to change wallpaper in Noctalia thumbnail"
@@ -13,8 +13,8 @@ title: "How to Change the Wallpaper in Noctalia (Radova OS)"
 terms: "Desktop"
 owner: "Muhammad Fathi Rakha"
 description: "Step-by-step guide to changing and positioning your desktop wallpaper in the Noctalia desktop environment on Radova OS."
-published: 2026-01-08T07:00:00Z
-modified: 2026-01-08T07:00:00Z
+published: 2026-01-08T07:00:00
+modified: 2026-01-08T07:00:00
 ---
 
 # How to Change the Wallpaper in Noctalia (Radova OS)

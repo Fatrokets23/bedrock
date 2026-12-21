@@ -1,19 +1,22 @@
 ---
+date: 2026-01-08T07:00:00
+feat:
+  file: "image-wallpaper-1.png"
+  desc: "Thumbnail cara mengganti wallpaper di Noctalia"
+  capt: "Ganti wallpaper desktop di Noctalia (Radova OS)"
+meta:
+  file: "image-wallpaper-1.png"
+  desc: "Banner cara mengganti wallpaper di Noctalia"
+  capt: "Tutorial Radova OS"
+draft: false
 title: "Cara Mengganti Wallpaper di Noctalia (Radova OS)"
-desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elit erat, bibendum quis eleifend id."
-author: "Muhammad Fathi Rakha"
-published: "2026-12-08"
-modified: "2026-12-08"
-thumbnail: ""
-category:
-  - "linux"
-  - "package"
-  - "tech"
-tags:
-  - "noctalia"
-  - "wayland"
-  - "linux desktop"
+terms: "Desktop"
+owner: "Muhammad Fathi Rakha"
+description: "Panduan langkah demi langkah untuk mengganti dan mengatur posisi wallpaper di lingkungan desktop Noctalia pada Radova OS."
+published: 2026-01-08T07:00:00
+modified: 2026-01-08T07:00:00
 ---
+
 # Cara Mengganti Wallpaper di Noctalia (Radova OS)
 
 Mengubah latar belakang desktop adalah salah satu cara termudah untuk mempersonalisasi tampilan **Radova OS** Anda. Ikuti panduan langkah demi langkah berikut untuk mengganti dan mengatur posisi wallpaper melalui menu pengaturan bawaan lingkungan desktop **Noctalia**.

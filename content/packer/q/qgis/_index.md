@@ -1,5 +1,5 @@
 ---
-date: 2026-12-21T13:29:58Z
+date: 2026-12-21T13:29:58
 feat:
   file: "cover.jpg"
   desc: "QGIS Flathub package banner"

@@ -1,5 +1,5 @@
 ---
-date: 2026-10-15T07:00:00Z
+date: 2026-10-15T07:00:00
 feat:
   file: "cover.jpg"
   desc: "How to Automate Local and Remote Backups with rsync thumbnail"
@@ -13,8 +13,8 @@ title: "How to Automate Local and Remote Backups with rsync"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "Use rsync to create fast, incremental backups of your files to an external drive or remote SSH server."
-published: 2026-10-15T07:00:00Z
-modified: 2026-10-15T07:00:00Z
+published: 2026-10-15T07:00:00
+modified: 2026-10-15T07:00:00
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

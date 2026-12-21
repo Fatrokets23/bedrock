@@ -1,5 +1,5 @@
 ---
-date: 2026-12-21T13:13:41Z
+date: 2026-12-21T13:13:41
 feat:
   file: "cover.jpg"
   desc: "HAProxy Docker image banner"

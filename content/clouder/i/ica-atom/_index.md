@@ -1,5 +1,5 @@
 ---
-date: 2026-12-21T13:09:29Z
+date: 2026-12-21T13:09:29
 feat:
   file: "cover.jpg"
   desc: "ICA-AtoM Docker image banner"

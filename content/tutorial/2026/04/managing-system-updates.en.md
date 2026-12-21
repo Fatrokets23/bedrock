@@ -1,5 +1,5 @@
 ---
-date: 2026-04-08T07:00:00Z
+date: 2026-04-08T07:00:00
 feat:
   file: "cover.jpg"
   desc: "How to Keep Radova OS Updated and Clean Up Unused Packages thumbnail"
@@ -13,8 +13,8 @@ title: "How to Keep Radova OS Updated and Clean Up Unused Packages"
 terms: "Linux"
 owner: "Muhammad Fathi Rakha"
 description: "Practical tips for safely updating packages, checking changelogs, and reclaiming disk space on Radova OS."
-published: 2026-04-08T07:00:00Z
-modified: 2026-04-08T07:00:00Z
+published: 2026-04-08T07:00:00
+modified: 2026-04-08T07:00:00
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
