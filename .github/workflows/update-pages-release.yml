@@ -34,10 +34,18 @@ jobs:
           gh auth setup-git
           cd publish
           git init -b main
-          git config user.email "null@yuros.org"
+          git config user.email "almuhdilkarim2@gmail.com"
           git config user.name "almuhdilkarim"
           git add -A
-          git commit -m "chore: deploy build output"
+          git commit -m "website update $(TZ='Asia/Jakarta' date '+%Y-%m-%d %H:%M:%S %Z (UTC+7)')"
           git push --force "https://github.com/radova-core/posture.git"
 
+          release_time="$(TZ='Asia/Jakarta' date '+%Y%m%d-%H%M%S')"
+          archive_name="website-${release_time}.tar.gz"
+          tar -czf "${ARCHIVE_NAME}" -C publish .
+
+          gh release create "backup" "${archive_name}" \
+            --repo "radova-core/posture" \
+            --title "radove website backup ${release_time}" \
+            --notes "radova wutomated backup on ${release_time}"
 
