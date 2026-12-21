@@ -13,10 +13,10 @@ draft: false
 title: "Security Administration for Radova"
 location: "Padang"
 documentation:
-  image:
+image:
     src: ""
     alt: ""
-  video:
+video:
     src: ""
     type: "video/mp4"
 terms: "Advance Security"
