@@ -1,22 +1,22 @@
 ---
-title: "Welcome to Radova: Introduction & Exploration of the Radova Ecosystem"
+title: "Security Administration & Hardening on Radova"
 feat:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
 meta:
   file: "image.webp"
   desc: "Welcome to Radova Workshop Banner"
-term: dev/ops
-date: 2026-12-20T13:30:00+07:00
+term: security/audit
+date: 2027-03-14T13:00:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
+  start: 2027-03-14T13:00:00+07:00
+  close: 2027-03-14T17:00:00+07:00
   label: "Offline Workshop"
-  level: "Beginner"
+  level: "Intermediate"
   certs: technical
-  types: online/hybrid/onsite
+  types: onsite
   entry:
     - name: Google Meet
       link: "https://meet.example.com/dummy-session"
@@ -29,90 +29,90 @@ detail:
 require:
   - name: Personal computer
     icon: ph-desktop
-  - name: Personal computer
-    icon: ph-usb
+  - name: Basic Linux CLI knowledge
+    icon: ph-terminal
 owners:
   name: "Radova Team"
   desc: "Radova Development Team"
   repo: github.username
 mentor:
-  name: "To Be Announced"
+  name: "Haydar Kamil"
   role: "Radova Development Team"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2026-12-20T13:30:00+07:00
-  close: 2026-12-20T13:30:00+07:00
-  price: 150000 
-Description: "Discover Radova's vision, technology, and ecosystem through an interactive introduction, product exploration, and community discussion."
+  start: 2027-03-01T15:00:00+07:00
+  close: 2027-03-13T23:59:00+07:00
+  price: 175000
+Description: "Hands-on security administration covering kernel access controls, nftables firewalls, SSH hardening, and routine security audits on Radova."
 ---
 
-# Welcome to Radova: Introduction & Exploration of the Radova Ecosystem
+# Security Administration & Hardening on Radova
 
 Welcome to Radova!
 
-Radova is an initiative focused on developing a technology ecosystem designed to support the management of libraries, archives, and digital assets. By combining operating systems, software, and user experience, Radova aims to provide a more integrated, flexible, and user-friendly technological environment.
+Protecting digital archives and institutional servers starts with a hardened operating system baseline. Radova incorporates modern security practices to ensure data integrity, safe remote management, and transparent system auditing.
 
-Through this workshop, you will have the opportunity to learn more about Radova's background, vision, and development direction. In addition to introductory presentations, the event will feature live demonstrations and interactive discussions, allowing participants to explore the Radova ecosystem in greater depth.
+Through this workshop, you will walk through practical security controls that can be applied immediately on Radova Linux. In addition to guided explanations, the event features live configuration labs and interactive security discussions.
 
-This workshop is open to anyone interested in learning about Radova, including technology enthusiasts, university students, information professionals, and the general public.
+This workshop is open to anyone interested in Linux security, including system administrators, university students, IT professionals, and technology enthusiasts.
 
 ## Event Details
 
-- **Date:** Sunday, February 21, 2027
-- **Time:** 15:00–19:00 WIB (UTC+7)
+- **Date:** Sunday, March 14, 2027
+- **Time:** 13:00–17:00 WIB (UTC+7)
 - **Location:** Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415
 - **Format:** Offline Workshop
 - **Capacity:** 8 participants
-- **Ticket Price:** Rp150,000
-- **Mentor:** To be announced (TBA).
+- **Ticket Price:** Rp175,000
+- **Mentor:** Haydar Kamil
 
 ## What You Will Learn
 
-### 1. Getting to Know Radova
+### 1. Kernel Access Controls
 
-Learn about Radova's background, vision, core values, and development goals. Participants will be introduced to the challenges Radova aims to address and how it builds a technology ecosystem for digital information management.
+Configure user permissions, sudo policies, and basic kernel hardening flags to minimize your system's attack surface.
 
-### 2. Exploring the Radova Ecosystem
+### 2. Network Security & nftables
 
-Explore the key components of the Radova ecosystem, including its operating system, desktop environment, applications, and supporting technologies used throughout its development.
+Set up clean firewall rules and disable unnecessary exposed ports to keep local and remote traffic secure.
 
-### 3. Live Demonstration
+### 3. SSH & Remote Access Hardening
 
-See how Radova works through live demonstrations of its features, user interface, and overall user experience. Participants will also have the opportunity to understand the development approaches adopted throughout the Radova project.
+Switch to key-based authentication and protect remote endpoints from unauthorized login attempts.
 
-### 4. Discussion & Collaboration
+### 4. Security Auditing
 
-An open discussion session to exchange ideas, ask questions, and explore opportunities to contribute to and collaborate on the development of the Radova ecosystem.
+Use built-in logging and audit tools to inspect system integrity and detect unusual activity early.
 
 ## Event Schedule
 
 |Time|Activity|
 |---|---|
-|15:00–15:30|Registration and participant introductions|
-|15:30–16:30|Introduction to Radova|
-|16:30–17:30|Ecosystem exploration and live demonstration|
-|17:30–18:00|Coffee break and networking|
-|18:00–18:45|Discussion and collaboration|
-|18:45–19:00|Closing and documentation|
+|13:00–13:30|Check-in and environment check|
+|13:30–14:30|Threat modeling & access control basics|
+|14:30–15:45|Hands-on firewall & SSH hardening lab|
+|15:45–16:00|Coffee break and networking|
+|16:00–16:45|Log auditing & security checklist|
+|16:45–17:00|Closing and documentation|
 
 ## Participant Requirements
 
-- Have an interest in technology, operating systems, or digital information management.
-- No prior technical experience or programming skills are required.
-- Bring a personal laptop if you wish to participate in the hands-on exploration session.
+- Have a basic familiarity with the Linux command line.
+- Bring a personal laptop to follow the hands-on firewall and SSH hardening labs.
+- Have an interest in system security, networking, or server administration.
 - Be enthusiastic about discussions, sharing ideas, and connecting with new people.
 
 ## Registration Information
 
-Workshop registration will open on **February 1, 2027, at 15:00 WIB** and close on **February 20, 2027, at 23:59 WIB**.
+Workshop registration will open on **March 1, 2027, at 15:00 WIB** and close on **March 13, 2027, at 23:59 WIB**.
 
 With a limited capacity of only 8 participants, make sure to complete your registration before the registration period ends.
 
-The workshop ticket price is **Rp150,000 per participant**.
+The workshop ticket price is **Rp175,000 per participant**.
 
-Don't miss this opportunity to get to know Radova, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
+Don't miss this opportunity to strengthen your security skills, connect with like-minded people, and become part of the journey toward building the Radova ecosystem.
 
-**See you at Welcome to Radova!**
+**See you at Security Administration & Hardening on Radova!**
