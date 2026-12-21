@@ -1,4 +1,4 @@
-name: Build Hugo (Arch Linux)
+name: Radova Upstream Publisher
 
 on:
   push:
@@ -10,7 +10,7 @@ jobs:
     container:
       image: archlinux:latest
     steps:
-      - name: Install Hugo, Dart Sass, and Git
+      - name: 1. Prepare Dependencies
         run: |
           pacman -Syu --noconfirm hugo dart-sass git github-cli
 
@@ -20,13 +20,13 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
-      - name: Build site
+      - name: 2. Generate Website Content
         env:
           HUGO_ASSETDIR: assetor
           HUGO_STATICDIR: storage
         run: hugo --config configs/main.yaml -d publish --minify
 
-      - name: Deploy publish contents only to webi branch
+      - name: 3. Deploy To Upstream
         env:
           GH_TOKEN: ${{ secrets.BEDROCKER }}
         run: |
