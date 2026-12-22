@@ -1,5 +1,5 @@
 ---
-date: 2026-01-12T09:00:00-07:00
+date: 2026-12-23T09:00:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
@@ -9,13 +9,12 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "Network & Firewall Configuration on Radova"
-tags:
+title: "cara merawat anak"
+issue:
   - "firewall"
   - "nftables"
   - "linux networking"
-read_duration: 4m
-terms: "Network Security"
+terms: "pola asuh"
 owner: "Ahmad Bayhaqi"
 description: "A practical guide to managing network interfaces, configuring nftables firewalls, and securing remote access on Radova Linux."
 ---
