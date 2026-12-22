@@ -9,7 +9,7 @@ meta:
   desc: "Welcome to Radova Workshop Banner"
   capt: "caption data"
 draft: false
-title: "دليل تثبيت رادوفا بنظام الإقلاع الأحادي (Single Boot)"
+title: "طريقة تثبيت رادوفا بتمهيد الواحد (Single Boot)"
 terms: "التثبيت"
 owner: "Gibran Zizzami"
 description: "توضح هذه الوحدة كيفية التثبيت الكامل لنظام رادوفا لينكس دون وجود أي نظام تشغيل آخر."
