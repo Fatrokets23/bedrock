@@ -28,7 +28,7 @@ jobs:
 
       - name: 4. Deploy To Upstream
         env:
-          GH_TOKEN: ${{ secrets.BEDROCKER }}
+          GH_TOKEN: ${{ secrets.REPO_KEYS }}
         run: |
           gh auth status
           gh auth setup-git
