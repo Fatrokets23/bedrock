@@ -12,7 +12,7 @@ heros:
         icon: ph-rocket-launch
         link: https://test.com
     action_2:
-        name: Dokumentor
+        name: Pengelola
         icon: ph-users
         link: https://test.com 
     init: init 5
