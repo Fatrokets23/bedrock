@@ -8,15 +8,15 @@ heros:
         darks: event-dark.png
         light: event-light.png 
     action_1:
-        name: Publish Event
+        name: Explore Events
         icon: ph-rocket-launch
         link: https://test.com
     action_2:
-        name: Colaboration
+        name: Collaborate
         icon: ph-users
         link: https://test.com 
     init: init 5
-    peel: Let's Involve
-    desc: Radova Linux is engineered for libraries, archives, museums, and institutional repositories — combining zero-trust security with -to-use information management out of the box.
+    peel: Join Us
+    desc: Don't miss this month's exciting agenda. From hands-on classes to community discussions, all event and training schedules are here in one place for you.
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
