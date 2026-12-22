@@ -9,7 +9,7 @@ meta:
   desc: "Welcome to Radova Workshop Banner"
   capt: "caption data"
 draft: false
-title: "Security Administration for Radova"
+title: "Incident Command"
 thumb: "cover.jpg"
 index: 
     llm: false

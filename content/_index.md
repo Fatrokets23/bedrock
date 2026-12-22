@@ -16,7 +16,7 @@ heros:
         link: https://test.com 
     init: init 1
     peel: RADOVA LINUX
-    desc: Radova Linux is engineered for libraries, archives, museums, and institutional repositories — combining zero-trust security with -to-use information management out of the box.
+    desc: Radova Linux is engineered for everyone with designed everyone is special.
 lead_1:
     lead_bold: No Single Blueprint
     lead_base: Fits Every Need

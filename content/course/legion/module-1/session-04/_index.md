@@ -9,17 +9,10 @@ meta:
   desc: "Welcome to Radova Workshop Banner"
   capt: "caption data"
 draft: false
-title: "Security Administration for Radova"
-thumb: "cover.jpg"
-index: 
-    llm: false
-    seo: true
-weight: 1
-author: 
-    - "achmadbaihaqi"
+title: "Accessibility (a11y) for Real Products"
 terms: "Advance Security"
 owner: "Achmad Baihaqi"
-description: "learn path for network security in radova linux"
+description: "Build keyboard-friendly, screen-reader-ready interfaces that meet WCAG guidelines."
 ---
 
 Mata kuliah ini memberikan pemahaman mengenai konsep, teknologi, dan aplikasi perpustakaan digital. Mahasiswa akan mempelajari bagaimana mengelola, menyimpan, mengakses, dan mendistribusikan informasi digital. Pembahasan mencakup teknologi informasi yang digunakan dalam sistem perpustakaan dana arsip digital, metadata, hak cipta, serta tren terbaru dalam pengelolaan perpustakaan dan lembaga arsip berbasis digital.
