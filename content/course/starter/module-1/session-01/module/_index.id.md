@@ -67,6 +67,6 @@ Setelah semua data terisi, akan muncul hasil data yang anda isi. Anda memvalidas
 lalu setelah itu, anda bisa menunggu proses instalasi sampai selesai. Jika proses instalasi sudah selesai, tampilannya akan seperti berikut
 ![tampilan selesai install](tampilan-jika-sudah-selesai-install.jpg)
 
-setelah itu anda ketik reboot dan Linux Radova anda sudah bisa anda pakai
+Ternyata semudah itu. Ayo lakukan sendiri dan mulai gunakan Linux Radova sebagai sistem operasi anda
 
 ---
