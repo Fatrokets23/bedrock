@@ -53,7 +53,7 @@ rail_1:
         - name: "Unduh"
           link: "/download/desktop"
     - type: "Server"
-      name: "SUMATERA"
+      name: "ANDALAS"
       lead: "Sistem Otomasi Galeri, Arsip, Perpustakaan, dan Museum"
       icon: "ph-hard-drives"
       desc:

@@ -53,7 +53,7 @@ rail_1:
         - name: "Download"
           link: "/download/desktop"
     - type: "Server"
-      name: "SUMATERA"
+      name: "ANDALAS"
       lead: "Gallery, Archive, Library, and Museum Automation System"
       icon: "ph-hard-drives"
       desc:
