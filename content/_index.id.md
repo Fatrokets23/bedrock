@@ -81,7 +81,7 @@ rail_1:
           link: "/download/desktop"
     - type: "Desktop"
       name: "NICORIA"
-      lead: "Samapaikan Apa Yang Anda Butuhkan"
+      lead: "Sampaikan Apa Yang Anda Butuhkan"
       icon: "ph-table"
       desc:
         - "Nikmati OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minim."
@@ -90,7 +90,7 @@ rail_1:
           link: "/core"
     - type: "Desktop"
       name: "NICOYA"
-      lead: "Samapaikan Apa Yang Anda Butuhkan"
+      lead: "Sampaikan Apa Yang Anda Butuhkan"
       icon: "ph-table"
       desc:
         - "Nikmati OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minim."
@@ -106,16 +106,16 @@ lead_2:
 feat_1:
     - iter: "01"
       lead: Performance
-      desc: Minim beban di latar belakang perangkat sehingga tetap ringan dan cepat saat mengelola arsip serta file media berukuran besar.
+      desc: Sistem operasi ringan yang dirancang khusus untuk perangkat dengan spesifikasi terbatas, cocok untuk anda yang mencari sistem yang simpel dan nyaman digunakan untuk aktivitas harian.
     - iter: "02"
       lead: Hardening
-      desc: Melindungi data institusi dan arsip lokal anda dengan keamanan kernel Linux serta kontrol akses yang ketat.
+      desc: Melindungi sistem dan data penting Anda dengan keamanan kernel Linux serta kontrol akses yang ketat.
     - iter: "03"
       lead: Hackable
-      desc: Nikmati kemudahan mengelola seluruh aset, katalog, dan arsip institusi dari satu aplikasi, dengan mudah.
+      desc: Bebas dikustomisasi dari tampilan hingga fungsi, menjadikan perangkat sepenuhnya milik Anda.
     - iter: "04"
       lead: Prevention
-      desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
+      desc: Lindungi privasi serta seluruh berkas penting Anda di Linux dengan perlindungan yang maksimal.
 rice_1:
   label: "Radova desktop preview"
   preload: "metadata"
@@ -134,27 +134,27 @@ feat_2:
         - name: Native
           icon: ph-linux-logo
           stat: true
-          desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
+          desc: Memaksimalkan kinerja perangkat dengan menjalankan aplikasi asli Linux secara langsung dan efisien.
         - name: Flatpak
           icon: ph-app-window
           stat: true
-          desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
+          desc: Pasang dan jalankan berbagai aplikasi secara terisolasi agar sistem utama tetap aman dan bersih.
         - name: AppImage
           icon: ph-jar
           stat: false
-          desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
+          desc: Unduh dan gunakan aplikasi portabel cukup dengan sekali klik, tanpa perlu proses instalasi yang rumit.
         - name: Android
           icon: ph-android-logo
           stat: false
-          desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
+          desc: Jalankan berbagai aplikasi Android favorit dengan mulus langsung dari komputer Anda.
         - name: Clouder
           icon: ph-cloud
           stat: false
-          desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
+          desc: Hubungkan dan kelola layanan berbasis cloud dengan praktis untuk mendukung fleksibilitas.
         - name: Images
           icon: ph-hard-drives
           stat: false
-          desc: Pegang kendali penuh institusi atas katalog, arsip, dan berkas digital Anda di Linux.
+          desc: Gunakan image sistem siap pakai untuk mempermudah instalasi dan pemulihan perangkat dalam hitungan menit.
 
     
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
