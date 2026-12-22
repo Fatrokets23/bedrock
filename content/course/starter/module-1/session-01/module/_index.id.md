@@ -19,7 +19,7 @@ description: "Modul ini akan menjelaskan panduan cara instalasi penuh Linux Rado
 Masuk ke instalasi radova dengan memilih menu Radova install menu (X86_64, UEFI) seperti gambar di bawah
 ![tampilan awal](tampilan-awal.jpg)
 
-Tampilan saat sudah masuk ke instalasi seperti gambar di bawah ini
+Ini adalah tampilan saat sudah masuk ke instalasi seperti gambar di bawah ini
 ![tampilan saat masuk](tampilan-saat-masuk-ke-instalasi.jpg)
 
 ## Langkah kedua
@@ -27,7 +27,7 @@ Lalu setelah masuk instalasi, ketik "radova-install" untuk memulai penginstalan
 ![ketik radova install](ketik-radova-install.jpg)
 
 ## Langkah ketiga
-Setelah anda mengetik "radova-install" anda akan diminta space yang akan anda gunakan untuk instalasi Radova. Klik bagian "Yes, install" jika anda hanya ada satu sistem operasi di perangkat pc anda
+Setelah anda mengetik "radova-install" anda akan diminta penyimpanan pc atau laptop yang akan anda gunakan untuk instalasi Radova. karena anda hanya akan menginstall tanpa ada sistem operasi lain, Klik bagian "Yes, install"
 ![pemilihan free space](pemilihan-free-space.jpg)
 
 ## Langkah keempat
@@ -41,11 +41,8 @@ contoh penginputannya seperti ini
 Setelah anda mengisi username, anda membuat password untuk Linux Radova anda. Saat mengisi password, memang tidak muncul apa-apa, jadi itu bukanlah error
 ![input password](input-password.jpg)
 
-lalu anda akan diminta confirm password
-![confirm password](confirm-password.jpg)
-
 ## Langkah keenam 
-Setelah anda membuat password, anda akan membuat hostname yang gunanya untuk menamai laptop atau PC anda. Anda dibebaskan membuat hostname sesuai dengan kenyamanan anda
+Setelah anda membuat password, anda akan membuat hostname yang berfungsi untuk memberi nama laptop atau PC anda. Anda dibebaskan membuat hostname sesuai dengan kenyamanan anda
 ![input hostname](input-hostname.jpg)
 
 contoh mengisi hostname seperti berikut
@@ -64,7 +61,7 @@ Langkah selanjutnya adalah anda memilih kota tempat anda berada
 ![pemilihan kota](pemilihan-kota.jpg)
 
 ## Langkah ke sepuluh
-Setelah semua data terisi, akan muncul hasil data yang anda isi. Anda memvalidasi hasil isian data anda, jika ada data yang tidak sesuai anda bisa menekan tombol ESC pada keyboard anda, jika sudah sesuai anda ketik "yes" sesuai instruksi pada gambar berikut
+Setelah semua data terisi, akan muncul hasil data yang anda isi. Anda memvalidasi hasil isian data anda, jika ada data yang tidak sesuai anda bisa mengetik "no", jika sudah sesuai anda ketik "yes" sesuai instruksi pada gambar berikut
 ![konfirmasi data](konfirmasi-data.jpg)
 
 lalu setelah itu, anda bisa menunggu proses instalasi sampai selesai. Jika proses instalasi sudah selesai, tampilannya akan seperti berikut
