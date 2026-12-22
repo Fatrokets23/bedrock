@@ -16,7 +16,7 @@ heros:
         icon: ph-users
         link: https://test.com 
     init: init 5
-    peel: Let's Involve
+    peel: Mari Bergabung
     desc: Jangan lewatkan agenda seru bulan ini. Dari kelas praktik hingga diskusi komunitas, semua jadwal acara dan pelatihan hadir di satu tempat untukmu.
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
