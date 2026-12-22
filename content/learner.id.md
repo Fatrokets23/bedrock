@@ -3,7 +3,7 @@ title: "Indonesia"
 layout: learner
 heros:
     lead_bold: Learn Something
-    lead_base: Start Inovation
+    lead_base: Start Inovating
     feat:
         darks: learner-light.png
         light: learner-light.png
@@ -17,7 +17,7 @@ heros:
         link: https://test.com 
     init: init 1
     peel: Freedom Learner
-    desc: Radova Linux hadir untuk satu inovasi yang menghadirkan keringanan, kestabilan, dan fleksibelitas, memberikan kenyamanan dan kemudahan untuk anda.
+    desc: Ruang belajar Linux untuk pemula hingga berpengalaman, asah kemampuanmu dan wujudkan inovasimu.
 level:
     - name: starter
       lead: Langkah Pertama yang Mudah ke Dunia Linux
