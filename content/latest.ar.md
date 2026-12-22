@@ -18,5 +18,5 @@ heros:
     init: init 1
     peel: أحدث الأخبار
     desc: اكتشف أحدث الأخبار والمقالات المختارة وغيرها من القصص الشيقة، الملخصة خصيصًا لإثراء معرفتك ومرافقة يومك.
-description: "قائمة الإصدارات الرسمية لنظام رادوفا لينكس المستندة إلى فصول الجزر اليابانية، مع دعم طويل الأمد (LTS) وتحديثات أمنية شهرية."
+description: "Official Radova Linux release list based on Japanese archipelago chapters with LTS support and monthly security updates."
 ---
