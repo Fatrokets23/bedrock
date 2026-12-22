@@ -1,5 +1,5 @@
-<section id="hero" class="hero relative py-8 md:py-12" aria-labelledby="hero-title">
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-center">
+<section id="hero" class="hero relative xs:py-6 sm:py-8 md:py-12" aria-labelledby="hero-title">
+    <div class="grid items-center xs:grid-cols-1 xs:gap-6 md:grid-cols-2 md:gap-8 lg:gap-12">
 		<div class="left">
 			{{- with .Params.heros.feat -}}
 				{{- $page := $ -}}
@@ -7,44 +7,44 @@
 					{{- with .light -}}
 						{{- $light := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
 						{{- with $light -}}
-							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-light w-full" loading="eager" decoding="async">
+							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-light w-full xs:block" loading="eager" decoding="async">
 						{{- end -}}
 					{{- end -}}
 					{{- with .darks -}}
 						{{- $dark := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
 						{{- with $dark -}}
-							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-darks w-full" loading="eager" decoding="async">
+							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-darks w-full xs:hidden" loading="eager" decoding="async">
 						{{- end -}}
 					{{- end -}}
 				</div>
 			{{- end -}}
 		</div>
-		<div class="right">
-			 <div class="strip flex items-center justify-between flex-wrap gap-2 pb-4">
+		<div class="right xs:pl-0 md:pl-8 lg:pl-8">
+			 <div class="strip flex flex-wrap items-center justify-between xs:gap-2 xs:pb-3 md:pb-4">
 				{{- with .Params.heros.peel -}}
-					<p class="chip inline-flex items-center font-bold m-0 round-all gap-1 text-xs fw-600">{{- . -}}</p>
+					<p class="chip inline-flex items-center round-all fw-700 m-0 xs:gap-1 xs:py-1 xs:px-3 xs:text-xss sm:text-xs">{{- . -}}</p>
 				{{- end -}}
 				{{- with .Params.heros.init -}}
-					<p class="init inline-flex items-center uppercase text-xs font-bold m-0">SYS // {{- . -}}</p>
+					<p class="init inline-flex items-center uppercase ff-mono fw-700 m-0 xs:text-xss sm:text-xs">SYS // {{- . -}}</p>
 				{{- end -}}
 			</div>
-			<h1 id="hero-title" class="text-hero my-6 fw-600">
+			<h1 id="hero-title" class="text-hero my-6 fw-600 xs:my-4 md:my-6">
 				{{- with .Params.heros.lead_bold -}}<div class="fw-400 lead-bold">{{ . }}</div>{{- end -}}
 				{{- with .Params.heros.lead_base -}}<div class="fw-400 lead-base">{{ . }}</div>{{- end -}}
 			</h1>
-			{{- with .Params.heros.desc -}}<p class="desc text-lg">{{ . }}</p>{{- end -}}
+			{{- with .Params.heros.desc -}}<p class="desc xs:text-md xs:mb-6 md:text-lg md:mb-8">{{ . }}</p>{{- end -}}
 
-			<div class="hero-actions flex items-center flex-wrap m-0 gap-4">
+			<div class="hero-actions flex items-center flex-wrap m-0 xs:gap-3 md:gap-4">
 				{{- with .Params.heros.action_1 -}}
-				<a href="{{- with .link -}}{{- . -}}{{- end -}}" class="btn btn-lg btn-primary inline-flex items-center justify-center">
+				<a href="{{- with .link -}}{{- . -}}{{- end -}}" class="btn btn-lg btn-primary inline-flex items-center justify-center xs:w-full sm:w-auto">
 					{{- with .name -}}<span>{{ . }}</span>{{- end -}}
-					{{- with .icon -}}<i class="ph {{ . }} ml-2 text-lg" aria-hidden="true"></i>{{- end -}}
+					{{- with .icon -}}<i class="ph {{ . }} xs:ml-2 xs:text-lg" aria-hidden="true"></i>{{- end -}}
 				</a>
 				{{- end -}}
 				{{- with .Params.heros.action_2 -}}
-				<a href="{{- with .link -}}{{- . -}}{{- end -}}" class="btn btn-lg btn-secondary inline-flex items-center justify-center">
+				<a href="{{- with .link -}}{{- . -}}{{- end -}}" class="btn btn-lg btn-secondary inline-flex items-center justify-center xs:w-full sm:w-auto">
 					{{- with .name -}}<span>{{ . }}</span>{{- end -}}
-					{{- with .icon -}}<i class="ph {{ . }} ml-2 text-lg" aria-hidden="true"></i>{{- end -}}
+					{{- with .icon -}}<i class="ph {{ . }} xs:ml-2 xs:text-lg" aria-hidden="true"></i>{{- end -}}
 				</a>
 				{{- end -}}
 			</div>
