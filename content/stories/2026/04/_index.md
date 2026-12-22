@@ -10,12 +10,11 @@ meta:
   capt: "Software installation guide"
 draft: false
 title: "Managing Packages and Apps in Radova Linux"
-tags:
+issue:
   - "flatpak"
   - "appimage"
   - "package manager"
-read_duration: 3m
-terms: "Package Management"
+terms: "security"
 owner: "Iksan"
 description: "Learn how to install, update, and isolate applications cleanly using native packages, Flatpak, and AppImage on Radova Linux."
 ---
