@@ -1,14 +1,18 @@
 ---
+date: 2026-12-22:20:54-07:00
+feat: 
+  file: "cover.jpg"
+  desc: "cover.jpg"
+  capt: "caption data"
+meta:
+  file: "image.webp"
+  desc: "Welcome to Radova Workshop Banner"
+  capt: "caption data"
 draft: false
-title: "Panduan instalasi Linux Radova single boot"
-thumb: "cover.jpg"
-index: 
-    llm: false
-    seo: true
-weight: 1
-author: 
-    - "gibranzizzami"
-description: "Sesi ini menjelaskan langkah-langkah menginstall Linux Radova single boot atau tanpa ada sistem operasi lain pada perangkat anda"
+title: "Tutorial Instalasi Radova Single Boot"
+terms: "Installation"
+owner: "Gibran Zizzami"
+description: "Modul ini akan menjelaskan panduan cara instalasi penuh Linux Radova tanpa ada sistem operasi lain"
 ---
 
 ## Langkah pertama
