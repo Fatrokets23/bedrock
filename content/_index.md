@@ -16,7 +16,7 @@ heros:
         link: https://test.com 
     init: init 1
     peel: RADOVA LINUX
-    desc: Radova Linux is engineered for everyone with designed everyone is special.
+    desc: Radova Linux brings a single innovation delivering lightness, stability, and flexibility, providing comfort and ease for you.
 lead_1:
     lead_bold: No Single Blueprint
     lead_base: Fits Every Need
@@ -27,10 +27,10 @@ rail_1:
   items:
     - type: "Desktop"
       name: "IKARIA"
-      lead: "Daily Personal Used"
+      lead: "Daily Personal Use"
       icon: "ph-desktop"
       desc:
-        - "Access the world’s most popular open source apps and toolchains. Get innovation at your fingertips in a familiar environment."
+        - Enjoy a simple and lightweight operating system, complete with easy access to popular open source apps and toolchains.
       path:
         - name: "Explore"
           link: "/download/desktop"
@@ -43,23 +43,22 @@ rail_1:
           src: "apps/vscode.png"
     - type: "Desktop"
       name: "COMODO"
-      lead: "Security Audit and Petesting Framework"
+      lead: "Security Audit and Penetration Testing System"
       icon: "ph-desktop"
       desc:
-        - "Use the same OS from development to deployment with minimal attack surface."
+        - "Enjoy the same operating system from development to deployment, with a minimal risk of attack surfaces."
       path:
         - name: "Explore"
           link: "/core"
         - name: "Download"
           link: "/download/desktop"
-
     - type: "Server"
       name: "SUMATERA"
-      lead: "Galery Archive Library and Museum Automation"
+      lead: "Gallery, Archive, Library, and Museum Automation System"
       icon: "ph-hard-drives"
       desc:
-        - "Deploy workloads quickly, efficiently, and at scale."
-        - "Get the best open source and commercial workloads built in, including PostgreSQL, Ceph, and Kubernetes."
+        - "Run your various tasks quickly, efficiently, and easily."
+        - "Pre-integrated with the best open source and commercial services, including PostgreSQL, Ceph, and Kubernetes."
       path:
         - name: "Explore"
           link: "/server"
@@ -67,13 +66,12 @@ rail_1:
           link: "/download/desktop"
         - name: "Download Server"
           link: "/download/desktop"
-
     - type: "Desktop"
       name: "OKINAWA"
-      lead: "Small Business Automation"
+      lead: "Small Business Automation System"
       icon: "ph-hard-drives"
       desc:
-        - "Pre-configured images for major cloud vendors with hardened base layers."
+        - "Ready-to-use images for various cloud providers with a hardened system foundation."
       path:
         - name: "Explore"
           link: "/cloud/public-cloud"
@@ -81,25 +79,23 @@ rail_1:
           link: "/download/desktop"
         - name: "Download Server"
           link: "/download/desktop"
-
     - type: "Desktop"
       name: "NICORIA"
-      lead: "Tell Us Your Need"
+      lead: "Tell Us What You Need"
       icon: "ph-table"
       desc:
-        - "Use the same OS from development to deployment with minimal attack surface."
+        - "Enjoy the same OS from development to deployment, with minimal security vulnerabilities."
       path:
-        - name: "Idea Registration"
+        - name: "Submit Your Idea"
           link: "/core"
-
     - type: "Desktop"
       name: "NICOYA"
-      lead: "Tell Us Your Need"
+      lead: "Tell Us What You Need"
       icon: "ph-table"
       desc:
-        - "Use the same OS from development to deployment with minimal attack surface."
+        - "Enjoy the same OS from development to deployment, with minimal security vulnerabilities."
       path:
-        - name: "Idea Registration"
+        - name: "Submit Your Idea"
           link: "/core"
 lead_2:
     lead_bold: Four Core Pillars Built
@@ -110,16 +106,16 @@ lead_2:
 feat_1:
     - iter: "01"
       lead: Performance
-      desc: Strips unnecessary background processes so your hardware processes large catalogs and media files quickly.
+      desc: A lightweight operating system specifically designed for devices with limited specifications, ideal if you are looking for a simple and comfortable system for daily activities.
     - iter: "02"
       lead: Hardening
-      desc: Protects institutional databases and local archives through strict Linux kernel security and access controls.
+      desc: Protects your system and critical data with Linux kernel security and strict access controls.
     - iter: "03"
       lead: Hackable
-      desc: Upload, tag, and retrieve institutional assets using the centralized application.
+      desc: Freely customizable from appearance to functionality, making the device completely yours.
     - iter: "04"
       lead: Prevention
-      desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+      desc: Protect your privacy and all your important files on Linux with maximum protection.
 rice_1:
   label: "Radova desktop preview"
   preload: "metadata"
@@ -130,7 +126,7 @@ rice_1:
     url: "https://github.com/almuhdilkarim/"
 feat_2:
     lead_bold: Keep It,
-    lead_base: Simple Stupid
+    lead_base: Simple Stupid.
     head: APPLICATION 
     foot: FROM MULTIPLE SOURCE
     iter: "03"
@@ -138,28 +134,28 @@ feat_2:
         - name: Native
           icon: ph-linux-logo
           stat: true
-          desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+          desc: Maximizes device performance by running native Linux applications directly and efficiently.
         - name: Flatpak
           icon: ph-app-window
           stat: true
-          desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+          desc: Install and run applications in isolation to keep the main system safe and clean.
         - name: AppImage
           icon: ph-jar
           stat: false
-          desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+          desc: Download and use portable applications with a single click, without a complicated installation process.
         - name: Android
           icon: ph-android-logo
           stat: false
-          desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+          desc: Run your favorite Android apps smoothly directly from your computer.
         - name: Clouder
           icon: ph-cloud
           stat: false
-          desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+          desc: Connect and manage cloud-based services practically to support flexibility.
         - name: Images
           icon: ph-hard-drives
           stat: false
-          desc: Hold complete institutional ownership over your catalogs, archives, and digital files on Linux.
+          desc: Use ready-made system images to simplify installation and device recovery in minutes.
 
     
-description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
+description: "Official Radova Linux release list based on Japanese archipelago chapters with LTS support and monthly security updates."
 ---
