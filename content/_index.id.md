@@ -16,7 +16,7 @@ heros:
         link: https://test.com 
     init: init 1
     peel: RADOVA LINUX
-    desc: Radova Linux hadir untuk setiap kebutuhan Anda, Satu inovasi untuk setiap kebutuhan, ringan, stabil, dan fleksibel, Memberikan kenyamanan dan kemudahan, untuk semua orang.
+    desc: Radova Linux hadir untuk Satu inovasi yang menghadirkan keringanan, kestabilan, dan fleksibelitas, Memberikan kenyamanan dan kemudahan untuk anda.
 lead_1:
     lead_bold: No Single Blueprint
     lead_base: Fits Every Need
