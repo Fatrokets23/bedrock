@@ -54,7 +54,7 @@ rail_1:
           link: "/download/desktop"
 
     - type: "Server"
-      name: "سومطرة"
+      name: "أندالاس"
       lead: "نظام أتمتة المعارض والأرشيفات والمكتبات والمتاحف"
       icon: "ph-hard-drives"
       desc:
