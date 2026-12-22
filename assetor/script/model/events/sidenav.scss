@@ -1,5 +1,4 @@
 .sidenav{
-    padding-right: 2rem;
 
     .header{
         color: var(--red-900);
@@ -20,6 +19,10 @@
 
     .head{
         color: var(--text-primary-900);
+    }
+
+    .cta{
+        color: var(--text-accents-600);
     }
 
 }
