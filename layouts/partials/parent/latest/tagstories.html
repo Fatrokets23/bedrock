@@ -1,16 +1,19 @@
 {{- $count := 0 -}}
 <section class="tutorial">
+   
+    <div class="head mb-4 justify-between py-8 pr-12">
+        <h2 class="text-4xl pb-3">We Talking, About</h2>
+        <p> Just Read what you want to read, just skip what you want to skip. <b>Just As Simple As That</b></p>
+    </div>
+
     <ul>
-        {{- range first 20 (where site.RegularPages "Section" "tutorial").ByDate -}}
-            <li>
-                <a href="{{ .RelPermalink }}">
-                    <article>
-                        {{- $list := math.Sum $count 1 -}}{{- $count = $list -}}
-                        {{- $count -}}
-                        <h1 class="text-md">{{ .Title }}</h1>
-                    </article>
-                </a>
-            </li>
-        {{- end -}}
+    {{- range index site.Taxonomies.issue -}}
+        <li>
+            <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>
+            <span>({{ .Count }})</span>
+        </li>
+    {{- end -}}
     </ul>
+
+
 </section>
