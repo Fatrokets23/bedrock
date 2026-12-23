@@ -1,0 +1,17 @@
+.main-story{
+
+    a {
+        color: var(--text-primary-900);
+    }
+
+    p {
+        color: var(--text-primary-400);
+    }
+    li:nth-child(1) {
+        border-top: 1px solid var(--border-line);
+    }
+    
+    li {
+        border-bottom: 1px solid var(--border-line);
+    }
+}
