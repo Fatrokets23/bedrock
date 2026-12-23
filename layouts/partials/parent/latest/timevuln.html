@@ -1,8 +1,8 @@
 <section class="timevuln">
     <div class="head mb-8 flex justify-between">
-        <h2 class="pb-2 text-xl">SECURITY UPDATE</h2>
-        <i class="ph ph-arrow-circle-down text-3xl ml-2" aria-hidden="true"></i>
-        <i class="ph ph-arrow-circle-up text-3xl ml-2" aria-hidden="true"></i>
+        <h2 class="pb-2 text-md">SECURITY UPDATE</h2>
+        <i class="ph ph-arrow-circle-down text-2xl ml-2" aria-hidden="true"></i>
+        <i class="ph ph-arrow-circle-up text-2xl ml-2" aria-hidden="true"></i>
     </div>
     <ul class="main ml-3 relative">
         {{- range first 4 (where site.RegularPages "Section" "secure").ByDate.Reverse -}}

@@ -1,0 +1,48 @@
+{{ $first := true }}
+{{ $count := 0 }}
+<section class="latenews">
+    <div class="head mb-8 flex justify-between">
+        <h2 class="pb-2 text-md">KEEP UPDATE</h2>
+    </div>
+    <ul class="main relative">
+        {{- range  first 10 (where site.RegularPages "Section" "stories").ByDate.Reverse -}}
+
+            {{- if $first -}}{{- $first = false -}}
+            
+                <li class="first pb-6">
+                    <a class="card" href="{{- .RelPermalink -}}">
+                        <article aria="{{ .Title -}}">
+                            {{- $cover := "/fallback/course.jpg" | relURL -}}
+                            {{- with .Params.feat.file -}}
+                                {{- with or ($.Resources.GetMatch .) (resources.Get .) -}}{{- $cover = .RelPermalink -}}{{- end -}}
+                            {{- end -}}
+                            <figure class="feat mb-3">
+                                <img class="w-full" src="{{- $cover -}}" alt="Radova course thumb for {{ .Title }}">
+                            </figure>
+                            <h1 class="text-lg capitalize">{{ .Title }} <i class="ph ph-arrow-square-out ml-2" aria-hidden="true"></i></h1>
+                            {{- with .Description -}}<p class="desc text-sm">{{- . -}}</p>{{- end -}}
+                        </article>
+                    </a>
+                </li>
+                        
+            {{- else -}}
+                
+                <li class="flex items-center py-6">
+                    <a class="card" href="{{- .RelPermalink -}}">
+                        <article class="flex" aria="CVE Item {{- .Params.cveid -}}">
+                            <div class="num-box">
+                                {{- $iters := math.Sum $count 1 -}}{{- $count = $iters -}}{{ $iters }}
+                            </div>
+                            <h1 class="text-md capitalize">{{ .Title }}</h1>
+                        </article>
+                    </a>
+                </li>
+            {{- end -}}
+        {{- end -}}
+        <li class="flex mb-12">
+            <a class="action cta inline-flex items-center fw-600 xs:gap-1" href="/download/desktop">
+            Read More <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
+            </a>
+        </li>
+    </ul>
+</section>
