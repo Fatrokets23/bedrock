@@ -4,6 +4,10 @@ enableRobotsTXT: true
 defaultContentLanguage: en
 defaultContentLanguageInSubdir: false
 
+taxonomies:
+  term: terms
+  issue: issue
+
 languages:
   en:
     weight: 1
