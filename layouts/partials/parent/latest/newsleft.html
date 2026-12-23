@@ -1,0 +1,40 @@
+{{- $featured := first 3 (after 4 (where site.RegularPages "Section" "stories").ByDate.Reverse) -}}
+{{- $status := true -}}
+
+<aside class="side-story grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2 md:grid-cols-1" aria-label="Featured coverage">                                                                                                                                                                                                                         
+
+    {{- range $featured -}}                                                                                                                                    
+        {{- $story := . -}}                                                                                                                                    
+        {{- $cover := "/fallback/course.jpg" | relURL -}}                                                                                                      
+        {{- with .Params.feat.file -}}                                                                                                                         
+            {{- with or ($story.Resources.GetMatch .) (resources.Get .) -}}                                                                                    
+                {{- $cover = .RelPermalink -}}                                                                                                                 
+            {{- end -}}                                                                                                                                        
+    {{- end -}}   
+
+                                                                                                                                                                    
+            <article class="side-card xs:pb-4 lg:pb-6">                                                                                                                    
+                <a class="media md:block xs:hidden md:mb-3" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"> 
+                    {{- if $status -}}                                                       
+                    <img class="block w-full round-md" src="{{- $cover -}}" alt="{{- .Title -}}" loading="lazy" decoding="async">   
+                        {{- $status = false -}}
+                    {{- end -}}                                   
+                </a>                                                                                                                                               
+                <p class="meta flex flex-wrap items-center ff-mono xs:gap-1 xs:text-xss xs:mb-2">                                                                  
+                    <span class="cat uppercase fw-700">{{ .Params.terms | default "Article" }}</span>                                                              
+                    {{- with .Params.owner -}}                                                                                                                     
+                        <span aria-hidden="true">·</span>                                                                                                          
+                        <span>By <strong>{{ . }}</strong></span>                                                                                                   
+                    {{- end -}}                                                                                                                                    
+                    <span aria-hidden="true">·</span>                                                                                                              
+                    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>                                                       
+                </p>                                                                                                                                               
+                <h2 class="fw-700 xs:text-sm xs:mb-2 md:text-md">                                                                                                             
+                    <a href="{{ .RelPermalink }}">{{ .Title }}</a>                                                                                                 
+                </h2>                                                                                                                                              
+                {{- with .Description -}}                                                                                                                          
+                    <p class="desc xs:text-xs md:text-sm">{{ . | plainify | truncate 120 }}</p>                                                                               
+                {{- end -}}                                                                                                                                        
+            </article>                                                                                                                                             
+        {{- end -}}                                                                                                                                                
+    </aside>     

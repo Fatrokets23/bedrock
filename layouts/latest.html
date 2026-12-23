@@ -2,7 +2,7 @@
 
 {{- define "inline" -}}
 
-    {{- with resources.Get "script/parent/latest/head.scss" -}}
+    {{- with resources.Get "script/parent/latest/defe.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -18,11 +18,14 @@
 
         {{- partial "modul/section/heroest.html" . -}}
 
-        <div class="siderow grid grid-cols-12">
-            <div class="left col-span-8">
+        <div class="siderow grid items-start xs:grid-cols-1 xs:gap-6 xs:mb-8 sm:gap-8 md:grid-cols-12 md:gap-8 lg:mb-12 xl:gap-12">
+            <div class="center xs:col-span-1 md:col-span-12 lg:col-span-6">
                 {{- partial "parent/latest/timenews.html" . -}}
             </div>
-            <div class="main col-span-4">
+            <div class="left xs:col-span-1 md:col-span-6 lg:col-span-3">
+                {{- partial "parent/latest/newsleft.html" . -}}
+            </div>
+            <div class="right xs:col-span-1 md:col-span-6 lg:col-span-3">
                 {{- partial "parent/latest/timevuln.html" . -}}
             </div>
         </div>

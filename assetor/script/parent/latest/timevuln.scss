@@ -64,3 +64,19 @@
         color: var(--red-600);
     }
 }
+
+.vuln-toggle {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+
+    i {
+        display: inline-block;
+        transition: transform 0.25s ease;
+    }
+
+    &[aria-expanded="false"] i {
+        transform: rotate(180deg);
+    }
+    
+}
