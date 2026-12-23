@@ -26,8 +26,8 @@ languages:
         - name: Latest
           pageRef: /latest
           weight: 3
-        - name: Guides
-          pageRef: /guides
+        - name: Library
+          pageRef: /docuse
           weight: 4
       drop:
         - name: About
@@ -57,8 +57,8 @@ languages:
         - name: Berita
           pageRef: /latest
           weight: 3
-        - name: Guides
-          pageRef: /guides
+        - name: Libary
+          pageRef: /docuse
           weight: 4
       drop:
         - name: About
@@ -88,8 +88,8 @@ languages:
         - name: Berita
           pageRef: /latest
           weight: 3
-        - name: Guides
-          pageRef: /guides
+        - name: Library
+          pageRef: /docuse
           weight: 4
       drop:
         - name: About
@@ -102,7 +102,6 @@ languages:
           pageRef: /contact
           weight: 3
     
-
 params:
   author: Radova Linux Development team
   copyright: © 2026 yuros.org · Released under the MIT License
