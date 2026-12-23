@@ -1,0 +1,52 @@
+{{- define "title" -}}{{ .Title }}{{ end -}}
+
+{{- define "inline" -}}
+
+    {{- with resources.Get "script/model/docuse/head.scss" -}}
+        {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+        {{ $css := . | css.Sass $opt }}
+        <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
+    {{- end -}}
+
+{{- end -}}
+
+{{- define "data" }} data-page="index" {{ end -}}
+
+{{- define "main" -}}
+
+   <div class="main docuse">
+        <div class="panel flex">
+            {{ range .Parent.Sections }}
+                <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+            {{ end }}
+            LIST NOIH
+        </div>
+        <div class="row grid grid-cols-12">
+            <div class="left col-span-3">
+            </div>
+            <div class="right col-span-9">
+                {{- partial "modul/section/heroest.html" . -}}
+            </div>
+        </div>
+    </div>
+{{- end -}}
+
+
+{{- define "defers" -}}
+
+    {{- with resources.Get "script/model/docuse/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+        <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+    {{ end }}
+
+    {{- with resources.Get "script/model/docuse/defe.js" -}}
+        {{- $jsx := . -}}
+        {{- if hugo.IsProduction -}}
+        {{- $jsx = . | minify | fingerprint -}}
+        {{- end -}}
+        <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+    {{- end -}}
+
+
+{{- end -}}
