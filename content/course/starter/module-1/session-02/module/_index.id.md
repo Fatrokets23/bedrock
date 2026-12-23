@@ -16,7 +16,10 @@ description: "Modul ini akan menjelaskan panduan cara instalasi penuh Linux Rado
 ---
 
 ## Persiapan
-Tahapan ini akan membuat ruang penyimpanan yang akan digunakan untuk instalasi Linux Radova. Ketik "Disk Management" di menu start dan pilih opsi "Create and format hard disk partitions".
+Untuk download iso Linux Radova anda bisa mengakses ke website [radova](https://radova.org/) lalu klik tombol download.
+![link download](link-download.jpeg)
+
+Tahapan selanjutnya adalah membuat free space atau lokasi penyimpanan. Tahapan ini akan membuat ruang penyimpanan yang akan digunakan untuk instalasi Linux Radova. Ketik "Disk Management" di menu start dan pilih opsi "Create and format hard disk partitions".
 ![disk management](ketik-disk-management.jpg)
 
 tampilan saat sudah masuk ke disk management seperti gambar di bawah.
