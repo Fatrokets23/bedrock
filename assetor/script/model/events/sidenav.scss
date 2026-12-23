@@ -1,5 +1,4 @@
 .sidenav{
-    padding-right: 2rem;
 
     .header{
         color: var(--red-900);
@@ -22,12 +21,8 @@
         color: var(--text-primary-900);
     }
 
-    .cta {
-        display: inline-flex;
-        align-items: center;
-        gap: .35rem;
+    .cta{
         color: var(--text-accents-600);
-        text-decoration: none;
-        font-weight: 500;
     }
+
 }

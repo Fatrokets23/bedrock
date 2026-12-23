@@ -4,29 +4,20 @@
 .hero {
     
     padding-inline:var(--section-gaps);
-    padding-bottom: 13vh;
-    padding-top: 9vh;
-    .img-darks { display: none;  }
-    .img-light { display: block; }
-
-    .right {
-        padding-left: 2rem;
-    }
 
     .chip {
         color: var(--red-900);
-        padding: 0.35rem 0.9rem;
-        background: rgba(219, 0, 15, 0.04);
-        border: 1px solid var(--border-over);
+        background: var(--surface-500);
+        border: 1px solid var(--border-over);  
     }
 
     .chip::before {
-        content: "";
-        width: 8px;
-        height: 8px;
-        flex-shrink: 0;
-        border-radius: 50%;
-        background: var(--red-600);
+        content: "";                                                                                                                                           
+        width: 8px;                                                                                                                                            
+        height: 8px;                                                                                                                                           
+        flex-shrink: 0;                                                                                                                                        
+        border-radius: 50%;                                                                                                                                    
+        background: var(--red-600); 
     }
 
     .lead-bold{ color: var(--red-900); }

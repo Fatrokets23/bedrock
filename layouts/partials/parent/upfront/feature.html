@@ -1,35 +1,37 @@
 {{- with .Params.feat_2 -}}
-<section aria-labelledby="lead-title" class="feature flex align-center pb-12">
-    <div class="wrap w-full py-12">
-        <div class="main flex pb-6 gap-8 mb-12">
+<section aria-labelledby="lead-title" class="feature flex items-center xs:pb-6 sm:pb-8 md:pb-12">
+    <div class="wrap w-full xs:py-6 sm:py-8 md:py-12">
+        <div class="main flex xs:flex-col xs:gap-4 xs:pb-4 xs:mb-8 md:flex-row md:items-end md:justify-between md:gap-8 md:pb-6 md:mb-12">
             <h2 class="text-hero capitalize w-full">
                 {{- with .lead_bold -}}<span class="bold capitalize">{{- . -}}</span>{{- end -}}<br>
                 {{- with .lead_base -}}<span class="base capitalize">{{- . -}}</span>{{- end -}}
             </h2>
-            <div class="head flex">
+            <div class="head flex flex-wrap items-center justify-between w-full ff-mono xs:gap-2 xs:text-xs md:text-sm">
                 {{- with .head -}}<span class="lead fw-600 text-sm mr-3">{{ . }} </span>{{- end -}}
                 {{- with .foot -}}<span class="text-sm"> // {{ . -}}</span>{{- end -}}
                 {{- with .iter -}}<span class="iter">({{ . }})</span>{{- end -}}
             </div>
         </div>
-        <ul class="subs grid grid-cols-3 gap-12">
+        <ul class="subs grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2 md:gap-8 lg:grid-cols-3 xl:gap-12">
             {{- with .list -}}{{- range . -}}
             <li>
-                <div class="head flex mb-4">
-                    {{- with .icon -}}<i class="icon ph {{ . }} mr-2 text-2xl" aria-hidden="true"></i>{{- end -}}
-                    {{- with .name -}}<h3 class="name text-xl">{{ . }}</h3>{{- end -}}
+                <div class="flex flex-col xs:gap-3 xs:pt-4 md:pt-6">
+                    <div class="head flex items-center w-full xs:gap-2">
+                    {{- with .icon -}}<i class="icon ph {{ . }} xs:text-xl md:text-2xl" aria-hidden="true"></i>{{- end -}}
+                    {{- with .name -}}<h3 class="name fw-600 xs:text-lg md:text-xl">{{ . }}</h3>{{- end -}}
+                    </div>
                 </div>
-                <div class="stat mb-6 text-sm capitalize">
+                <div class="stat capitalize xs:text-xs md:text-sm">
                     {{ $class := "" }}
                     {{ $label := "On Development" }}
                     {{ with .stat }}
                         {{ $class = "active" }}
                         {{ $label = "Ready" }}
                     {{ end }}
-                    <p class="chip inline-flex items-center m-0 round-all gap-1 text-xs {{ $class }}">{{- $label -}}</p>
+                    <p class="chip inline-flex items-center round-all fw-500 m-0 xs:gap-2 xs:py-1 xs:px-3 xs:text-xss sm:text-xs {{ $class }}">{{- $label -}}</p>
                 </div>
                 <div class="desc">
-                    {{- with .desc -}}<p class="md">{{ . }}</p>{{- end -}}
+                    {{- with .desc -}}<p class="xs:text-sm md:text-md">{{ . }}</p>{{- end -}}
                 </div>
             </li>
             {{- end -}}{{- end -}}

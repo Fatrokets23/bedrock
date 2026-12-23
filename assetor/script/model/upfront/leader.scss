@@ -1,4 +1,4 @@
-.lead-one{
+.lead-one {
     background-color: var(--surface-500);
     border-top: 1px solid var(--border-line);
     border-bottom: 1px solid var(--border-line);
@@ -7,22 +7,11 @@
         padding-inline: var(--section-gaps);
     }
 
-    .head, .down{
-        width: 100%;
+    .head, .down {
         color: var(--text-primary-400);
-        font-family: var(--font-mono);
     }
 
-    .base{
-        padding-left: .65rem;
+    .base {
         color: var(--red-900);
-    }
-
-    .iter{
-        margin-left: auto;
-    }
-
-    .prive{
-        margin-left: auto;
     }
 }

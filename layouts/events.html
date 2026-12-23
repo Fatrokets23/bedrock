@@ -18,11 +18,11 @@
 
         {{- partial "modul/section/heroest.html" . -}}
 
-        <div class="siderow grid grid-cols-12 gap-12 mb-12">
-            <div class="left col-span-4">
+        <div class="siderow grid items-start xs:grid-cols-1 xs:gap-6 xs:mb-8 md:gap-8 lg:grid-cols-12 lg:gap-12 lg:mb-12">
+            <div class="left xs:col-span-1 xs:static lg:col-span-4 lg:sticky xl:col-span-3">
                 {{- partial "parent/events/sidenav.html" . -}}
             </div>
-            <div class="main col-span-8">
+            <div class="main xs:col-span-1 lg:col-span-8 xl:col-span-9">
                 {{- partial "parent/events/timeline.html" . -}}
             </div>
         </div>

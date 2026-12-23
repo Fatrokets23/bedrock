@@ -1,71 +1,81 @@
 {{- with .Params.rail_1 -}}
-  {{- $page := $ -}}
-  {{- $items := .items | default (slice) -}}
-  {{- $count := len $items -}}
-  {{- $lastIdx := sub $count 1 -}}
+    {{- $page := $ -}}
+    {{- $items := .items | default (slice) -}}
+    {{- $count := len $items -}}
+    {{- $lastIdx := sub $count 1 -}}
 
-    <section class="raileds py-12" aria-labelledby="rail-heading">
+    <section class="raileds xs:py-8 md:py-12" aria-labelledby="rail-heading">
         <div class="wrap">
+            {{- if gt $count 0 -}}
+                {{- range $i, $item := $items -}}
+                    {{- $hasTrack := lt $i $lastIdx -}}
+                    <div class="row grid xs:grid-cols-12 xs:gap-3 md:gap-8 xl:gap-12">
+                        <hr class="rule-muted xs:hidden">
 
-            {{- if gt $count 0 -}}{{- range $i, $item := $items -}}{{- $hasTrack := lt $i $lastIdx -}}
-            <div class="row">
-                <hr class="rule-muted hide-desktop">
-                
-                <div class="title">
-                    <h3>{{ $item.name }}</h3>
-                    <p>Chapter</p>
-                </div>
-
-                <div class="track-col hide-mobile" aria-hidden="true">
-                    <span class="ring">
-                        {{- $icon := "ph-desktop" -}}
-                        {{- if .icon -}}{{- $icon = .icon -}}{{- end -}}
-                        <i class="ph {{ $icon }} text-3xl" aria-hidden="true"></i>
-                    </span>
-                    {{- if $hasTrack -}}
-                    <span class="line">
-                        <span class="fill" style="transform: scaleY(0);"></span>
-                    </span>
-                    {{- end -}}
-                </div>
-
-                <div class="body">
-                    {{- with $item.lead -}}<h4>{{ . }}</h4>{{- end -}}
-
-                    {{- range $item.desc -}}
-                        <p>{{ . }}</p>
-                    {{- end -}}
-
-                    {{- with $item.path -}}{{ range . }}
-                        <div class="inline-flex mr-6">
-                            <a class="cta" href="{{ .link | relLangURL }}">
-                                {{ .name }}
-                                <i class="ph ph-arrow-right" aria-hidden="true"></i>
-                            </a>
+                        <div class="title xs:hidden md:block md:col-span-3 md:pt-1 xl:col-span-2">
+                            <h3 class="fw-500 xs:text-lg md:text-xl">{{ $item.name }}</h3>
+                            <p>Chapter</p>
                         </div>
-                    {{- end -}}{{- end -}}
 
-                    {{- with $item.apps -}}
-                    <p class="apps">
-                        {{- range . -}}
-                        {{- $src := strings.TrimPrefix "/" .src -}}
-                        {{- $appImg := $page.Resources.Get $src | default (resources.Get $src) -}}
-                        {{- if $appImg -}}
-                            <img
-                            src="{{ $appImg.RelPermalink }}"
-                            alt="{{ .name }}"
-                            title="{{ .name }}"
-                            width="32"
-                            height="32"
-                            loading="lazy"
-                            decoding="async">
-                        {{- end -}}
-                        {{- end -}}
-                    </p>
-                    {{- end -}}
-                </div>
-            </div>
-            {{- end -}}{{- end -}}
+                        <div class="track-col flex flex-col items-center justify-start w-full xs:col-span-2 md:col-span-1 xl:col-span-2" aria-hidden="true">
+                            <span class="ring relative grid items-center justify-center round-all z-10">
+                                {{- $icon := "ph-desktop" -}}
+                                {{- if .icon -}}{{- $icon = .icon -}}{{- end -}}
+                                <i class="ph {{ $icon }} xs:text-xl md:text-2xl" aria-hidden="true"></i>
+                            </span>
+                            {{- if $hasTrack -}}
+                                <span class="line relative xs:my-2 md:mb-0">
+                                    <span class="fill block w-full" style="transform: scaleY(0);"></span>
+                                </span>
+                            {{- end -}}
+                        </div>
+
+                        <div class="body xs:col-span-10 xs:pt-1 xs:pb-8 md:col-span-8 md:pb-12 xl:col-span-8">
+                            <div class="title xs:block xs:mb-3 md:hidden">
+                                <h3 class="fw-500 xs:text-lg">{{ $item.name }}</h3>
+                                <p>Chapter</p>
+                            </div>
+                            {{- with $item.lead -}}
+                                <h4 class="fw-400 xs:text-xl xs:mb-3 md:text-2xl">{{ . }}</h4>
+                            {{- end -}}
+
+                            {{- range $item.desc -}}
+                                <p class="xs:text-md xs:mb-4">{{ . }}</p>
+                            {{- end -}}
+
+                            {{- with $item.path -}}
+                                {{- range . -}}
+                                    <div class="inline-flex xs:mr-6">
+                                        <a class="cta inline-flex items-center fw-500 xs:gap-1" href="{{ .link | relLangURL }}">
+                                            {{ .name }}
+                                            <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                                        </a>
+                                    </div>
+                                {{- end -}}
+                            {{- end -}}
+
+                            {{- with $item.apps -}}
+                                <p class="apps flex flex-wrap justify-start xs:gap-3 xs:mt-4">
+                                    {{- range . -}}
+                                        {{- $src := strings.TrimPrefix "/" .src -}}
+                                        {{- $appImg := $page.Resources.Get $src | default (resources.Get $src) -}}
+                                        {{- if $appImg -}}
+                                            <img
+                                                src="{{ $appImg.RelPermalink }}"
+                                                alt="{{ .name }}"
+                                                title="{{ .name }}"
+                                                width="32"
+                                                height="32"
+                                                loading="lazy"
+                                                decoding="async">
+                                        {{- end -}}
+                                    {{- end -}}
+                                </p>
+                            {{- end -}}
+                        </div>
+                    </div>
+                {{- end -}}
+            {{- end -}}
         </div>
     </section>
 {{- end -}}

@@ -1,38 +1,26 @@
 
 .rices {
-    margin-block-end: 6rem;
     padding-inline: var(--section-gaps, 16px);
     
     .stage {
-        position: relative;
         max-inline-size: var(--container-max, 1200px);
-        margin-inline: auto;
     }
 
     .frame {
-        position: relative;
         overflow: hidden;
-        border-radius: 1rem;
         background: var(--surface-800);
         border: 1px solid var(--border-card);
-        box-shadow: 0 6px 6px var(--shadow-color);
     }
 
     .media {
-        display: block;
-        inline-size: 100%;
         aspect-ratio: 16 / 9;
         object-fit: cover;
         background: var(--surface-700);
     }
 
     .controls {
-        position: absolute;
         inset-block-end: 0.75rem;
         inset-inline-start: 0.75rem;
-        z-index: 3;
-        display: flex;
-        gap: 0.625rem;
         opacity: 0.85;
         transition: opacity 0.16s ease;
     }
@@ -43,17 +31,14 @@
     }
 
     .ctrl-btn {
-        display: grid;
-        place-items: center;
-        inline-size: 2.25rem;
-        block-size: 2.25rem;
-        border: 1px solid var(--border-card);
-        border-radius: 0.5rem;
-        background: var(--red-600);
-        color: var(--text-constra-900);
-        cursor: pointer;
-        backdrop-filter: blur(8px);
-        transition: transform 0.12s ease, border-color 0.16s ease;
+        inline-size: 2.25rem;                                                                                                                                  
+        block-size: 2.25rem;                                                                                                                                   
+        border: 1px solid var(--border-card);                                                                                                                  
+        background: var(--red-600);                                                                                                                            
+        color: var(--text-constra-900);                                                                                                                        
+        cursor: pointer;                                                                                                                                       
+        backdrop-filter: blur(8px);                                                                                                                            
+        transition: transform 0.12s ease, border-color 0.16s ease;  
 
         &:hover,
         &:focus-visible {
@@ -68,23 +53,18 @@
     }
 
     .center-play {
-        position: absolute;
-        inset-inline-start: 50%;
-        inset-block-start: 50%;
-        z-index: 2;
-        display: grid;
-        place-items: center;
-        inline-size: 3.75rem;
-        block-size: 3.75rem;
-        border: 1px solid var(--border-card);
-        border-radius: 999px;
-        background: var(--red-600);
-        color: var(--text-constra-900);
-        transform: translate(-50%, -50%);
-        cursor: pointer;
-        opacity: 0.9;
-        backdrop-filter: blur(6px);
-        transition: opacity 0.18s ease, transform 0.16s ease;
+        inset-inline-start: 50%;                                                                                                                               
+        inset-block-start: 50%;                                                                                                                                
+        inline-size: 3.75rem;                                                                                                                                  
+        block-size: 3.75rem;                                                                                                                                   
+        border: 1px solid var(--border-card);                                                                                                                  
+        background: var(--red-600);                                                                                                                            
+        color: var(--text-constra-900);                                                                                                                        
+        transform: translate(-50%, -50%);                                                                                                                      
+        cursor: pointer;                                                                                                                                       
+        opacity: 0.9;                                                                                                                                          
+        backdrop-filter: blur(6px);                                                                                                                            
+        transition: opacity 0.18s ease, transform 0.16s ease;   
 
         &:hover,
         &:focus-visible {
@@ -109,13 +89,7 @@
     }
 
     .credit {
-        display: inline-block;
-        margin-block-start: 0.625rem;
-        padding-inline: 0.5rem;
-        font-size: 0.875rem;
-        font-weight: 500;
         color: var(--text-primary-400);
-        text-decoration: none;
 
         &:hover,
         &:focus-visible {

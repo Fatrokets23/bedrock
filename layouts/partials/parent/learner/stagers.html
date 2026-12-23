@@ -2,15 +2,15 @@
 <section class="stagers">
     <ul class="wrap">
     {{- range .Params.level -}}
-        <li class="struct flex items-start">
-            <div class="boxes level px-4 py-12">
-                <h2 class="title text-xl capitalize">{{ .name }}</h2>
+        <li class="struct flex items-start xs:flex-col md:flex-row">
+            <div class="boxes level xs:w-full xs:py-4 xs:px-4 md:w-auto md:py-12">
+                <h2 class="title capitalize xs:text-lg md:text-xl">{{ .name }}</h2>
             </div>
-            <div class="boxes lists">
-                <div class="suber mx-8">
-                    <h2 class="flex items-start leads text-2xl fw-400 pt-4">{{ .lead }}</h2>
+            <div class="boxes lists w-full">
+                <div class="suber xs:mx-4 sm:mx-6 md:mx-8">
+                    <h2 class="leads flex items-start fw-400 xs:text-xl xs:pt-4 md:text-2xl">{{ .lead }}</h2>
                 </div>
-                <ul class="porto grid grid-cols-4 gap-6 py-8 px-8">
+                <ul class="porto grid xs:grid-cols-1 xs:gap-4 xs:py-6 xs:px-4 sm:grid-cols-2 sm:gap-6 sm:px-6 md:py-8 md:px-8 lg:grid-cols-3 xl:grid-cols-4">
                     
                     {{- $lists := where (where site.Pages "Section" "course") "Kind" "section" -}}
                     {{- $match := where $lists "Params.level" .name -}}
@@ -27,10 +27,10 @@
                                         {{- end -}}
                                     {{- end -}}
 
-                                    <div class="card-body p-3 flex">
-                                        <div class="meta-top mb-3 flex justify-between items-center">
+                                    <div class="card-body flex flex-col xs:p-3 sm:p-4">
+                                        <div class="meta-top flex flex-wrap justify-between items-center xs:gap-2 xs:mb-3">
                                             {{- with .Params.chors -}}
-                                                <span class="group fw-600 text-xss">{{ . | upper }}</span>
+                                                <span class="group fw-700 xs:text-xss">{{ . | upper }}</span>
                                             {{- end -}}
                                             {{- if .Sections -}}
                                                 <span class="sessions text-xs">{{ len .Sections }} Session</span>
@@ -48,7 +48,7 @@
                                         {{- end -}}
 
                                         {{- if or ( .Params.owner ) ( .Params.certs ) -}}
-                                            <div class="flex gain justify-between pt-3 pb-4">
+                                            <div class="gain flex flex-wrap justify-between xs:gap-2 xs:pt-3 xs:pb-4">
                                                 {{- with .Params.owner -}}
                                                 <div class="owner">
                                                     <div class="label text-xs">Instructor</div>
@@ -66,7 +66,7 @@
                                             </div>
                                         {{- end -}}
 
-                                        <div class="foot flex justify-between items-end pt-4 gap-3 fw-600">
+                                        <div class="foot flex flex-wrap justify-between items-end fw-600 xs:gap-3 xs:pt-4">
                                             <div class="acted text-sm" aria-label="Course Price">
                                                 {{- with .Params.price -}}
                                                     {{- lang.FormatCurrency 2 "USD" . -}}
