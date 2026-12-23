@@ -1,1 +1,1 @@
-.siderow{padding-inline:var(--section-gaps);align-items:start}.siderow .left{position:sticky;top:6rem}
+.siderow{padding-inline:var(--section-gaps)}.siderow .left{top:6rem}
