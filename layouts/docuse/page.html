@@ -14,7 +14,16 @@
 
 {{- define "main" -}}
 
-    {{- partial "modul/section/heroest.html" . -}}
+    <div class="main">
+        <div class="row grid-cols-12">
+            <div class="left col-span-3"></div>
+            <div class="right col-span-9">
+                {{- partial "modul/section/heroest.html" . -}}
+            </div>
+        </div>
+    </div>
+
+    
     
 {{- end -}}
 
