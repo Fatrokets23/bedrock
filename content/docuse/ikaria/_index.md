@@ -1,6 +1,6 @@
 ---
-title: "Indonesia"
-layout: "main"
+title: "Ikaria"
+layout: "mids"
 heros:
     lead_bold: Chapter Ikaria,
     lead_base: Documentation
