@@ -29,12 +29,18 @@
                     <span aria-hidden="true">·</span>                                                                                                              
                     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>                                                       
                 </p>                                                                                                                                               
-                <h2 class="fw-700 xs:text-sm xs:mb-2 md:text-md">                                                                                                             
+                <h2 class="fw-700 xs:text-sm xs:mb-2 md:text-md lg:text-2xl">                                                                                                             
                     <a href="{{ .RelPermalink }}">{{ .Title }}</a>                                                                                                 
                 </h2>                                                                                                                                              
                 {{- with .Description -}}                                                                                                                          
                     <p class="desc xs:text-xs md:text-sm">{{ . | plainify | truncate 120 }}</p>                                                                               
                 {{- end -}}                                                                                                                                        
             </article>                                                                                                                                             
-        {{- end -}}                                                                                                                                                
+        {{- end -}} 
+        
+        <li class="flex mb-12">
+            <a class="action cta inline-flex items-center fw-600 xs:gap-1" href="/download/desktop">
+            Read More <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
+            </a>
+        </li>
     </aside>     

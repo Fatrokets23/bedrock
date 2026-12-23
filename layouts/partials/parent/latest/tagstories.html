@@ -1,16 +1,21 @@
 
-<section class="tutorial">
-   
-    <ul>
+<section class="tutorial xs:py-6 lg:py-8 lg:pr-8">
+   <div class="head xs:mb-6">
+    <span class="label ff-mono uppercase fw-400">toppic // issue</span>
+   </div>
+
+    <ul class="tag-list xs:mb-8">
     {{- range index site.Taxonomies.issue -}}
         <li>
-            <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>
-            <span>({{ .Count }})</span>
+            <a class="tag-item flex item-center justify-between xs:py-3" href="{{ .Page.RelPermalink }}">
+            <span class="name capitalize fw-400 xs:text-md">{{ .Page.LinkTitle }}</span>
+            <span class="count ff-mono xs:text-sm">({{ .Count }}) <i class="ph ph-arrow-right xs:ml-1"></i> </span>
+            </a>
         </li>
     {{- end -}}
     </ul>
 
-    <div class="foot mb-4 justify-between py-8 pr-12">
+    <div class="foot xs:pt-6">
         <h2 class="text-4xl pb-3"> Skip what you want to skip</h2>
         <h3>Just As Simple As That</h3>
     </div>
