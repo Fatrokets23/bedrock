@@ -16,7 +16,10 @@ description: "Modul ini akan menjelaskan panduan cara instalasi penuh Linux Rado
 ---
 
 ## Persiapan
-Tahapan ini akan membuat ruang penyimpanan yang akan digunakan untuk instalasi Linux Radova. Ketik "Disk Management" di menu start dan pilih opsi "Create and format hard disk partitions".
+Untuk download iso Linux Radova anda bisa mengakses ke website [radova](https://radova.org/) lalu klik tombol download.
+![link download](link-download.jpeg)
+
+Tahapan selanjutnya adalah membuat free space atau lokasi penyimpanan. Tahapan ini akan membuat ruang penyimpanan yang akan digunakan untuk instalasi Linux Radova. Ketik "Disk Management" di menu start dan pilih opsi "Create and format hard disk partitions".
 ![disk management](ketik-disk-management.jpg)
 
 tampilan saat sudah masuk ke disk management seperti gambar di bawah.
@@ -28,7 +31,7 @@ Klik kanan pada partisi atau lokasi penyimpanan yang anda pilih lalu klik opsi "
 akan muncul tampilan seperti ini
 ![tampilan shrink volume](tampilan-shrink-volume.jpg)
 
-Lalu anda isi jumlah partisi atau penyimpanan yang anda inginkan pada bagian "enter the amount of space to shrink in MB". Total partisi atau penyimpanan ini yang nanti akan anda gunakan untuk Linux Radova anda.
+Lalu anda isi jumlah partisi atau penyimpanan yang anda inginkan pada bagian "enter the amount of space to shrink in MB", total minimum partisi atau penyimpanan Linux Radova ini adalah 20GB. Total partisi atau penyimpanan ini yang nanti akan anda gunakan untuk Linux Radova anda.
 ![contoh total partisi](contoh-total-partisi.jpg)
 
 Hasil dari shrink volume anda akan muncul seperti ini. Bagian unallocated itu adalah hasil dari shrink yang anda buat
@@ -47,7 +50,7 @@ Lalu setelah masuk instalasi, ketik "radova-install" untuk memulai penginstalan
 
 ## Langkah ketiga
 Setelah anda mengetik "radova-install" anda akan diminta penyimpanan pc atau laptop yang akan anda gunakan untuk instalasi Radova. Anda pilih partisi atau penyimpanan yang telah anda buat tadi
-![pemilihan free space](pemilihan-free-space.jpg)
+![pemilihan free space](pemilihan-free-space.jpeg)
 
 ## Langkah keempat
 Setelah itu, anda mengisi username untuk Linux Radova anda
