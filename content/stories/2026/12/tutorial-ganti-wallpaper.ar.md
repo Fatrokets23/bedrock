@@ -11,10 +11,14 @@ meta:
 draft: false
 title: "كيفية تغيير خلفية سطح المكتب في «نوكتاليا» (Radova OS)"
 terms: "Desktop"
+issue:
+  - "firewall"
+  - "nftables"
+  - "linux networking"
 owner: "Muhammad Fathi Rakha"
-description: "دليل خطوة بخطوة لتغيير خلفية سطح المكتب وضبط موضعها في بيئة سطح المكتب «نوكتاليا» على نظام Radova OS."
-published: 2026-01-08T07:00:00
 modified: 2026-01-08T07:00:00
+published: 2026-01-08T07:00:00
+description: "دليل خطوة بخطوة لتغيير خلفية سطح المكتب وضبط موضعها في بيئة سطح المكتب «نوكتاليا» على نظام Radova OS."
 ---
 
 # كيفية تغيير خلفية سطح المكتب في «نوكتاليا» (Radova OS)

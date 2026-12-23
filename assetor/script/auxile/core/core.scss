@@ -134,6 +134,7 @@ $shadows: (
 	.#{$sel-prefix}items-start { align-items: flex-start; }
 	.#{$sel-prefix}items-center { align-items: center; }
 	.#{$sel-prefix}items-end { align-items: flex-end; }
+	.#{$sel-prefix}items-between { align-content: space-between; }
 	.#{$sel-prefix}justify-start { justify-content: flex-start; }
 	.#{$sel-prefix}justify-center { justify-content: center; }
 	.#{$sel-prefix}justify-end { justify-content: flex-end; }

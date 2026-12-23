@@ -1,0 +1,16 @@
+{{- $count := 0 -}}
+<section class="tutorial">
+    <ul>
+        {{- range first 20 (where site.RegularPages "Section" "tutorial").ByDate -}}
+            <li>
+                <a href="{{ .RelPermalink }}">
+                    <article>
+                        {{- $list := math.Sum $count 1 -}}{{- $count = $list -}}
+                        {{- $count -}}
+                        <h1 class="text-md">{{ .Title }}</h1>
+                    </article>
+                </a>
+            </li>
+        {{- end -}}
+    </ul>
+</section>

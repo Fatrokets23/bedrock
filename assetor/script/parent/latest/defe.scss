@@ -1,27 +1,36 @@
 @use "timenews.scss";
 @use "timevuln.scss";
 @use "timestory.scss";
+@use "setstories.scss";
+@use "getutorial.scss";
 
-.siderow { 
-    padding-inline: var(--section-gaps); 
-}                                                                                                              
-                                                                                                                                                                
-.subnav {                                                                                                                                                      
-    border-top: 1px solid var(--border-line);                                                                                                                  
-    border-bottom: 1px solid var(--border-line);                                                                                                               
-                                                                                                                                                                
-    a {                                                                                                                                                        
-        color: var(--text-primary-900);                                                                                                                        
-        &:hover, &[aria-current="page"] { color: var(--red-600); }                                                                                             
-    }                                                                                                                                                          
-                                                                                                                                                                
-    .notice {                                                                                                                                                  
-        color: var(--text-primary-400);                                                                                                                        
-        a { color: var(--red-600); text-decoration: underline; }                                                                                               
-    }                                                                                                                                                          
-}          
+.siderow, .swap {
+    padding-inline: var(--section-gaps);
+}
 
+.full-grid {
+    border-top: 1px solid var(--border-line);
 
-    @media (min-width: 1024px) {
-        .siderow .left { order: -1; }
+    .left {
+        border-right: 1px solid var(--border-line);
     }
+}
+
+.subnav {
+    border-top: 1px solid var(--border-line);
+    border-bottom: 1px solid var(--border-line);
+
+    a {
+        color: var(--text-primary-900);
+        &:hover, &[aria-current="page"] { color: var(--red-600); }
+    }
+
+    .notice {
+        color: var(--text-primary-400);
+        a { color: var(--red-600); text-decoration: underline; }
+    }
+}
+
+@media (min-width: 1024px) {
+    .siderow .left { order: -1; }
+}
