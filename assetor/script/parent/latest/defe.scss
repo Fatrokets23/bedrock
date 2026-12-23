@@ -1,0 +1,7 @@
+@use "timenews.scss";
+@use "timevuln.scss";
+@use "timestory.scss";
+
+.siderow{
+    padding-inline: var(--section-gaps);
+}
