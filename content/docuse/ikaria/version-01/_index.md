@@ -15,7 +15,7 @@ heros:
         icon: ph-users
         link: https://test.com 
     init: init 5
-    peel: documentation
+    peel: version 01
     desc: Easy-to-follow practical guides, from basic setup to daily usage tips on Radova Linux.
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
