@@ -1,20 +1,24 @@
 ---
-date: 2026-05-14T07:00:00
+date: 2026-04-08T07:00:00
 feat:
   file: "cover.jpg"
-  desc: "How to Customize Keyboard Shortcuts in Noctalia (Wayland) thumbnail"
-  capt: "How to Customize Keyboard Shortcuts in Noctalia (Wayland)"
+  desc: "How to Keep Radova OS Updated and Clean Up Unused Packages thumbnail"
+  capt: "How to Keep Radova OS Updated and Clean Up Unused Packages"
 meta:
   file: "image.webp"
-  desc: "How to Customize Keyboard Shortcuts in Noctalia (Wayland) banner"
+  desc: "How to Keep Radova OS Updated and Clean Up Unused Packages banner"
   capt: "Radova OS Tutorial"
 draft: false
-title: "How to Customize Keyboard Shortcuts in Noctalia (Wayland)"
+title: "How to Keep Radova OS Updated and Clean Up Unused Packages"
 terms: "Linux"
+issue:
+  - "firewall"
+  - "nftables"
+  - "linux networking"
 owner: "Muhammad Fathi Rakha"
-description: "Speed up your daily workflow on Radova OS by configuring custom keyboard shortcuts in the Noctalia Wayland desktop environment."
-published: 2026-05-14T07:00:00
-modified: 2026-05-14T07:00:00
+modified: 2026-04-08T07:00:00
+published: 2026-04-08T07:00:00
+description: "Practical tips for safely updating packages, checking changelogs, and reclaiming disk space on Radova OS."
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

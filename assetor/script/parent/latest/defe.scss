@@ -1,7 +1,8 @@
 @use "timenews.scss";
 @use "timevuln.scss";
-@use "timestory.scss";
-@use "mainstory.scss";
+@use "setstories.scss";
+@use "getutorial.scss";
+
 
 .siderow, .swap{
     padding-inline: var(--section-gaps);
@@ -14,5 +15,3 @@
         border-right: 1px solid var(--border-line);
     }
 }
-
-

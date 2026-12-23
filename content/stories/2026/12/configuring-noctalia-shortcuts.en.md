@@ -1,20 +1,24 @@
 ---
-date: 2026-11-12T07:00:00
+date: 2026-05-14T07:00:00
 feat:
   file: "cover.jpg"
-  desc: "How to Manage Background Services with systemd on Linux thumbnail"
-  capt: "How to Manage Background Services with systemd on Linux"
+  desc: "How to Customize Keyboard Shortcuts in Noctalia (Wayland) thumbnail"
+  capt: "How to Customize Keyboard Shortcuts in Noctalia (Wayland)"
 meta:
   file: "image.webp"
-  desc: "How to Manage Background Services with systemd on Linux banner"
+  desc: "How to Customize Keyboard Shortcuts in Noctalia (Wayland) banner"
   capt: "Radova OS Tutorial"
 draft: false
-title: "How to Manage Background Services with systemd on Linux"
+title: "How to Customize Keyboard Shortcuts in Noctalia (Wayland)"
 terms: "Linux"
+issue:
+  - "firewall"
+  - "nftables"
+  - "linux networking"
 owner: "Muhammad Fathi Rakha"
-description: "Start, stop, enable, and troubleshoot background services using systemctl and journalctl."
-published: 2026-11-12T07:00:00
-modified: 2026-11-12T07:00:00
+modified: 2026-05-14T07:00:00
+published: 2026-05-14T07:00:00
+description: "Speed up your daily workflow on Radova OS by configuring custom keyboard shortcuts in the Noctalia Wayland desktop environment."
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

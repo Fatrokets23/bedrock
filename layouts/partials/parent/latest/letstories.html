@@ -1,25 +1,43 @@
 <section class="main-story">
 
-    <div class="head mb-8 flex justify-between px-12 py-8 grid grid-cols-12">
-        <p class="text-xl  col-span-8">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        <h2 class="pb-2 text-3xl col-span-4 ml-8">LET HEAR, THEIR STORIES</h2>
+    <div class="head mb-8 justify-between px-12 py-8 grid grid-cols-12">
+        <div class="col-span-8">
+            <p class="text-xl ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <div class="pb-2 col-span-4 ml-8">
+            <h2 class="text-3xl pb-3">LET HEAR, THEIR STORIES</h2>
+            <a class="action text-xl cta inline-flex items-center fw-600 xs:gap-1" href="/download/desktop">
+                Explore Stories <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
+            </a>
+        </div>
     </div>
+
     <ul class="main">
         {{- range first 20 (where site.RegularPages "Section" "stories").ByDate -}}
         <li class="px-12 py-12"><a href="{{ .RelPermalink }}">
             <article class="grid grid-cols-12 gap-12">
-                <div class="head col-span-5">
-                    <h3 class="text-xl fw-600 capitalize">{{ .Title }}</h3>
+                <div class="head col-span-5 grid items-between">
+                    <h3 class="lead text-xl fw-600 capitalize">{{ .Title }}</h3>
+                    <p class="text-sm">
+                        {{- .ReadingTime -}} <span class="spare"> Minute{{ if ne .ReadingTime 1 }}s{{ end }} Read</span>
+                    </p>
                 </div>
                 <div class="desc col-span-7">
-                    <p class="">{{ .Description }}</p>
-                    <div class="meta flex">
-                        
+                    <p class="mb-6">{{ .Description }}</p>
+                    <div class="meta flex justify-between">
+                        <div class="owner text-sm capitalize flex items-center">
+                            <p>{{- .Params.owner -}}</p>
+                            <div class="dot round-all mx-2"></div>
+                            <p class="capitalize">{{- strings.FirstUpper .Params.terms -}}</p>
+                        </div>
+                        <div class="date text-sm capitalize">
+                            {{ $days := div (sub now.Unix .Date.Unix) 86400 }}
+                            {{ if eq $days 0 }}Today{{ else if eq $days 1 }}Yesterday{{ else }}{{ $days }} days ago{{ end }}
+                        </div>
                     </div>
                 </div>
             </article>
         </a></li>
         {{- end -}}
     </ul>
-
 </section>

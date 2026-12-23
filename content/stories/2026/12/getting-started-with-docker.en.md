@@ -1,20 +1,26 @@
 ---
-date: 2026-04-08T07:00:00
+date: 2026-03-12T07:00:00
 feat:
   file: "cover.jpg"
-  desc: "How to Keep Radova OS Updated and Clean Up Unused Packages thumbnail"
-  capt: "How to Keep Radova OS Updated and Clean Up Unused Packages"
+  desc: "Getting Started with Docker Containers on Radova OS thumbnail"
+  capt: "Getting Started with Docker Containers on Radova OS"
 meta:
   file: "image.webp"
-  desc: "How to Keep Radova OS Updated and Clean Up Unused Packages banner"
+  desc: "Getting Started with Docker Containers on Radova OS banner"
   capt: "Radova OS Tutorial"
 draft: false
-title: "How to Keep Radova OS Updated and Clean Up Unused Packages"
+title: "Getting Started with Docker Containers on Radova OS"
 terms: "Linux"
+issue:
+  - "firewall"
+  - "nftables"
+  - "linux networking"
 owner: "Muhammad Fathi Rakha"
-description: "Practical tips for safely updating packages, checking changelogs, and reclaiming disk space on Radova OS."
-published: 2026-04-08T07:00:00
-modified: 2026-04-08T07:00:00
+modified: 2026-03-12T07:00:00
+published: 2026-03-12T07:00:00
+description: "A beginner-friendly guide to pulling images, running containers, and inspecting logs with Docker on Radova OS."
+
+
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

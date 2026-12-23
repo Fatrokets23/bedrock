@@ -11,10 +11,14 @@ meta:
 draft: false
 title: "How to Change the Wallpaper in Noctalia (Radova OS)"
 terms: "Desktop"
+issue:
+  - "firewall"
+  - "nftables"
+  - "linux networking"
 owner: "Muhammad Fathi Rakha"
-description: "Step-by-step guide to changing and positioning your desktop wallpaper in the Noctalia desktop environment on Radova OS."
-published: 2026-01-08T07:00:00
 modified: 2026-01-08T07:00:00
+published: 2026-01-08T07:00:00
+description: "Step-by-step guide to changing and positioning your desktop wallpaper in the Noctalia desktop environment on Radova OS."
 ---
 
 # How to Change the Wallpaper in Noctalia (Radova OS)

@@ -1,20 +1,24 @@
 ---
-date: 2026-03-12T07:00:00
+date: 2026-06-11T07:00:00
 feat:
   file: "cover.jpg"
-  desc: "Getting Started with Docker Containers on Radova OS thumbnail"
-  capt: "Getting Started with Docker Containers on Radova OS"
+  desc: "How to Set Up SSH Access and a Basic Firewall on Linux thumbnail"
+  capt: "How to Set Up SSH Access and a Basic Firewall on Linux"
 meta:
   file: "image.webp"
-  desc: "Getting Started with Docker Containers on Radova OS banner"
+  desc: "How to Set Up SSH Access and a Basic Firewall on Linux banner"
   capt: "Radova OS Tutorial"
 draft: false
-title: "Getting Started with Docker Containers on Radova OS"
+title: "How to Set Up SSH Access and a Basic Firewall on Linux"
 terms: "Linux"
+issue:
+  - "firewall"
+  - "nftables"
+  - "linux networking"
 owner: "Muhammad Fathi Rakha"
-description: "A beginner-friendly guide to pulling images, running containers, and inspecting logs with Docker on Radova OS."
-published: 2026-03-12T07:00:00
-modified: 2026-03-12T07:00:00
+modified: 2026-06-11T07:00:00
+published: 2026-06-11T07:00:00
+description: "Configure key-based SSH authentication and restrict incoming network traffic with a host firewall on Linux."
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
