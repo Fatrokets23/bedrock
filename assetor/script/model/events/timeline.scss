@@ -1,7 +1,11 @@
 
 .timeline {
 	--axis-w: 8.5rem;
-	--icon-size: 3rem;
+	--icon-size: 2.25rem;
+
+	@media (min-width: 768px) {
+		--icon-size: 3rem;
+	}
 
     .title {
 		color: var(--text-heading-900);
@@ -11,7 +15,7 @@
 		color: var(--text-primary-400);
     }
 
-    .list::before {
+    > .list::before {
 		display: none;
 		top: 1rem;
 		width: 1px;
@@ -26,7 +30,7 @@
 		}
     }
 
-    .item {
+    > .list > .item {
 		grid-template-columns: minmax(0, 1fr);
 
 		@media (min-width: 768px) {
@@ -71,8 +75,12 @@
     }
 
     .card {
-		border: 1px solid transparent;
+		border: 1px solid var(--border-line);
 		transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+
+		@media (min-width: 768px) {
+			border-color: transparent;
+		}
 
 		&:hover {
 			background: var(--surface-800);

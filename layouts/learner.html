@@ -23,7 +23,6 @@
 {{- define "defers" -}}
 
     {{- with resources.Get "script/parent/learner/defe.scss" -}}
-    OK
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

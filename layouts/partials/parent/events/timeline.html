@@ -39,13 +39,13 @@
 				{{- $isOpen = eq .stat true -}}
 			{{- end -}}
 
-			<li class="item grid items-start relative xs:gap-2 xs:mb-6 md:gap-6 xl:gap-8" data-kind="{{- $kind -}}" data-page="{{- $pageNum -}}" {{- if ne $pageNum 1 -}}hidden{{- end -}}>
+			<li class="item grid items-start relative xs:gap-3 xs:mb-6 md:gap-6 xl:gap-8" data-kind="{{- $kind -}}" data-page="{{- $pageNum -}}" {{- if ne $pageNum 1 -}}hidden{{- end -}}>
 				<div class="axis relative flex items-center xs:justify-start xs:gap-3 xs:pt-0 md:justify-between md:gap-2 md:pt-2">
-					<time class="date ff-mono fw-600 xs:mt-0 xs:py-1 xs:px-3 sm:px-4" datetime="{{- $event.Date.Format "2006-01-02" -}}">
-						<div class="top fw-900 xs:text-xl md:text-2xl">{{- $dates -}}</div>
-						<div class="bot uppercase fw-900 xs:text-sm md:text-md">{{- $month -}}</div>
+					<time class="date ff-mono fw-600 flex items-center round-md xs:gap-2 xs:mt-0 xs:py-1 xs:px-3 sm:px-4 md:block md:round-null" datetime="{{- $event.Date.Format "2006-01-02" -}}">
+						<div class="top fw-900 xs:text-lg md:text-2xl">{{- $dates -}}</div>
+						<div class="bot uppercase fw-900 xs:text-xs md:text-md">{{- $month -}}</div>
 					</time>
-					<span class="icon relative grid items-center justify-center round-all z-10 m-0 xs:text-xl md:text-2xl" aria-hidden="true">
+					<span class="icon relative grid items-center justify-center round-all z-10 m-0 xs:text-lg md:text-2xl" aria-hidden="true">
 					{{- if $isBootup -}}
 						<i class="ph ph-tent"></i>
 					{{- else -}}
@@ -53,27 +53,27 @@
 					{{- end -}}
 					</span>
 				</div>
-				<article class="card round-md xs:mb-8 xs:p-4 sm:p-6 md:ml-6 xl:p-8 xl:ml-8">
+				<article class="card round-md xs:mb-2 xs:p-4 sm:p-6 md:mb-8 md:ml-6 xl:p-8 xl:ml-8">
 					<div class="meta flex flex-wrap items-center xs:gap-2 xs:mb-3">
 						{{- with $enroll -}}
-							<span class="status round-all ff-mono fw-600 uppercase xs:py-2 xs:px-4 xs:text-xss" data-open="{{- $isOpen -}}">
+							<span class="status round-all ff-mono fw-600 uppercase xs:py-1 xs:px-3 xs:text-xss md:py-2 md:px-4" data-open="{{- $isOpen -}}">
 							{{- if $isOpen -}}Registration Open{{- else -}}Registration Closed{{- end -}}
 							</span>
 						{{- end -}}
 						<div class="tags flex flex-wrap items-center xs:gap-2">
-							<span class="badge round-all ff-mono fw-600 uppercase xs:py-2 xs:px-4 xs:text-xss">{{- $label -}}</span>
+							<span class="badge round-all ff-mono fw-600 uppercase xs:py-1 xs:px-3 xs:text-xss md:py-2 md:px-4">{{- $label -}}</span>
 						</div>
 						
 					</div>
-					<h3 class="card-title m-0 xs:pt-4 xs:pb-2 xs:mb-2">
+					<h3 class="card-title m-0 xs:pt-2 xs:pb-2 xs:mb-2 md:pt-4">
 						<a class="xs:text-lg md:text-xl" href="{{- $event.RelPermalink -}}">{{- $event.Title -}}</a>
 					</h3>
 					{{- with (or $event.Description $event.Summary) -}}
-					<p class="desc m-0 xs:mb-4 xs:pb-4">{{- . | plainify | truncate 160 -}}</p>
+					<p class="desc m-0 xs:text-sm xs:mb-4 xs:pb-4 md:text-md">{{- . | plainify | truncate 160 -}}</p>
 					{{- end -}}
 
 					{{- with $detail -}}
-					<dl class="specs grid m-0 xs:grid-cols-1 xs:gap-4 xs:mb-4 xs:py-3 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+					<dl class="specs grid m-0 xs:grid-cols-2 xs:gap-3 xs:mb-4 xs:py-3 sm:gap-6 lg:grid-cols-3">
 						{{- with .start -}}
 						<div class="spec">
 							<dt class="label uppercase mb-2 flex items-center"><i class="ph ph-clock text-md mr-1" aria-hidden="true"></i> Schedule</dt>
@@ -233,11 +233,11 @@
 							<span class="price fw-600">Free</span>
 						{{- end -}}
 
-						<div class="actions flex flex-wrap items-center xs:w-full xs:gap-2 sm:w-auto sm:gap-3">
+						<div class="actions xs:grid xs:grid-cols-2 xs:w-full xs:gap-2 sm:flex sm:flex-wrap sm:items-center sm:w-auto sm:gap-3">
 							{{- with $enroll.link -}}
-								<a class="btn btn-primary" target="_blank" href="{{- . -}}">Register</a>
+								<a class="btn btn-primary text-ac" target="_blank" href="{{- . -}}">Register</a>
 							{{- end -}}
-							<a class="btn btn-primary" href="{{- $event.RelPermalink -}}">View Details</a>
+							<a class="btn btn-primary text-ac" href="{{- $event.RelPermalink -}}">View Details</a>
 						</div>
 					</div>
 				</article>
