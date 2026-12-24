@@ -46,7 +46,7 @@ rail_1:
       lead: "Sistem Audit Keamanan dan Pengujian Penetrasi"
       icon: "ph-desktop"
       desc:
-        - "Nikmati sistem operasi yang sama sejak tahap pengembangan hingga penerapan, dengan risiko celah serangan yang minimal."
+        - "Dilengkapi persenjataan lengkap untuk pengujian penetrasi agresif dan eksekusi skenario serangan yang presisi di berbagai infrastruktur."
       path:
         - name: "Jelajahi"
           link: "/core"
@@ -78,24 +78,6 @@ rail_1:
           link: "/download/desktop"
         - name: "Unduh Server"
           link: "/download/desktop"
-    - type: "Desktop"
-      name: "NICORIA"
-      lead: "Sampaikan Apa Yang Anda Butuhkan"
-      icon: "ph-table"
-      desc:
-        - "Nikmati OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minim."
-      path:
-        - name: "Ajukan Ide Mu"
-          link: "/core"
-    - type: "Desktop"
-      name: "NICOYA"
-      lead: "Sampaikan Apa Yang Anda Butuhkan"
-      icon: "ph-table"
-      desc:
-        - "Nikmati OS yang sama dari tahap pengembangan hingga deployment, dengan celah keamanan yang minim."
-      path:
-        - name: "Ajukan Ide Mu"
-          link: "/core"
 lead_2:
     lead_bold: Four Core Pillars Built
     lead_base: Into One Linux system
@@ -108,13 +90,13 @@ feat_1:
       desc: Sistem operasi ringan yang dirancang khusus untuk perangkat dengan spesifikasi terbatas, cocok untuk anda yang mencari sistem yang simpel dan nyaman digunakan untuk aktivitas harian.
     - iter: "02"
       lead: Hardening
-      desc: Melindungi sistem dan data penting Anda dengan keamanan kernel Linux serta kontrol akses yang ketat.
+      desc: Melindungi sistem dan data penting Anda melalui keamanan kernel Linux yang andal serta kontrol akses yang ketat demi menjaga privasi dan kenyamanan saat bekerja.
     - iter: "03"
       lead: Hackable
-      desc: Bebas dikustomisasi dari tampilan hingga fungsi, menjadikan perangkat sepenuhnya milik Anda.
+      desc: Bebas dikustomisasi dari tampilan antarmuka hingga fungsi utama sistem, memungkinkan Anda mengatur perangkat sesuai gaya kerja sehingga terasa nyaman dan sepenuhnya milik Anda.
     - iter: "04"
       lead: Prevention
-      desc: Lindungi privasi serta seluruh berkas penting Anda di Linux dengan perlindungan yang maksimal.
+      desc: Lindungi privasi serta seluruh berkas penting Anda di ekosistem Linux dengan lapisan perlindungan yang maksimal, memastikan setiap data tetap aman dan terkendali dalam penggunaan harian.
 rice_1:
   label: "Radova desktop preview"
   preload: "metadata"
