@@ -15,8 +15,8 @@ issue:
 - "security"
 - "ai computing"
 owner: "Muhammad Ridho Nur Islam"
-modified: 2026-12-10T07:00:00
-published: 2026-12-10T07:00:00
+modified: 2026-12-24 23:59:00 +0700
+published: 2026-12-24 23:59:00 +0700
 description: "Linux Radova is based on Linux-tkg with upstream Linux 7.3.2, released alongside the Radova distribution through the SourceForge repository."
 ---
 
