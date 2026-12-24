@@ -36,7 +36,7 @@ owners:
   desc: "Radova Development Team"
   repo: github.username
 mentor:
-  name: "To Be Announced"
+  name: "sultan-fajar-ramadhan"
   role: "Linux System Engineer"
   repo: github.username
 enroll:

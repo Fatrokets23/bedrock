@@ -36,7 +36,7 @@ owners:
   desc: "Tim Pengembang Radova"
   repo: github.username
 mentor:
-  name: "Akan Diumumkan"
+  name: "sultan-fajar-ramadhan"
   role: "Linux System Engineer"
   repo: github.username
 enroll:
