@@ -12,11 +12,11 @@ draft: false
 title: "Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS"
 issue:
   - "linux"
-  - "command"
+  - "comand"
   - "pacman"
 terms: "package manager"
 owner: "Rakha Herlambang"
-description: "Cara mengistal aplikasi menggunakan pacman di linux"
+description: "Cara mengistal aplikasi menggunakan pacman di linuk"
 ---
 
 # Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS
