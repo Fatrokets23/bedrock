@@ -1,0 +1,217 @@
+
+
+.doc-article {
+    min-width: 0;
+    color: var(--text-primary-900);
+    line-height: 1.75;
+
+    .desc {
+        color: var(--text-primary-400);
+    }
+
+    .prose {
+        min-width: 0;
+    }
+
+    // Headings
+    .prose h1,
+    .prose h2,
+    .prose h3,
+    .prose h4,
+    .prose h5,
+    .prose h6 {
+        color: var(--text-primary-900);
+        line-height: 1.25;
+        margin-top: 2rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .prose h1 {
+        font-size: 1.875rem;
+    }
+
+    .prose h2 {
+        font-size: 1.5rem;
+        padding-bottom: 0.4rem;
+        border-bottom: 1px solid var(--border-line);
+    }
+
+    .prose h3 {
+        font-size: 1.25rem;
+    }
+
+    .prose h4 {
+        font-size: 1.125rem;
+    }
+
+    .prose h5,
+    .prose h6 {
+        font-size: 1rem;
+    }
+
+    // Paragraf & Link
+    .prose p {
+        color: var(--text-primary-900);
+        margin-bottom: 1.1rem;
+    }
+
+    .prose a {
+        color: var(--red-600);
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+
+        &:hover {
+            color: var(--red-900);
+        }
+    }
+
+    // List
+    .prose ul,
+    .prose ol {
+        margin-bottom: 1.1rem;
+        padding-inline-start: 1.5rem;
+    }
+
+    .prose ul li {
+        list-style: disc;
+        margin-bottom: 0.4rem;
+    }
+
+    .prose ol li {
+        list-style: decimal;
+        margin-bottom: 0.4rem;
+    }
+
+    // Blockquote
+    .prose blockquote {
+        margin-block: 1.25rem;
+        padding: 0.85rem 1rem;
+        background: var(--surface-800);
+        border-left: 3px solid var(--red-600);
+        color: var(--text-primary-400);
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    // Inline Code & Code Block
+    .prose code {
+        padding: 0.15rem 0.4rem;
+        font-size: 0.875em;
+        color: var(--red-900);
+        background: var(--surface-800);
+        border: 1px solid var(--border-line);
+    }
+
+    .prose pre {
+        overflow-x: auto;
+        max-width: 100%;
+        margin-block: 1.25rem;
+        padding: 1rem;
+        background: var(--surface-800);
+        border: 1px solid var(--border-line);
+        border-left: 2px solid var(--red-600);
+
+        code {
+            padding: 0;
+            color: var(--text-primary-900);
+            background: transparent;
+            border: 0;
+        }
+    }
+
+    // Table (overflow-safe di mobile)
+    .prose table {
+        display: block;
+        overflow-x: auto;
+        max-width: 100%;
+        width: 100%;
+        border-collapse: collapse;
+        margin-block: 1.5rem;
+        border: 1px solid var(--border-line);
+    }
+
+    .prose th,
+    .prose td {
+        padding: 0.65rem 0.9rem;
+        text-align: start;
+        border-bottom: 1px solid var(--border-line);
+    }
+
+    .prose th {
+        font-family: var(--font-mono);
+        font-size: 0.81rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--text-primary-900);
+        background: var(--surface-800);
+        border-bottom: 2px solid var(--red-600);
+    }
+
+    .prose td {
+        color: var(--text-primary-900);
+    }
+
+    .prose tbody tr:hover {
+        background: var(--surface-800);
+    }
+
+    // Divider
+    .prose hr {
+        border: 0;
+        border-top: 1px solid var(--border-line);
+        margin-block: 2rem;
+    }
+
+    // Foto & Figure
+    .prose img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin-block: 1.25rem;
+        background: var(--surface-800);
+        border: 1px solid var(--border-line);
+    }
+
+    .prose figure {
+        overflow: hidden;
+        margin-block: 1.5rem;
+        background: var(--surface-800);
+        border: 1px solid var(--border-line);
+
+        img {
+            width: 100%;
+            margin-block: 0;
+            border: 0;
+        }
+
+        figcaption {
+            padding: 0.5rem 0.75rem;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--text-primary-400);
+            border-top: 1px solid var(--border-line);
+        }
+    }
+}
+
+:root[data-theme="dark"] .doc-article {
+    .desc,
+    .prose blockquote,
+    .prose figure figcaption {
+        color: var(--text-primary-800);
+    }
+
+    .prose a:hover {
+        color: var(--red-500);
+    }
+
+    .prose code {
+        color: var(--red-600);
+    }
+
+    .prose pre code {
+        color: var(--text-primary-900);
+    }
+}
