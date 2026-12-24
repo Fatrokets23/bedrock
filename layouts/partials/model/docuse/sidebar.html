@@ -1,0 +1,96 @@
+<div class="side-tabs flex items-center xs:gap-4 xs:mb-4" role="tablist" aria-label="Sidebar switch">
+    <button
+        type="button"
+        class="side-tab fw-600 xs:py-2 xs:text-xs md:text-sm"
+        role="tab"
+        data-side-tab="panel-manual"
+        aria-selected="true"
+        aria-controls="panel-manual"
+    >
+        Manual
+    </button>
+    <button
+        type="button"
+        class="side-tab fw-600 xs:py-2 xs:text-xs md:text-sm"
+        role="tab"
+        data-side-tab="panel-package"
+        aria-selected="false"
+        aria-controls="panel-package"
+    >
+        Package
+    </button>
+</div>
+
+{{- $manuals := .RegularPages -}}
+{{- if and (eq (len $manuals) 0) .IsPage .Parent -}}
+    {{- $manuals = .Parent.RegularPages -}}
+{{- end -}}
+{{- if and (eq (len $manuals) 0) .Sections -}}
+    {{- range first 1 .Sections -}}
+        {{- $manuals = .RegularPages -}}
+    {{- end -}}
+{{- end -}}
+
+<div id="panel-manual" class="side-panel" role="tabpanel">
+    <ul class="index-list">
+        {{- if $manuals -}}
+            {{- range $manuals.ByTitle -}}
+                <li>
+                    <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .RelPermalink }}">
+                        <span class="flex items-center xs:gap-3">
+                            <span class="glyph ff-mono uppercase fw-700 xs:text-lg">{{ substr .LinkTitle 0 1 }}</span>
+                            <span class="xs:text-sm">{{ .LinkTitle }}</span>
+                        </span>
+                        <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>
+                    </a>
+                </li>
+            {{- end -}}
+        {{- else -}}
+            {{- with site.GetPage "/clouder" -}}
+                {{- range first 8 .Sections -}}
+                    <li>
+                        <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .RelPermalink }}">
+                            <span class="flex items-center xs:gap-3">
+                                <span class="glyph ff-mono uppercase fw-700 xs:text-lg">{{ .LinkTitle }}</span>
+                                <span class="xs:text-sm">{{ len .Sections }} Entries</span>
+                            </span>
+                            <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                {{- end -}}
+            {{- end -}}
+        {{- end -}}
+    </ul>
+</div>
+
+{{- /* Tab 2: Package (dinamis dari section /packer) */ -}}
+<div id="panel-package" class="side-panel hidden" role="tabpanel">
+    {{- $pnum := 0 -}}
+    {{- $packages := slice -}}
+    {{- with site.GetPage "/clouder" -}}
+        {{- range .Sections -}}
+            {{- range .Sections -}}
+                {{- $packages = $packages | append . -}}
+            {{- end -}}
+        {{- end -}}
+    {{- end -}}
+
+    {{- if $packages -}}
+        <ul class="index-list">
+            {{- range first 8 $packages -}}
+                {{- $pnum = add $pnum 1 -}}
+                <li>
+                    <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .RelPermalink }}">
+                        <span class="flex items-center xs:gap-3">
+                            <span class="glyph ff-mono fw-700 xs:text-sm">{{ printf "%02d" $pnum }}</span>
+                            <span class="ff-mono xs:text-xs md:text-sm">{{ .LinkTitle }}</span>
+                        </span>
+                        <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>
+                    </a>
+                </li>
+            {{- end -}}
+        </ul>
+    {{- else -}}
+        <p class="xs:py-3 xs:text-xs">No packages available.</p>
+    {{- end -}}
+</div>

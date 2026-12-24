@@ -13,29 +13,13 @@
 {{- define "data" }} data-page="index" {{ end -}}
 
 {{- define "main" -}}
-
-   <div class="main docuse">
-        <div class="panel flex">
-            {{ range .Parent.Parent.Sections }}
-                <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
-            {{ end }}
-            LIST NOIH
-        </div>
-        <div class="row grid grid-cols-12">
-            <div class="left col-span-3">
-            </div>
-            <div class="right col-span-9">
-                {{- partial "modul/section/heroest.html" . -}}
-            </div>
-        </div>
-    </div>
+    {{- partial "model/docuse/content.html" . -}}
 {{- end -}}
-
 
 {{- define "defers" -}}
 
     {{- with resources.Get "script/model/docuse/defe.scss" -}}
-        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
@@ -47,6 +31,5 @@
         {{- end -}}
         <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
     {{- end -}}
-
 
 {{- end -}}
