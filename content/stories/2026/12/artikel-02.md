@@ -17,90 +17,90 @@ terms: "linux"
 owner: "Rakha Herlambang"
 description: "Mengenal perintah perintah dasar di linux"
 ---
-# Mengenal Perintah Dasar Terminal: Panduan Praktis untuk Pengguna Radova OS
+# Getting to Know Basic Terminal Commands A Practical Guide for Radova OS Users
 
-Saat pertama kali beralih ke Linux, layar hitam bernama terminal sering kali saya anggap sebagai tempat yang rumit dan hanya cocok untuk para teknisi. Padahal, di balik tampilannya yang sederhana, terminal justru menawarkan cara tercepat bagi saya untuk berinteraksi dengan sistem operasi baik untuk sekadar merapikan file, berpindah folder, maupun memantau kondisi perangkat.
+When I first switched to Linux, I often saw the black screen called the terminal as a complicated place meant only for technicians. In reality, behind its simple appearance, the terminal actually offers the fastest way for me to interact with the operating system—whether just to organize files, switch folders, or monitor device status.
 
-Menariknya, meskipun banyak distribusi Linux memiliki perbedaan pada beberapa hal teknis, perintah dasar untuk navigasi dan pengelolaan file sehari-hari hampir selalu sama di mana pun saya berada. Di **Radova OS**, membiasakan diri dengan beberapa perintah sederhana ini sangat membantu membuat alur kerja saya jadi lebih cepat dan ringan.
+Interestingly, even though many Linux distributions differ in several technical details, the basic commands for daily navigation and file management are almost always the same wherever I go. On **Radova OS**, getting used to a few of these simple commands really helps make my workflow faster and lighter.
 
-## Berpindah dan Melihat Isi Direktori
+## Navigating and Viewing Directory Contents
 
-Sebelum melangkah jauh, hal pertama yang biasanya saya lakukan di terminal adalah bernavigasi. Saya membayangkan ini seperti membuka *file manager*, tetapi tanpa perlu menggerakkan mouse.
+Before going far, the first thing I usually do in the terminal is navigate. I think of it like opening a *file manager*, just without needing to move a mouse.
 
-Untuk melihat daftar file dan folder yang ada di lokasi saat ini, saya cukup mengetik:
+To view the list of files and folders in the current location, I simply type:
 
 ```bash
 ls
 ```
 
-Jika saya ingin tahu lokasi folder lengkap tempat saya sedang berada saat ini, saya menggunakan `pwd` (*print working directory*):
+If I want to know the full path of the folder I am currently in, I use `pwd` (*print working directory*):
 
 ```bash
 pwd
 ```
 
-Jika saya ingin berpindah ke folder lain, misalnya masuk ke folder `Documents`saya menggunakan perintah `cd` (*change directory*):
+If I want to move to another folder—for example, entering the `Documents` folder—I use the `cd` (*change directory*) command:
 
 ```bash
 cd Documents
 ```
 
-Kalau saya ingin kembali satu tingkat ke folder sebelumnya, saya cukup menambahkan dua titik:
+If I want to go back one level to the previous folder, I just add two dots:
 
 ```bash
 cd ..
 ```
 
-## Mengelola File dan Folder Sehari-hari
+## Managing Daily Files and Folders
 
-Selain berpindah lokasi, terminal juga sangat andal untuk membantu saya membuat, menyalin, memindahkan, hingga menghapus file dengan cepat.
+Besides changing locations, the terminal is also very reliable for helping me create, copy, move, and delete files quickly.
 
-Untuk membuat folder baru, saya menggunakan `mkdir`:
-
-```bash
-mkdir proyek_baru
-```
-
-Untuk membuat file teks kosong secara cepat, saya menggunakan `touch`:
+To create a new folder, I use `mkdir`:
 
 ```bash
-touch catatan.txt
+mkdir new_project
 ```
 
-Jika saya ingin menyalin sebuah file ke folder lain, saya menggunakan `cp`:
+To quickly create an empty text file, I use `touch`:
 
 ```bash
-cp catatan.txt proyek_baru/
+touch notes.txt
 ```
 
-Sementara untuk memindahkan file atau sekaligus mengganti namanya perintah yang saya pakai adalah `mv`:
+If I want to copy a file to another folder, I use `cp`:
 
 ```bash
-mv catatan.txt catatan_lama.txt
+cp notes.txt new_project/
 ```
 
-Dan jika ada file yang sudah tidak lagi saya butuhkan, saya bisa menghapusnya menggunakan `rm`:
+Meanwhile, to move a file or rename it at the same time, the command I use is `mv`:
 
 ```bash
-rm catatan_lama.txt
+mv notes.txt old_notes.txt
 ```
 
-Saya perlu sedikit berhati-hati dengan perintah `rm`, karena file yang dihapus lewat terminal tidak masuk ke tempat sampah (*trash*), melainkan langsung hilang dari sistem.
-
-## Membaca Isi File dan Membersihkan Layar
-
-Terkadang saya hanya ingin mengintip isi sebuah file teks singkat tanpa repot membuka aplikasi *text editor*. Untuk keperluan itu, saya bisa menggunakan perintah `cat`:
+And if there is a file I no longer need, I can delete it using `rm`:
 
 ```bash
-cat catatan.txt
+rm old_notes.txt
 ```
 
-Dan kalau layar terminal sudah terasa penuh sesak oleh banyak teks perintah sebelumnya, saya bisa langsung merapikannya kembali dengan satu kata:
+I need to be a bit careful with the `rm` command, because files deleted through the terminal do not go to the *trash*, but are immediately gone from the system.
+
+## Reading File Contents and Clearing the Screen
+
+Sometimes I just want to peek at the contents of a short text file without the hassle of opening a *text editor* app. For that, I can use the `cat` command:
+
+```bash
+cat notes.txt
+```
+
+And if the terminal screen starts feeling cluttered with lots of previous command output, I can tidy it right back up with a single word:
 
 ```bash
 clear
 ```
 
-## Langkah Kecil yang Membuat Kerja Lebih Cepat
+## Small Steps That Make Work Faster
 
-Menguasai terminal di **Radova OS** sebenarnya tidak menuntut saya untuk langsung menghafal puluhan perintah sekaligus. Saya cukup mulai dari hal-hal sederhana seperti `ls`, `cd`, dan pengelolaan file dasar. Seiring waktu, mengetik perintah di terminal akan terasa sama alaminya dengan mengklik ikon di desktop, bahkan sering kali jauh lebih cepat dan efisien.
+Mastering the terminal on **Radova OS** doesn't actually require me to memorize dozens of commands all at once. I just need to start with simple things like `ls`, `cd`, and basic file management. Over time, typing commands in the terminal will feel just as natural as clicking icons on the desktop—and often much faster and more efficient.
