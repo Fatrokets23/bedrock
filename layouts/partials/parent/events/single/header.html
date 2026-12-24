@@ -1,0 +1,102 @@
+{{- $kindLabel := cond (eq .Section "bootup") "Bootcamp" "Workshop" -}}
+{{- $detail := .Params.detail -}}
+{{- $enroll := .Params.enroll -}}
+{{- $isOpen := eq ($enroll.stat | default false) true -}}
+
+<header class="ev-header xs:pb-6 md:pb-8">
+    <!-- bedge and cta back to event -->
+    <div class="flex flex-wrap items-center justify-between xs:gap-3 xs:mb-4">
+        <a class="back-link inline-flex items-center round-all fw-700 xs:gap-2 xs:py-2 xs:px-4 xs:text-xs" href="{{ "/events/" | relLangURL }}">
+            <i class="ph ph-arrow-left" aria-hidden="true"></i>
+            <span>All Events</span>
+        </a>
+
+        
+        <div class="flex flex-wrap items-center xs:gap-2">
+            <span class="badge inline-flex items-center round-md ff-mono uppercase fw-700 xs:py-1 xs:px-3 xs:text-xss">{{ $kindLabel }}</span>
+            {{- with $detail.level -}}
+                <span class="badge inline-flex items-center round-md ff-mono uppercase fw-700 xs:py-1 xs:px-3 xs:text-xss">{{ . }}</span>
+            {{- end -}}
+            {{- with $enroll -}}
+                <span class="badge badge-status inline-flex items-center round-md ff-mono uppercase fw-700 xs:py-1 xs:px-3 xs:text-xss" data-open="{{ $isOpen }}">
+                    {{- if $isOpen -}}Registration Open{{- else -}}Registration Closed{{- end -}}
+                </span>
+            {{- end -}}
+        </div>
+    </div>
+    
+    <!-- title event -->
+    <h1 class="ev-title fw-900 xs:text-2xl xs:mb-3 md:text-4xl">{{ .Title }}</h1>
+
+    {{- with .Description -}}
+        <p class="ev-lead xs:text-md xs:mb-6 md:text-lg">{{ . }}</p>
+    {{- end -}}
+
+    <!-- detail event -->
+    <dl class="grid xs:grid-cols-1 xs:gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:gap-4" aria-label="Event key facts">
+        {{- with $detail.start -}}
+            <div class="fact-card round-md xs:p-4">
+                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss xs:mb-1">Date &amp; Time</dt>
+                <dd class="fact-value fw-700 xs:text-sm">
+                    {{- (time .).Format "02 Jan 2006 · 15:04" -}}
+                    {{- with $detail.close -}}–{{- (time .).Format "15:04" -}}{{- end }} WIB
+                </dd>
+            </div>
+        {{- end -}}
+
+        {{- if or $detail.label $detail.venue -}}
+            <div class="fact-card relative round-md xs:p-4">
+                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss xs:mb-1">Location</dt>
+                <dd class="fact-value fw-700 xs:text-sm">
+                    {{- $detail.venue.name | default $detail.label -}}
+                </dd>
+
+                {{- if or $detail.venue.addr $detail.entry -}}
+                    <details class="loc-popup relative xs:mt-2">
+                        <summary class="loc-btn inline-flex items-center round-all fw-700 xs:gap-1 xs:py-1 xs:px-3 xs:text-xss">
+                            <i class="ph ph-map-pin" aria-hidden="true"></i>
+                            <span>Location details</span>
+                        </summary>
+                        <div class="loc-popover absolute left-0 z-30 round-md shadow-lg xs:p-4" role="region" aria-label="Venue details">
+                            <p class="popover-kicker ff-mono uppercase fw-700 xs:text-xss xs:mb-1">Venue &amp; Access</p>
+                            {{- with $detail.venue -}}
+                                {{- with .name -}}<p class="popover-title fw-700 xs:text-sm xs:mb-1">{{ . }}</p>{{- end -}}
+                                {{- with .addr -}}<p class="popover-addr xs:text-xs xs:mb-2">{{ . }}</p>{{- end -}}
+                                {{- with .maps -}}
+                                    <a class="popover-link inline-flex items-center fw-700 xs:gap-1 xs:text-xs" href="{{ . }}" target="_blank" rel="noopener">
+                                        <span>Open Maps</span>
+                                        <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                                    </a>
+                                {{- end -}}
+                            {{- end -}}
+                            {{- with $detail.entry -}}
+                                <div class="popover-entry flex flex-wrap xs:gap-2 xs:mt-2 xs:pt-2">
+                                    {{- range . -}}
+                                        <a class="popover-link inline-flex items-center ff-mono fw-700 xs:gap-1 xs:text-xss" href="{{ .link }}" target="_blank" rel="noopener">
+                                            <span>{{ .name }}</span>
+                                            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                                        </a>
+                                    {{- end -}}
+                                </div>
+                            {{- end -}}
+                        </div>
+                    </details>
+                {{- end -}}
+            </div>
+        {{- end -}}
+
+        {{- with $detail.seats -}}
+            <div class="fact-card round-md xs:p-4">
+                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss xs:mb-1">Capacity</dt>
+                <dd class="fact-value fw-700 xs:text-sm">{{ . }} seats</dd>
+            </div>
+        {{- end -}}
+
+        <div class="fact-card round-md xs:p-4">
+            <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss xs:mb-1">Ticket Price</dt>
+            <dd class="fact-value fw-700 xs:text-sm">
+                {{- with $enroll.price -}}Rp{{ lang.FormatNumber 0 . }}{{- else -}}Free{{- end -}}
+            </dd>
+        </div>
+    </dl>
+</header>

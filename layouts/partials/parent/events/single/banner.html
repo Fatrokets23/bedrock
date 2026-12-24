@@ -1,0 +1,14 @@
+{{- $file := or .Params.feat.file .Params.meta.file -}}
+{{- with $file -}}
+    {{- with or ($.Resources.GetMatch .) (resources.Get .) -}}
+        <figure class="ev-banner round-lg xs:mb-6 md:mb-8">
+            <img
+                class="block w-full"
+                src="{{ .RelPermalink }}"
+                alt="{{ $.Params.feat.desc | default $.Title }}"
+                loading="eager"
+                decoding="async"
+            >
+        </figure>
+    {{- end -}}
+{{- end -}}
