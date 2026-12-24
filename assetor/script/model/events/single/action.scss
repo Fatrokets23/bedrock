@@ -1,0 +1,28 @@
+.ev-action {
+    top: 6rem;
+    min-width: 0;
+    background: var(--surface-900);
+    border: 1px solid var(--border-card);
+
+    .ticket-tier {
+        background: var(--surface-800);
+        border: 1.5px solid var(--red-600);
+        color: var(--text-primary-900);
+    }
+
+    .action-eyebrow {
+        color: var(--red-600);
+        letter-spacing: 0.06em;
+    }
+
+    .action-when {
+        color: var(--text-primary-900);
+    }
+
+    .action-note {
+        color: var(--text-primary-400);
+        line-height: 1.5;
+    }
+}
+
+

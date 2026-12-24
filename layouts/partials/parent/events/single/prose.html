@@ -1,0 +1,53 @@
+{{- $require := .Params.require -}}
+{{- $owners := .Params.owners -}}
+{{- $mentor := .Params.mentor -}}
+
+<div class="ev-prose xs:col-span-1 lg:col-span-8">
+    {{- if .Content -}}
+        <section class="prose-block xs:pb-8">
+            {{ .Content }}
+        </section>
+    {{- end -}}
+
+    {{- with $require -}}
+        <section class="prose-block xs:py-8" aria-labelledby="prereq-heading">
+            <h2 id="prereq-heading" class="fw-900 xs:text-xl xs:mb-4">Prerequisites</h2>
+            <ul class="req-list grid xs:grid-cols-1 xs:gap-3 sm:grid-cols-2">
+                {{- range . -}}
+                    {{- $name := . -}}
+                    {{- $icon := "ph-check-circle" -}}
+                    {{- if reflect.IsMap . -}}
+                        {{- $name = .name -}}
+                        {{- with .icon -}}{{- $icon = . -}}{{- end -}}
+                    {{- end -}}
+                    <li class="req-item flex items-center round-md xs:gap-3 xs:p-3 xs:text-sm">
+                        <i class="ph {{ $icon }} xs:text-lg" aria-hidden="true"></i>
+                        <span class="fw-600">{{ $name }}</span>
+                    </li>
+                {{- end -}}
+            </ul>
+        </section>
+    {{- end -}}
+
+    {{- if or $owners $mentor -}}
+        <section class="prose-block xs:pt-8" aria-labelledby="host-heading">
+            <h2 id="host-heading" class="fw-900 xs:text-xl xs:mb-4">Organizer &amp; Mentor</h2>
+            <dl class="grid xs:grid-cols-1 xs:gap-4 sm:grid-cols-2">
+                {{- with $owners -}}
+                    <div class="fact-card round-md xs:p-4">
+                        <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss xs:mb-1">Organizer</dt>
+                        <dd class="fact-value fw-700 xs:text-md">{{ .name }}</dd>
+                        {{- with .desc -}}<dd class="fact-sub xs:text-xs xs:mt-1">{{ . }}</dd>{{- end -}}
+                    </div>
+                {{- end -}}
+                {{- with $mentor -}}
+                    <div class="fact-card round-md xs:p-4">
+                        <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss xs:mb-1">Mentor</dt>
+                        <dd class="fact-value fw-700 xs:text-md">{{ .name }}</dd>
+                        {{- with .role -}}<dd class="fact-sub xs:text-xs xs:mt-1">{{ . }}</dd>{{- end -}}
+                    </div>
+                {{- end -}}
+            </dl>
+        </section>
+    {{- end -}}
+</div>

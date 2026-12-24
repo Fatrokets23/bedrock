@@ -1,0 +1,23 @@
+{{- define "title" -}}{{ .Title }}{{ end -}}
+
+{{- define "inline" -}}
+    {{- with resources.Get "script/model/events/head.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt -}}
+        <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
+    {{- end -}}
+{{- end -}}
+
+{{- define "data" }} data-page="single" {{ end -}}
+
+{{- define "main" -}}
+    {{- partial "parent/events/single/shell.html" . -}}
+{{- end -}}
+
+{{- define "defers" -}}
+    {{- with resources.Get "script/model/events/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/events.css" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+        <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+    {{- end -}}
+{{- end -}}

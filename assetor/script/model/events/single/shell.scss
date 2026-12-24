@@ -1,0 +1,28 @@
+.ev-single {
+    color: var(--text-primary-900);
+    background: var(--surface-900);
+
+    .wrap {
+        padding-inline: var(--section-gaps);
+    }
+
+    .fact-card {
+        min-width: 0;
+        background: var(--surface-800);
+        border: 1px solid var(--border-line);
+
+        .fact-label {
+            color: var(--text-primary-400);
+            letter-spacing: 0.06em;
+        }
+
+        .fact-value {
+            color: var(--text-primary-900);
+        }
+
+        .fact-sub {
+            color: var(--text-primary-400);
+        }
+    }
+}
+
