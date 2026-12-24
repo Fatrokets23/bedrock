@@ -1,15 +1,21 @@
+<<<<<<< Updated upstream
 
 <section class="tutorial xs:py-6 lg:py-8 lg:pr-8">
    <div class="head xs:mb-6">
     <span class="label ff-mono uppercase fw-400">toppic // issue</span>
    </div>
 
+   {{- $num := 0 -}}
     <ul class="tag-list xs:mb-8">
     {{- range index site.Taxonomies.issue -}}
+    {{- $num = add $num 1 -}}
         <li>
-            <a class="tag-item flex item-center justify-between xs:py-3" href="{{ .Page.RelPermalink }}">
+            <a class="tag-item flex item-center justify-between xs:gap-3 xs:py-3" href="{{ .Page.RelPermalink }}">
+            <div class="flex items-center xs:gap-3">
+            <span class="num ff-mono fw-700 xs:text-xl">{{ printf "%02d" $num }}</span>
             <span class="name capitalize fw-400 xs:text-md">{{ .Page.LinkTitle }}</span>
             <span class="count ff-mono xs:text-sm">({{ .Count }}) <i class="ph ph-arrow-right xs:ml-1"></i> </span>
+            </div>
             </a>
         </li>
     {{- end -}}
@@ -18,6 +24,27 @@
     <div class="foot xs:pt-6">
         <h2 class="text-4xl pb-3"> Skip what you want to skip</h2>
         <h3>Just As Simple As That</h3>
+=======
+<section class="tutorial grid items-start xs:grid-cols-1 xs:gap-6 xs:py-6 md:grid-cols-12 md:gap-8 md:py-8 lg:block lg:pr-8 xl:pr-12">
+    <div class="xs:col-span-1 md:col-span-5 lg:mb-6">
+        <div class="head xs:mb-3 md:mb-4">
+            <span class="label ff-mono uppercase fw-400 xs:text-xs">toppic // issue</span>
+        </div>
+        <div class="foot">
+            <h2 class="xs:text-2xl xs:pb-2 md:text-3xl lg:text-4xl lg:pb-3">Skip what you want to skip</h2>
+            <h3 class="xs:text-sm md:text-md">Just As Simple As That</h3>
+        </div>
+>>>>>>> Stashed changes
     </div>
 
+    <ul class="tag-list xs:col-span-1 md:col-span-7">
+        {{- range index site.Taxonomies.issue -}}
+            <li>
+                <a class="tag-item flex items-center justify-between xs:py-3" href="{{ .Page.RelPermalink }}">
+            <span class="name capitalize fw-400 xs:text-sm md:text-md">{{ .Page.LinkTitle }}</span>
+            <span class="count ff-mono xs:text-xs md:text-sm">({{ .Count }}) <i class="ph ph-arrow-right xs:ml-1" aria-hidden="true"></i></span>       
+                </a>
+            </li>
+        {{- end -}}
+    </ul>
 </section>

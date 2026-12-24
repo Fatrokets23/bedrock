@@ -17,6 +17,12 @@
     }
 
     .tag-item {
+
+        .num {
+            color: var(--red-600);
+            transition: color 0.16s ease;
+        }
+
         color: var(--text-primary-900);
         transition: color 0.16s ease;
 
