@@ -104,4 +104,4 @@ clear
 
 ## Langkah Kecil yang Membuat Kerja Lebih Cepat
 
-Menguasai terminal di **Radova OS** sebenarnya tidak menuntut saya untuk langsung menghafal puluhan perintah sekaligus. Saya cukup mulai dari hal-hal sederhana seperti `ls`, `cd`, dan pengelolaan file dasar. Seiring waktu, mengetik perintah di terminal akan terasa sama alaminya dengan mengklik ikon di desktop—bahkan sering kali jauh lebih cepat dan efisien.
+Menguasai terminal di **Radova OS** sebenarnya tidak menuntut saya untuk langsung menghafal puluhan perintah sekaligus. Saya cukup mulai dari hal-hal sederhana seperti `ls`, `cd`, dan pengelolaan file dasar. Seiring waktu, mengetik perintah di terminal akan terasa sama alaminya dengan mengklik ikon di desktop, bahkan sering kali jauh lebih cepat dan efisien.
