@@ -16,7 +16,7 @@ issue:
 terms: "لينكس"
 owner:
 - "rakha-herlambang"
-- "suyuthi-al-kautsar
+- "suyuthi-al-kautsar"
 description: "التعرف على الأوامر الأساسية في لينكس"
 ---
 
