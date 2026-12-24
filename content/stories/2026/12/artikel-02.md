@@ -20,7 +20,7 @@ description: "A practical guide to managing network interfaces, configuring nfta
 ---
 # Mengenal Perintah Dasar Terminal: Panduan Praktis untuk Pengguna Radova OS
 
-Saat pertama kali beralih ke Linux, layar hitam bernama terminal sering kali saya anggap sebagai tempat yang rumit dan hanya cocok untuk para teknisi. Padahal, di balik tampilannya yang sederhana, terminal justru menawarkan cara tercepat bagi saya untuk berinteraksi dengan sistem operasi—baik untuk sekadar merapikan file, berpindah folder, maupun memantau kondisi perangkat.
+Saat pertama kali beralih ke Linux, layar hitam bernama terminal sering kali saya anggap sebagai tempat yang rumit dan hanya cocok untuk para teknisi. Padahal, di balik tampilannya yang sederhana, terminal justru menawarkan cara tercepat bagi saya untuk berinteraksi dengan sistem operasi baik untuk sekadar merapikan file, berpindah folder, maupun memantau kondisi perangkat.
 
 Menariknya, meskipun banyak distribusi Linux memiliki perbedaan pada beberapa hal teknis, perintah dasar untuk navigasi dan pengelolaan file sehari-hari hampir selalu sama di mana pun saya berada. Di **Radova OS**, membiasakan diri dengan beberapa perintah sederhana ini sangat membantu membuat alur kerja saya jadi lebih cepat dan ringan.
 
