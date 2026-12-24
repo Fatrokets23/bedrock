@@ -21,13 +21,13 @@ description: "A practical guide to managing network interfaces, configuring nfta
 
 # Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS
 
-Bagi saya sebagai pengguna **Radova OS**, ada satu hal yang hampir pasti langsung ditemui sejak hari pertama: mengelola aplikasi lewat **pacman**. Berbeda dengan sistem operasi lain yang mengandalkan toko aplikasi grafis atau file installer yang harus diunduh satu per satu, di sini urusan memasang, memperbarui, hingga menghapus perangkat lunak bisa saya selesaikan langsung dari terminal.
+Bagi saya sebagai pengguna Linux, ada satu hal yang hampir pasti langsung ditemui sejak hari pertama: mengelola aplikasi lewat **pacman**. Berbeda dengan sistem operasi lain yang mengandalkan toko aplikasi grafis atau file installer yang harus diunduh satu per satu, di sini urusan memasang, memperbarui, hingga menghapus perangkat lunak bisa saya selesaikan langsung dari terminal.
 
 Sekilas memang terlihat teknis dan mungkin sedikit mengintimidasi di awal. Namun, begitu saya memahami pola perintah dasarnya, cara kerja `pacman` justru terasa jauh lebih logis, cepat, dan mudah diingat dibandingkan harus mengklik banyak menu.
 
 ## Satu Perintah untuk Memasang dan Memperbarui
 
-Perintah pertama yang paling sering menemani aktivitas harian saya di **Radova OS** adalah flag `-S` (singkatan dari *Sync*). Fungsinya sederhana: mengunduh sekaligus memasang paket langsung dari repositori resmi.
+Perintah pertama yang paling sering menemani aktivitas harian saya adalah flag `-S` (singkatan dari *Sync*). Fungsinya sederhana: mengunduh sekaligus memasang paket langsung dari repositori resmi.
 
 ```bash
 sudo pacman -S nama_paket
@@ -39,11 +39,11 @@ Selain untuk memasang aplikasi baru, `-S` juga menjadi tulang punggung saat saya
 sudo pacman -Syu
 ```
 
-Di **Radova OS**, membiasakan diri menjalankan `pacman -Syu` sebelum memasang paket baru adalah langkah kecil yang penting. Dengan begitu, sistem saya tetap konsisten dan terhindar dari masalah ketidakcocokan versi dependensi.
+Membiasakan diri menjalankan `pacman -Syu` sebelum memasang paket baru adalah langkah kecil yang penting. Dengan begitu, sistem saya tetap konsisten dan terhindar dari masalah ketidakcocokan versi dependensi.
 
 ## Membersihkan Aplikasi Tanpa Meninggalkan Sisa
 
-Sama halnya dengan memasang, melepas aplikasi yang sudah tidak lagi terpakai di **Radova OS** juga bisa saya lakukan dengan cepat menggunakan flag `-R` (singkatan dari *Remove*).
+Sama halnya dengan memasang, melepas aplikasi yang sudah tidak lagi terpakai juga bisa saya lakukan dengan cepat menggunakan flag `-R` (singkatan dari *Remove*).
 
 ```bash
 sudo pacman -R nama_paket
@@ -61,7 +61,7 @@ Jika saya ingin lebih bersih lagi—termasuk menghapus file konfigurasi sistem y
 sudo pacman -Rns nama_paket
 ```
 
-Dengan dua pola dasar `-S` dan `-R` ini saja, sebagian besar kebutuhan harian saya dalam mengelola perangkat lunak di **Radova OS** sebenarnya sudah terpenuhi. Sederhana, efisien, dan memberi saya kendali penuh atas apa saja yang terpasang di dalam sistem.
+Dengan dua pola dasar `-S` dan `-R` ini saja, sebagian besar kebutuhan harian saya dalam mengelola perangkat lunak sebenarnya sudah terpenuhi. Sederhana, efisien, dan memberi saya kendali penuh atas apa saja yang terpasang di dalam sistem.
 
 ## Mencari dan Memeriksa Paket dengan `pacman -Q` dan `-Ss`
 
@@ -95,4 +95,8 @@ Untuk membersihkan cache dari paket yang sudah tidak lagi terpasang di sistem, s
 sudo pacman -Sc
 ```
 
-Pada awalnya, mengetik perintah seperti `-Syu`, `-Rns`, atau `-Ss` mungkin terasa sedikit asing. Namun setelah terbiasa, ritme kerja menggunakan `pacman` justru jauh lebih efisien dan memberi saya kendali penuh atas apa saja yang masuk dan keluar dari sistem operasi. Tanpa perlu membuka banyak jendela, seluruh perawatan sistem dapat saya selesaikan dalam hitungan detik.
+## Pengalaman yang Lebih Ringkas di Radova OS
+
+Pada awalnya, mengetik perintah seperti `-Syu`, `-Rns`, atau `-Ss` mungkin terasa sedikit asing. Namun setelah terbiasa, ritme kerja menggunakan `pacman` justru terasa sangat efisien dan memberi saya kendali penuh atas apa saja yang masuk dan keluar dari sistem operasi.
+
+Setiap distribusi Linux tentu punya keunggulan dan pendekatan masing-masing yang cocok untuk preferensi pengguna yang berbeda. Namun bagi saya pribadi, menggunakan **Radova OS** membuat pengalaman mengelola aplikasi dan merawat sistem terasa jauh lebih mudah dan praktis. Semua berjalan rapi, ringan, dan tanpa perlu membuka banyak jendela, seluruh perawatan sistem dapat saya selesaikan dalam hitungan detik.
