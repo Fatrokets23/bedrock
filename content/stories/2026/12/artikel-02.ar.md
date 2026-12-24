@@ -14,7 +14,9 @@ issue:
 - "comand"
 - "linux"
 terms: "لينكس"
-owner: "Rakha Herlambang"
+owner:
+- "rakha-herlambang"
+- "suyuthi-al-kautsar
 description: "التعرف على الأوامر الأساسية في لينكس"
 ---
 
