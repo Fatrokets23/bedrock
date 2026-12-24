@@ -19,84 +19,84 @@ owner: "Rakha Herlambang"
 description: "Cara mengistal aplikasi menggunakan pacman di linuk"
 ---
 
-# Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS
+# Getting to Know Pacman: A Practical Way to Manage Applications on Radova OS
 
-Bagi saya sebagai pengguna Linux, ada satu hal yang hampir pasti langsung ditemui sejak hari pertama: mengelola aplikasi lewat **pacman**. Berbeda dengan sistem operasi lain yang mengandalkan toko aplikasi grafis atau file installer yang harus diunduh satu per satu, di sini urusan memasang, memperbarui, hingga menghapus perangkat lunak bisa saya selesaikan langsung dari terminal.
+As a Linux user, there is one thing I almost certainly encounter from day one: managing applications with **pacman**. Unlike other operating systems that rely on graphical app stores or installer files that have to be downloaded one by one, here I can handle installing, updating, and removing software directly from the terminal.
 
-Sekilas memang terlihat teknis dan mungkin sedikit mengintimidasi di awal. Namun, begitu saya memahami pola perintah dasarnya, cara kerja `pacman` justru terasa jauh lebih logis, cepat, dan mudah diingat dibandingkan harus mengklik banyak menu.
+At first glance, it might look technical and perhaps a bit intimidating. However, once I understood the pattern behind its basic commands, the way `pacman` works actually felt far more logical, faster, and easier to remember than having to click through numerous menus.
 
-## Satu Perintah untuk Memasang dan Memperbarui
+## One Command to Install and Update
 
-Perintah pertama yang paling sering menemani aktivitas harian saya adalah flag `-S` (singkatan dari *Sync*). Fungsinya sederhana: mengunduh sekaligus memasang paket langsung dari repositori resmi.
+The first command that most frequently accompanies my daily workflow is the `-S` flag (short for *Sync*). Its function is simple: downloading and installing packages directly from the official repositories.
 
 ```bash
-sudo pacman -S nama_paket
+sudo pacman -S package_name
 ```
 
-Selain untuk memasang aplikasi baru, `-S` juga menjadi tulang punggung saat saya ingin menjaga sistem tetap mutakhir. Dengan menggabungkannya bersama flag `-y` (menyegarkan basis data paket) dan `-u` (memperbarui sistem), saya bisa menyinkronkan repositori sekaligus memperbarui seluruh aplikasi yang terpasang ke versi terbaru.
+In addition to installing new applications, `-S` is also the backbone when I want to keep my system up to date. By combining it with the `-y` flag (refreshing the package database) and `-u` (updating the system), I can synchronize the repositories and update all installed applications to their latest versions at once.
 
 ```bash
 sudo pacman -Syu
 ```
 
-Membiasakan diri menjalankan `pacman -Syu` sebelum memasang paket baru adalah langkah kecil yang penting. Dengan begitu, sistem saya tetap konsisten dan terhindar dari masalah ketidakcocokan versi dependensi.
+Getting into the habit of running `pacman -Syu` before installing a new package is a small but important step. That way, my system stays consistent and free from dependency version mismatch issues.
 
-## Membersihkan Aplikasi Tanpa Meninggalkan Sisa
+## Cleaning Up Applications Without Leaving Leftovers
 
-Sama halnya dengan memasang, melepas aplikasi yang sudah tidak lagi terpakai juga bisa saya lakukan dengan cepat menggunakan flag `-R` (singkatan dari *Remove*).
-
-```bash
-sudo pacman -R nama_paket
-```
-
-Meski praktis, perintah dasar di atas hanya menghapus paket utamanya saja. Sering kali, ada dependensi tambahan yang ikut terpasang saat pertama kali saya menginstal aplikasi tersebut, dan kini sudah tidak lagi dibutuhkan oleh program lain. Agar ikut terhapus dengan rapi, saya cukup menambahkan flag `-s`:
+Just like installing, removing applications that are no longer used can also be done quickly using the `-R` flag (short for *Remove*).
 
 ```bash
-sudo pacman -Rs nama_paket
+sudo pacman -R package_name
 ```
 
-Jika saya ingin lebih bersih lagi—termasuk menghapus file konfigurasi sistem yang ditinggalkan oleh aplikasi tersebut—saya bisa menggunakan kombinasi `-ns`:
+Although practical, the basic command above only removes the main package itself. Often, there are additional dependencies that were installed alongside the application and are no longer needed by any other program. To remove them cleanly as well, I simply add the `-s` flag:
 
 ```bash
-sudo pacman -Rns nama_paket
+sudo pacman -Rs package_name
 ```
 
-Dengan dua pola dasar `-S` dan `-R` ini saja, sebagian besar kebutuhan harian saya dalam mengelola perangkat lunak sebenarnya sudah terpenuhi. Sederhana, efisien, dan memberi saya kendali penuh atas apa saja yang terpasang di dalam sistem.
-
-## Mencari dan Memeriksa Paket dengan `pacman -Q` dan `-Ss`
-
-Sebelum memasang aplikasi, terkadang saya lupa nama pasti paketnya di dalam repositori. Untuk mencarinya di server repositori, saya menggunakan perintah `-Ss`:
+If I want an even cleaner removal—including deleting system configuration files left behind by the application—I can use the `-ns` combination:
 
 ```bash
-pacman -Ss kata_kunci
+sudo pacman -Rns package_name
 ```
 
-Sementara itu, untuk mengelola atau mengecek aplikasi yang **sudah terpasang** di komputer saya, saya menggunakan flag `-Q` (singkatan dari *Query*). Misalnya, untuk melihat semua daftar paket yang terpasang:
+With just these two basic patterns, `-S` and `-R`, most of my daily software management needs are already covered. It is simple, efficient, and gives me full control over what is installed on the system.
+
+## Searching and Checking Packages with `pacman -Q` and `-Ss`
+
+Before installing an application, I sometimes forget the exact name of the package in the repository. To search for it on the repository server, I use the `-Ss` command:
+
+```bash
+pacman -Ss keyword
+```
+
+Meanwhile, to manage or check applications that are **already installed** on my computer, I use the `-Q` flag (short for *Query*). For example, to view the complete list of installed packages:
 
 ```bash
 pacman -Q
 ```
 
-Atau jika saya ingin melihat paket apa saja yang sebenarnya adalah "paket yatim" (*orphan*)—yaitu dependensi lama yang sudah tidak dibutuhkan oleh aplikasi mana pun:
+Or if I want to see which packages are actually "orphan" packages—that is, old dependencies that are no longer required by any application:
 
 ```bash
 pacman -Qdt
 ```
 
-Jika ada daftar yang muncul dari perintah tersebut, saya bisa membersihkannya sekaligus agar ruang penyimpanan tetap lega.
+If a list shows up from that command, I can clean them all up at once to keep my storage space free.
 
-## Membersihkan Cache Paket dengan `pacman -Sc`
+## Clearing Package Cache with `pacman -Sc`
 
-Setiap kali saya mengunduh dan memasang aplikasi, `pacman` akan menyimpan file installer (cache) di dalam sistem. Hal ini berguna jika suatu saat saya perlu melakukan *downgrade* versi aplikasi, tetapi seiring waktu ukurannya bisa membengkak.
+Every time I download and install an application, `pacman` stores the installer files (cache) on the system. This is useful if I ever need to *downgrade* an application's version, but over time its size can bloat.
 
-Untuk membersihkan cache dari paket yang sudah tidak lagi terpasang di sistem, saya menggunakan:
+To clear the cache of packages that are no longer installed on the system, I use:
 
 ```bash
 sudo pacman -Sc
 ```
 
-## Pengalaman yang Lebih Ringkas di Radova OS
+## A Streamlined Experience on Radova OS
 
-Pada awalnya, mengetik perintah seperti `-Syu`, `-Rns`, atau `-Ss` mungkin terasa sedikit asing. Namun setelah terbiasa, ritme kerja menggunakan `pacman` justru terasa sangat efisien dan memberi saya kendali penuh atas apa saja yang masuk dan keluar dari sistem operasi.
+At first, typing commands like `-Syu`, `-Rns`, or `-Ss` might feel a bit unfamiliar. However, once I got used to it, the workflow of using `pacman` actually felt very efficient and gave me full control over what goes into and out of the operating system.
 
-Setiap distribusi Linux tentu punya keunggulan dan pendekatan masing-masing yang cocok untuk preferensi pengguna yang berbeda. Namun bagi saya pribadi, menggunakan **Radova OS** membuat pengalaman mengelola aplikasi dan merawat sistem terasa jauh lebih mudah dan praktis. Semua berjalan rapi, ringan, dan tanpa perlu membuka banyak jendela, seluruh perawatan sistem dapat saya selesaikan dalam hitungan detik.
+Every Linux distribution certainly has its own strengths and approaches suited to different user preferences. For me personally, however, using **Radova OS** makes the experience of managing applications and maintaining the system feel much easier and more practical. Everything runs neatly and lightly, and without needing to open multiple windows, I can finish all system maintenance in a matter of seconds.
