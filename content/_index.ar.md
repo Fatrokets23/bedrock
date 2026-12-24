@@ -41,17 +41,6 @@ rail_1:
           src: "apps/gitkraken.png"
         - name: "Visual Studio Code"
           src: "apps/vscode.png"
-    - type: "Desktop"
-      name: "كومودو"
-      lead: "نظام التدقيق الأمني واختبار الاختراق"
-      icon: "ph-desktop"
-      desc:
-        - "مزود بتطبيقات متكاملة لاختبار الاختراق المكثف وتنفيذ سيناريوهات الهجوم بدقة عبر مختلف البنى التحتية."
-      path:
-        - name: "استكشف"
-          link: "/core"
-        - name: "تنزيل"
-          link: "/download/desktop"
     - type: "Server"
       name: "أندالاس"
       lead: "نظام أتمتة المعارض والأرشيفات والمكتبات والمتاحف"
@@ -61,19 +50,6 @@ rail_1:
       path:
         - name: "استكشف"
           link: "/server"
-        - name: "تنزيل العميل"
-          link: "/download/desktop"
-        - name: "تنزيل الخادم"
-          link: "/download/desktop"
-    - type: "Desktop"
-      name: "أوكيناوا"
-      lead: "نظام أتمتة الأعمال الصغيرة"
-      icon: "ph-hard-drives"
-      desc:
-        - "نظام تشغيل موثوق مصمم خصيصًا لدعم عمليات أعمالك بكفاءة واستقرار وأمان."
-      path:
-        - name: "استكشف"
-          link: "/cloud/public-cloud"
         - name: "تنزيل العميل"
           link: "/download/desktop"
         - name: "تنزيل الخادم"

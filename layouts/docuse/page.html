@@ -43,7 +43,13 @@
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
-    {{ end }}
+    {{- end -}}
+
+    {{- with resources.Get "script/model/docuse/article.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse-article.css" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+        <link id="page-css-article" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+    {{- end -}}
 
     {{- with resources.Get "script/model/docuse/defe.js" -}}
         {{- $jsx := . -}}
