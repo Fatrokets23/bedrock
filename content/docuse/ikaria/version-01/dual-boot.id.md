@@ -50,7 +50,7 @@ Lalu setelah masuk instalasi, ketik "radova-install" untuk memulai penginstalan
 
 ## Langkah ketiga
 Setelah anda mengetik "radova-install" anda akan diminta penyimpanan pc atau laptop yang akan anda gunakan untuk instalasi Radova. Anda pilih partisi atau penyimpanan yang telah anda buat tadi
-![pemilihan free space](pemilihan-free-space.jpeg)
+![pemilihan free space](pemilihan-free-space-dual-boot.jpeg)
 
 ## Langkah keempat
 Setelah itu, anda mengisi username untuk Linux Radova anda
