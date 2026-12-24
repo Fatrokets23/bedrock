@@ -14,8 +14,8 @@ issue:
   - "comand"
   - "linux"
 terms: "linux"
-owner: "Rakha Herlambang"
-description: "Mengenal perintah perintah dasar di linux"
+owner: "rakha-herlambang"
+description: "A practical beginner's guide to basic terminal commands on Linux (including Radova OS), covering everything from navigating directories to managing daily files quickly and efficiently."
 ---
 # Getting to Know Basic Terminal Commands A Practical Guide for Radova OS Users
 
