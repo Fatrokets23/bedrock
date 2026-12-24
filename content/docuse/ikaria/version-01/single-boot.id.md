@@ -15,6 +15,28 @@ owner: "Gibran Zizzami"
 description: "Modul ini akan menjelaskan panduan cara instalasi penuh Linux Radova tanpa ada sistem operasi lain"
 ---
 
+## Persiapan
+Untuk download iso Linux Radova anda bisa mengakses ke website [radova](https://radova.org/) lalu klik tombol download.
+![link download](link-download.jpeg)
+
+Tahapan selanjutnya adalah membuat free space atau lokasi penyimpanan. Tahapan ini akan membuat ruang penyimpanan yang akan digunakan untuk instalasi Linux Radova. Ketik "Disk Management" di menu start dan pilih opsi "Create and format hard disk partitions".
+![disk management](ketik-disk-management.jpg)
+
+tampilan saat sudah masuk ke disk management seperti gambar di bawah.
+![tampilan awal](tampilan-awal-disk-management.jpg)
+
+Jika windows anda menggunakan bitlocker, dimatikan terlebih dahulu. Setelah itu, klik kanan pada partisi atau lokasi penyimpanan yang anda pilih lalu klik opsi "shrink volume".
+![shrink volume](shrink-volume.jpg)
+
+akan muncul tampilan seperti ini
+![tampilan shrink volume](tampilan-shrink-volume.jpg)
+
+Lalu anda isi jumlah partisi atau penyimpanan yang anda inginkan pada bagian "enter the amount of space to shrink in MB", total minimum partisi atau penyimpanan Linux Radova ini adalah 20GB. Total partisi atau penyimpanan ini yang nanti akan anda gunakan untuk Linux Radova anda.
+![contoh total partisi](contoh-total-partisi.jpg)
+
+Hasil dari shrink volume anda akan muncul seperti ini. Bagian unallocated itu adalah hasil dari shrink yang anda buat
+![selesai shrink volume](tampilan-selesai-shrink-volume.jpg)
+
 ## Langkah pertama
 Masuk ke instalasi radova dengan memilih menu Radova install menu (X86_64, UEFI) seperti gambar di bawah
 ![tampilan awal](tampilan-awal.jpg)
