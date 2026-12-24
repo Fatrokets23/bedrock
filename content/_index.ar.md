@@ -1,7 +1,7 @@
 ---
 title: "Radova Release Chapters"
 heros:
-    lead_bold: Just As Simple 
+    lead_bold: Just As Simple
     lead_base: As That
     feat:
         darks: home-dark.png
@@ -9,14 +9,14 @@ heros:
     action_1:
         name: تنزيل رادوفا
         icon: ph-rocket-launch
-        link: https://test.coma
+        link: https://test.com
     action_2:
         name: استكشف الرادوفيين
         icon: ph-users
         link: https://test.com 
     init: init 1
     peel: RADOVA LINUX
-    desc: "تأتي «رادوفا لينكس» بابتكار واحد يوفر الخفة والاستقرار والمرونة، ويمنحك الراحة والسهولة."
+    desc: تأتي رادوفا لينكس بابتكار واحد يوفر الخفة والاستقرار والمرونة، ويمنحك الراحة والسهولة.
 lead_1:
     lead_bold: No Single Blueprint
     lead_base: Fits Every Need
@@ -30,7 +30,7 @@ rail_1:
       lead: "الاستخدام الشخصي اليومي"
       icon: "ph-desktop"
       desc:
-        - "استمتع بنظام تشغيل بسيط وخفيف، يتيح لك وصولًا سهلًا إلى مختلف تطبيقات المصدر المفتوح وسلاسل الأدوات الشائعة."
+        - استمتع بنظام تشغيل بسيط وخفيف، يتيح لك وصولًا سهلًا إلى مختلف تطبيقات المصدر المفتوح وسلاسل الأدوات الشائعة.
       path:
         - name: "استكشف"
           link: "/download/desktop"
@@ -46,20 +46,18 @@ rail_1:
       lead: "نظام التدقيق الأمني واختبار الاختراق"
       icon: "ph-desktop"
       desc:
-        - "استمتع بنظام التشغيل نفسه بدءًا من مرحلة التطوير وحتى النشر، مع الحد الأدنى من مخاطر ثغرات الهجوم."
+        - "مزود بتطبيقات متكاملة لاختبار الاختراق المكثف وتنفيذ سيناريوهات الهجوم بدقة عبر مختلف البنى التحتية."
       path:
         - name: "استكشف"
           link: "/core"
         - name: "تنزيل"
           link: "/download/desktop"
-
     - type: "Server"
       name: "أندالاس"
       lead: "نظام أتمتة المعارض والأرشيفات والمكتبات والمتاحف"
       icon: "ph-hard-drives"
       desc:
-        - "نفّذ مختلف أعمالك بسرعة وكفاءة وسهولة."
-        - "متكامل مسبقًا مع مجموعة متنوعة من أفضل الخدمات المفتوحة المصدر والتجارية، بما في ذلك «PostgreSQL» و«Ceph» و«Kubernetes»."
+        - "نظام تشغيل متكامل مسبقًا مع مجموعة متنوعة من أفضل الخدمات المفتوحة المصدر والتجارية، بما في ذلك PostgreSQL وCeph وKubernetes."
       path:
         - name: "استكشف"
           link: "/server"
@@ -67,13 +65,12 @@ rail_1:
           link: "/download/desktop"
         - name: "تنزيل الخادم"
           link: "/download/desktop"
-
     - type: "Desktop"
       name: "أوكيناوا"
       lead: "نظام أتمتة الأعمال الصغيرة"
       icon: "ph-hard-drives"
       desc:
-        - "صور نظام جاهزة للاستخدام لمختلف مزودي الخدمات السحابية، مع أساس نظام معزز أمنيًا."
+        - "نظام تشغيل موثوق مصمم خصيصًا لدعم عمليات أعمالك بكفاءة واستقرار وأمان."
       path:
         - name: "استكشف"
           link: "/cloud/public-cloud"
@@ -81,26 +78,6 @@ rail_1:
           link: "/download/desktop"
         - name: "تنزيل الخادم"
           link: "/download/desktop"
-
-    - type: "Desktop"
-      name: "نيكوريا"
-      lead: "أخبرنا بما تحتاج إليه."
-      icon: "ph-table"
-      desc:
-        - "استمتع بنظام التشغيل نفسه من مرحلة التطوير حتى النشر، مع الحد الأدنى من الثغرات الأمنية."
-      path:
-        - name: "قدّم فكرتك"
-          link: "/core"
-
-    - type: "Desktop"
-      name: "نيكويا"
-      lead: "أخبرنا بما تحتاج إليه."
-      icon: "ph-table"
-      desc:
-        - "استمتع بنظام التشغيل نفسه من مرحلة التطوير حتى النشر، مع الحد الأدنى من الثغرات الأمنية."
-      path:
-        - name: "قدّم فكرتك"
-          link: "/core"
 lead_2:
     lead_bold: Four Core Pillars Built
     lead_base: Into One Linux system
@@ -113,13 +90,13 @@ feat_1:
       desc: نظام تشغيل خفيف مصمم خصيصًا للأجهزة ذات المواصفات المحدودة، ومناسب لك إذا كنت تبحث عن نظام بسيط ومريح للاستخدام في الأنشطة اليومية.
     - iter: "٠٢"
       lead: التحصين
-      desc: يحمي نظامك وبياناتك المهمة عبر أمان نواة لينكس وضوابط الوصول الصارمة.
+      desc: يحمي نظامك وبياناتك المهمة من خلال أمان نواة لينكس الموثوق وضوابط الوصول الصارمة للحفاظ على الخصوصية والراحة أثناء العمل.
     - iter: "٠٣"
       lead: الطواعية
-      desc: حر التخصيص من المظهر إلى الوظائف، ليصبح الجهاز ملكك بالكامل.
+      desc: حر التخصيص من المظهر إلى الوظائف الأساسية للنظام، مما يتيح لك ضبط جهازك وفق أسلوب عملك ليكون مريحًا ومملوكًا لك بالكامل.
     - iter: "٠٤"
       lead: الوقاية
-      desc: احمِ خصوصيتك وجميع ملفاتك المهمة على لينكس بأقصى درجات الحماية.
+      desc: احمِ خصوصيتك وجميع بياناتك في بيئة لينكس بطبقات حماية قصوى، لضمان بقاء كل بياناتك آمنة وتحت سيطرتك في الاستخدام اليومي.
 rice_1:
   label: "Radova desktop preview"
   preload: "metadata"
@@ -130,7 +107,7 @@ rice_1:
     url: "https://github.com/almuhdilkarim/"
 feat_2:
     lead_bold: Keep It,
-    lead_base: Simple Stupid
+    lead_base: Simple Stupid.
     head: APPLICATION 
     foot: FROM MULTIPLE SOURCE
     iter: "03"
@@ -160,6 +137,5 @@ feat_2:
           stat: false
           desc: استخدم صور نظام جاهزة لتسهيل التثبيت واستعادة الجهاز في غضون دقائق.
 
-    
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---

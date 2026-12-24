@@ -35,6 +35,7 @@
                                 <h3 class="fw-500 xs:text-lg">{{ $item.name }}</h3>
                                 <p>Chapter</p>
                             </div>
+
                             {{- with $item.lead -}}
                                 <h4 class="fw-400 xs:text-xl xs:mb-3 md:text-2xl">{{ . }}</h4>
                             {{- end -}}
@@ -43,6 +44,7 @@
                                 <p class="xs:text-md xs:mb-4">{{ . }}</p>
                             {{- end -}}
 
+                            {{/*
                             {{- with $item.path -}}
                                 {{- range . -}}
                                     <div class="inline-flex xs:mr-6">
@@ -53,6 +55,7 @@
                                     </div>
                                 {{- end -}}
                             {{- end -}}
+                            */}}
 
                             {{- with $item.apps -}}
                                 <p class="apps flex flex-wrap justify-start xs:gap-3 xs:mt-4">
@@ -60,14 +63,7 @@
                                         {{- $src := strings.TrimPrefix "/" .src -}}
                                         {{- $appImg := $page.Resources.Get $src | default (resources.Get $src) -}}
                                         {{- if $appImg -}}
-                                            <img
-                                                src="{{ $appImg.RelPermalink }}"
-                                                alt="{{ .name }}"
-                                                title="{{ .name }}"
-                                                width="32"
-                                                height="32"
-                                                loading="lazy"
-                                                decoding="async">
+                                            <img src="{{ $appImg.RelPermalink }}" alt="{{ .name }}" title="{{ .name }}" width="32" height="32" loading="lazy" decoding="async">
                                         {{- end -}}
                                     {{- end -}}
                                 </p>

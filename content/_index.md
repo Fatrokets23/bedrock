@@ -46,7 +46,7 @@ rail_1:
       lead: "Security Audit and Penetration Testing System"
       icon: "ph-desktop"
       desc:
-        - "Enjoy the same operating system from development to deployment, with a minimal risk of attack surfaces."
+        - "Equipped with comprehensive applications for aggressive penetration testing and precise execution of attack scenarios across various infrastructures."
       path:
         - name: "Explore"
           link: "/core"
@@ -57,8 +57,7 @@ rail_1:
       lead: "Gallery, Archive, Library, and Museum Automation System"
       icon: "ph-hard-drives"
       desc:
-        - "Run your various tasks quickly, efficiently, and easily."
-        - "Pre-integrated with the best open source and commercial services, including PostgreSQL, Ceph, and Kubernetes."
+        - "An operating system pre-integrated with the best open source and commercial services, including PostgreSQL, Ceph, and Kubernetes."
       path:
         - name: "Explore"
           link: "/server"
@@ -71,7 +70,7 @@ rail_1:
       lead: "Small Business Automation System"
       icon: "ph-hard-drives"
       desc:
-        - "Ready-to-use images for various cloud providers with a hardened system foundation."
+        - "A reliable operating system specifically designed to support your business operations efficiently, stably, and securely."
       path:
         - name: "Explore"
           link: "/cloud/public-cloud"
@@ -79,24 +78,6 @@ rail_1:
           link: "/download/desktop"
         - name: "Download Server"
           link: "/download/desktop"
-    - type: "Desktop"
-      name: "NICORIA"
-      lead: "Tell Us What You Need"
-      icon: "ph-table"
-      desc:
-        - "Enjoy the same OS from development to deployment, with minimal security vulnerabilities."
-      path:
-        - name: "Submit Your Idea"
-          link: "/core"
-    - type: "Desktop"
-      name: "NICOYA"
-      lead: "Tell Us What You Need"
-      icon: "ph-table"
-      desc:
-        - "Enjoy the same OS from development to deployment, with minimal security vulnerabilities."
-      path:
-        - name: "Submit Your Idea"
-          link: "/core"
 lead_2:
     lead_bold: Four Core Pillars Built
     lead_base: Into One Linux system
@@ -109,13 +90,13 @@ feat_1:
       desc: A lightweight operating system specifically designed for devices with limited specifications, ideal if you are looking for a simple and comfortable system for daily activities.
     - iter: "02"
       lead: Hardening
-      desc: Protects your system and critical data with Linux kernel security and strict access controls.
+      desc: Protects your system and critical data through reliable Linux kernel security and strict access controls to safeguard privacy and comfort while working.
     - iter: "03"
       lead: Hackable
-      desc: Freely customizable from appearance to functionality, making the device completely yours.
+      desc: Freely customizable from appearance to core system functions, allowing you to configure your device to match your workflow so it is comfortable and completely yours.
     - iter: "04"
       lead: Prevention
-      desc: Protect your privacy and all your important files on Linux with maximum protection.
+      desc: Protect your privacy and all your data in the Linux ecosystem with maximum layers of protection, ensuring all data remains safe and under control in daily use.
 rice_1:
   label: "Radova desktop preview"
   preload: "metadata"
@@ -156,6 +137,5 @@ feat_2:
           stat: false
           desc: Use ready-made system images to simplify installation and device recovery in minutes.
 
-    
-description: "Official Radova Linux release list based on Japanese archipelago chapters with LTS support and monthly security updates."
+description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---

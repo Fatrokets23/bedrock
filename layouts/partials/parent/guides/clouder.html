@@ -2,7 +2,7 @@
 <section class="library xs:py-8 md:py-12" aria-label="Manual Index">
     <div class="wrap">
         <div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4 xs:mb-8">
-            <span class="kicker ff-mono uppercase fw-700 xs:text-xs">02 // MANUAL INDEX</span>
+            <span class="kicker ff-mono uppercase fw-700 xs:text-xs">02 // CONTAINERIZATION PACKAGE</span>
             <span class="meta-count ff-mono uppercase xs:text-xss">A–Z Guides</span>
         </div>
 
@@ -17,7 +17,6 @@
                     <button type="button" class="alpha-btn ff-mono uppercase fw-600 xs:py-1 xs:px-3 xs:text-xss" data-manual-letter="all" aria-pressed="true">
                         All
                     </button>
-
                     {{- with site.GetPage "/clouder" -}}{{ range .Sections }}
                         <button type="button" class="alpha-btn ff-mono uppercase fw-600 xs:py-1 xs:px-2 xs:text-xss" aria-pressed="false">
                             {{ .File.ContentBaseName }}
@@ -29,7 +28,7 @@
             {{- with site.GetPage "/clouder" -}}
             <div class="manual-body xs:col-span-1 lg:col-span-8">
                 <ul id="manual-list" class="index-list">
-                    {{ range .Sections }}
+                    {{- range .Sections -}}
                     <li data-letter="">
                         <a class="row-link flex items-center justify-between xs:gap-4 xs:py-4" href="{{ .RelPermalink }}">
                             <span class="manual-info flex items-center xs:gap-4">
