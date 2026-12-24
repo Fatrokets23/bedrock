@@ -1,6 +1,7 @@
 ---
 title: "Comodo"
 layout: "mids"
+sorts: 2
 heros:
     lead_bold: Chapter Comodo,
     lead_base: Documentation
