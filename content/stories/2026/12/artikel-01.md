@@ -18,26 +18,73 @@ terms: "traditional"
 owner: "Ahmad Bayhaqi"
 description: "A practical guide to managing network interfaces, configuring nftables firewalls, and securing remote access on Radova Linux."
 ---
-## Ganti Suasana Desktop Tanpa Ribet
 
-Kita sering kali merasa kurang puas dengan tampilan laptop atau komputer bawaan saat baru selesai diinstal. Biasanya, hal pertama yang dilakukan adalah mengganti wallpaper agar layar terlihat lebih menarik dan nyaman untuk bekerja maupun belajar dalam waktu lama.
+# Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS
 
-Meskipun mengganti latar belakang layar adalah hal yang umum di setiap sistem operasi, pengalaman menggunakan Noctalia di Radova OS terasa lebih praktis dan tidak merepotkan.
+Bagi pengguna baru **Radova OS**, ada satu hal yang hampir pasti langsung ditemui sejak hari pertama: mengelola aplikasi lewat **pacman**. Berbeda dengan sistem operasi lain yang mengandalkan toko aplikasi grafis atau file installer yang harus diunduh satu per satu, di sini urusan memasang, memperbarui, hingga menghapus perangkat lunak bisa diselesaikan langsung dari terminal.
 
-Salah satu kelebihannya adalah kemudahan akses dan kesederhanaan antarmukanya. Kamu tidak perlu membuka menu berlapis atau menggunakan terminal hanya untuk mengganti suasana layar. Semuanya terkumpul dalam satu tempat: cukup arahkan kursor ke area kosong pada panel atas (sidebar), lakukan klik kanan, lalu pilih Settings untuk membuka jendela konfigurasi sistem.
+Sekilas memang terlihat teknis dan mungkin sedikit mengintimidasi di awal. Namun, begitu kita memahami pola perintah dasarnya, cara kerja `pacman` justru terasa jauh lebih logis, cepat, dan mudah diingat dibandingkan harus mengklik banyak menu.
 
-Setelah jendela pengaturan terbuka, pilih tab User pada menu navigasi untuk mengakses pengaturan profil dan tampilan desktop. Antarmukanya yang bersih membuat pengguna baru maupun yang sudah berpengalaman dapat memahaminya dengan cepat. Sebelum melanjutkan, pastikan gambar yang ingin digunakan sudah tersimpan di folder lokal seperti Pictures, Images, atau Wallpaper agar mudah ditemukan.
+## Satu Perintah untuk Memasang dan Memperbarui
 
-Di dalam menu User, kamu dapat menelusuri galeri wallpaper yang tersedia atau mengambil foto dari folder lokal. Pilih gambar yang diinginkan, dan Noctalia akan langsung menerapkannya sebagai latar belakang desktop Radova OS.
+Perintah pertama yang paling sering menemani aktivitas harian kita di **Radova OS** adalah flag `-S` (singkatan dari *Sync*). Fungsinya sederhana: mengunduh sekaligus memasang paket langsung dari repositori resmi.
+```
+    sudo pacman -S nama_paket
+```
+Selain untuk memasang aplikasi baru, `-S` juga menjadi tulang punggung saat kita ingin menjaga sistem tetap mutakhir. Dengan menggabungkannya bersama flag `-y` (menyegarkan basis data paket) dan `-u` (memperbarui sistem), kita bisa menyinkronkan repositori sekaligus memperbarui seluruh aplikasi yang terpasang ke versi terbaru.
+```
+    sudo pacman -Syu
+```
+Di **Radova OS**, membiasakan diri menjalankan `pacman -Syu` sebelum memasang paket baru adalah langkah kecil yang penting. Dengan begitu, sistem tetap konsisten dan terhindar dari masalah ketidakcocokan versi dependensi.
 
-Sering kali gambar yang bagus tidak langsung pas saat dipasang karena terpotong atau terlihat meregang. Di sinilah fleksibilitas penyesuaian dari Noctalia sangat membantu.
+## Membersihkan Aplikasi Tanpa Meninggalkan Sisa
 
-Noctalia menyediakan enam pilihan posisi dan skala gambar yang bisa disesuaikan. Pada sisi kanan panel pengaturan, tepat di samping pilihan mode tema (Dark, Light, dan Auto), terdapat menu dropdown untuk mengatur posisi tersebut. Penempatan ini memudahkan kamu menyesuaikan wallpaper dengan tema layar secara langsung tanpa perlu berpindah tab.
+Sama halnya dengan memasang, melepas aplikasi yang sudah tidak lagi terpakai di **Radova OS** juga bisa dilakukan dengan cepat menggunakan flag `-R` (singkatan dari *Remove*).
+```
+    sudo pacman -R nama_paket
+```
+Meski praktis, perintah dasar di atas hanya menghapus paket utamanya saja. Sering kali, ada dependensi tambahan yang ikut terpasang saat pertama kali kita menginstal aplikasi tersebut, dan kini sudah tidak lagi dibutuhkan oleh program lain. Agar ikut terhapus dengan rapi, kita cukup menambahkan flag `-s`:
+```
+    sudo pacman -Rs nama_paket
+```
+Jika ingin lebih bersih lagi—termasuk menghapus file konfigurasi sistem yang ditinggalkan oleh aplikasi tersebut—kita bisa menggunakan kombinasi `-ns`:
+```
+    sudo pacman -Rns nama_paket
+```
+Dengan dua pola dasar `-S` dan `-R` ini saja, sebagian besar kebutuhan harian dalam mengelola perangkat lunak di **Radova OS** sebenarnya sudah terpenuhi. Sederhana, efisien, dan memberi kita kendali penuh atas apa saja yang terpasang di dalam sistem.
 
-Jika kamu lebih menyukai tampilan layar yang bersih dan minimalis tanpa gambar, Noctalia juga menyediakan opsi latar belakang warna solid.
+Namun, perintah dasar di atas hanya menghapus paket utamanya saja. Agar dependensi yang ikut terpasang bersama aplikasi tersebut—dan tidak lagi dibutuhkan oleh aplikasi lain—juga ikut dibersihkan, tambahkan flag `-s`:
 
-Caranya sama: pastikan kamu masih berada di menu User, lalu klik ikon pensil, tinta, atau palet warna di bagian atas panel pengaturan untuk beralih ke mode pemilihan warna.
+    sudo pacman -Rs nama_paket
 
-Panel pemilih warna (color picker) akan langsung muncul. Kamu bebas memilih warna apa pun mulai dari warna pastel yang tenang, abu-abu gelap, hingga warna cerah sesuai kebutuhan dan suasana hati.
+Jika ingin sekalian menghapus file konfigurasi sistem yang ditinggalkan oleh aplikasi tersebut agar sistem benar-benar bersih, gunakan kombinasi `-ns`:
 
-Pada akhirnya, detail kecil seperti inilah yang membuat Radova OS terasa personal dan nyaman digunakan sehari-hari. Tanpa perlu memasang aplikasi tambahan, kamu sudah memiliki kendali penuh untuk menata ruang kerja digital sesuai selera.
+    sudo pacman -Rns nama_paket
+
+## Mencari dan Memeriksa Paket dengan `pacman -Q` dan `-Ss`
+
+Sebelum memasang aplikasi, terkadang kita lupa nama pasti paketnya di dalam repositori. Untuk mencarinya di server repositori, gunakan perintah `-Ss`:
+
+    pacman -Ss kata_kunci
+
+Sementara itu, untuk mengelola atau mengecek aplikasi yang **sudah terpasang** di komputer kita, gunakan flag `-Q` (singkatan dari *Query*). Misalnya, untuk melihat semua daftar paket yang terpasang:
+
+    pacman -Q
+
+Atau jika ingin melihat paket apa saja yang sebenarnya adalah "paket yatim" (*orphan*)—yaitu dependensi lama yang sudah tidak dibutuhkan oleh aplikasi mana pun:
+
+    pacman -Qdt
+
+Jika ada daftar yang muncul dari perintah tersebut, kita bisa membersihkannya sekaligus agar ruang penyimpanan tetap lega.
+
+## Membersihkan Cache Paket dengan `pacman -Sc`
+
+Setiap kali kita mengunduh dan memasang aplikasi, `pacman` akan menyimpan file installer (cache) di dalam sistem. Hal ini berguna jika suatu saat kita perlu melakukan *downgrade* versi aplikasi, tetapi seiring waktu ukurannya bisa membengkak.
+
+Untuk membersihkan cache dari paket yang sudah tidak lagi terpasang di sistem, gunakan:
+
+    sudo pacman -Sc
+
+## Penutup
+
+Pada awalnya, mengetik perintah seperti `-Syu`, `-Rns`, atau `-Ss` mungkin terasa sedikit asing. Namun setelah terbiasa, ritme kerja menggunakan `pacman` justru jauh lebih efisien dan memberi kita kendali penuh atas apa saja yang masuk dan keluar dari sistem operasi. Tanpa perlu membuka banyak jendela, seluruh perawatan sistem dapat selesai dalam hitungan detik.
