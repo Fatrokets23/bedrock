@@ -1,0 +1,32 @@
+{{- $fallback := "/fallback/course.jpg" | relURL -}}
+{{- $cover := $fallback -}}
+{{- $alt := .Title -}}
+{{- $caption := "" -}}
+
+{{- with .Params.feat -}}
+    {{- with .file -}}
+        {{- with or ($.Resources.GetMatch .) ($.Parent.Resources.GetMatch .) (resources.Get .) -}}
+            {{- $cover = .RelPermalink -}}
+        {{- end -}}
+    {{- end -}}
+    {{- with .desc -}}{{- $alt = . -}}{{- end -}}
+    {{- with .capt -}}{{- $caption = . -}}{{- end -}}
+{{- end -}}
+
+{{- if eq $cover $fallback -}}
+    {{- with .Params.meta -}}
+        {{- with .file -}}
+            {{- with or ($.Resources.GetMatch .) ($.Parent.Resources.GetMatch .) (resources.Get .) -}}
+                {{- $cover = .RelPermalink -}}
+            {{- end -}}
+        {{- end -}}
+        {{- if not $caption -}}{{- with .capt -}}{{- $caption = . -}}{{- end -}}{{- end -}}
+    {{- end -}}
+{{- end -}}
+
+<figure class="up-banner xs:mb-6 md:mb-8">
+    <img class="block w-full" src="{{ $cover }}" alt="{{ $alt }}" loading="eager" decoding="async">
+    {{- with $caption -}}
+        <figcaption class="banner-capt ff-mono xs:py-2 xs:px-3 xs:text-xss">{{ . }}</figcaption>
+    {{- end -}}
+</figure>
