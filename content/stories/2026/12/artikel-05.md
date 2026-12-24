@@ -9,13 +9,13 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "Cara Menggunakan Noctalia Plugins"
+title: "How to Use Noctalia Plugins"
 issue:
   - "noctalia"
   - "plugins"
 terms: "dekstop"
-owner: "Rakha Herlambang"
-description: "Cara menggunakan plugins di noctalia"
+owner: "rakha-herlambang"
+description: "A practical guide on how to find, install, enable, and manage plugin updates in Noctalia—both through the settings menu and terminal commands—to keep your Radova OS experience neat and safe."
 ---
 
 # How to Use Noctalia Plugins
