@@ -9,14 +9,14 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS"
+title: "Getting to Know Pacman: A Practical Way to Manage Applications on Radova OS"
 issue:
   - "linux"
   - "comand"
   - "pacman"
 terms: "package manager"
 owner: "Rakha Herlambang"
-description: "Cara mengistal aplikasi menggunakan pacman di linuk"
+description: "A practical beginner's guide on how to search, install, update, and remove applications using pacman on Linux (including Radova OS) quickly and cleanly right from the terminal."
 ---
 
 # Getting to Know Pacman: A Practical Way to Manage Applications on Radova OS
