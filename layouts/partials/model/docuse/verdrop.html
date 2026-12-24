@@ -1,0 +1,85 @@
+{{- $root := site.GetPage "/docuse" -}}
+{{- $chapters := slice -}}
+{{- with $root -}}{{- $chapters = .Sections -}}{{- end -}}
+
+{{- $chapter := . -}}
+{{- $version := false -}}
+{{- if and .Parent (ne .Parent $root) -}}
+    {{- if and .Parent.Parent (ne .Parent.Parent $root) -}}
+        {{- $chapter = .Parent.Parent -}}
+        {{- $version = .Parent -}}
+    {{- else -}}
+        {{- $chapter = .Parent -}}
+        {{- $version = . -}}
+    {{- end -}}
+{{- end -}}
+
+{{- $versions := $chapter.Sections -}}
+{{- $verLabel := "Version" -}}
+{{- with $version -}}{{- $verLabel = .LinkTitle -}}{{- end -}}
+
+<div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4 xs:mb-6">
+    {{- /* Kiri: Dropdown pilih Chapter */ -}}
+    {{- if $chapters -}}
+        <div class="ver-drop relative">
+            <button
+                type="button"
+                class="chap-btn kicker inline-flex items-center ff-mono uppercase fw-700 xs:gap-2 xs:py-2 xs:text-xs"
+                data-drop-toggle="doc-chap-menu"
+                aria-expanded="false"
+                aria-controls="doc-chap-menu"
+            >
+                <span>DOC // {{ $chapter.LinkTitle }}</span>
+                <i class="ph ph-caret-down caret xs:text-xs" aria-hidden="true"></i>
+            </button>
+
+            <ul id="doc-chap-menu" class="ver-menu absolute left-0 z-30 hidden" role="menu">
+                <li class="ver-label ff-mono uppercase fw-700 xs:px-3 xs:py-2 xs:text-xss">Chapters</li>
+                {{- range $chapters -}}
+                    <li>
+                        <a
+                            class="ver-opt flex items-center justify-between capitalize fw-600 xs:gap-4 xs:py-2 xs:px-3 xs:text-xs"
+                            href="{{ .RelPermalink }}"
+                            {{- if eq . $chapter }} aria-current="true"{{- end }}
+                        >
+                            <span>{{ .LinkTitle }}</span>
+                            {{- if .Sections -}}<span class="ver-meta ff-mono xs:text-xss">{{ len .Sections }}v</span>{{- end -}}
+                        </a>
+                    </li>
+                {{- end -}}
+            </ul>
+        </div>
+    {{- end -}}
+
+    {{- /* Kanan: Dropdown pilih Version */ -}}
+    {{- if $versions -}}
+        <div class="ver-drop relative">
+            <button
+                type="button"
+                class="ver-btn inline-flex items-center ff-mono uppercase fw-600 xs:gap-2 xs:py-2 xs:px-3 xs:text-xs"
+                data-drop-toggle="doc-ver-menu"
+                aria-expanded="false"
+                aria-controls="doc-ver-menu"
+            >
+                <span>{{ $verLabel }}</span>
+                <i class="ph ph-caret-down caret xs:text-xs" aria-hidden="true"></i>
+            </button>
+
+            <ul id="doc-ver-menu" class="ver-menu absolute right-0 z-30 hidden" role="menu">
+                <li class="ver-label ff-mono uppercase fw-700 xs:px-3 xs:py-2 xs:text-xss">Versions</li>
+                {{- range $versions -}}
+                    <li>
+                        <a
+                            class="ver-opt flex items-center justify-between capitalize fw-600 xs:gap-4 xs:py-2 xs:px-3 xs:text-xs"
+                            href="{{ .RelPermalink }}"
+                            {{- if and $version (eq . $version) }} aria-current="true"{{- end }}
+                        >
+                            <span>{{ .LinkTitle }}</span>
+                            {{- if and $version (eq . $version) -}}<i class="ph ph-check xs:text-xs" aria-hidden="true"></i>{{- end -}}
+                        </a>
+                    </li>
+                {{- end -}}
+            </ul>
+        </div>
+    {{- end -}}
+</div>

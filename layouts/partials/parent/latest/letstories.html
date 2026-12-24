@@ -1,6 +1,6 @@
 <section class="main-story">
 
-    <div class="head mb-8 justify-between px-12 py-8 grid grid-cols-12">
+    <div class="head justify-between px-12 pt-8 pb-4 grid grid-cols-12">
         <div class="col-span-8">
             <p class="text-xl ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
@@ -14,7 +14,7 @@
 
     <ul class="main">
         {{- range first 20 (where site.RegularPages "Section" "stories").ByDate -}}
-        <li class="px-12 py-12"><a href="{{ .RelPermalink }}">
+        <li class="px-12 py-6"><a href="{{ .RelPermalink }}">
             <article class="grid grid-cols-12 gap-12">
                 <div class="head col-span-5 grid items-between">
                     <h3 class="lead text-xl fw-600 capitalize">{{ .Title }}</h3>

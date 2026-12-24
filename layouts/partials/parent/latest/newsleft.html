@@ -1,4 +1,4 @@
-{{- $featured := first 3 (after 4 (where site.RegularPages "Section" "stories").ByDate.Reverse) -}}
+{{- $featured := first 3 (after 4 (where site.RegularPages "Section" "update").ByDate.Reverse) -}}
 {{- $status := true -}}
 
 <aside class="side-story grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2 md:grid-cols-1" aria-label="Featured coverage">                                                                                                                                                                                                                         
@@ -12,11 +12,11 @@
             {{- end -}}                                                                                                                                        
     {{- end -}}   
 
-                                                                                                                                                                    
+                                                                                                                                     
             <article class="side-card xs:pb-4 lg:pb-6">                                                                                                                    
                 <a class="media md:block xs:hidden md:mb-3" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"> 
                     {{- if $status -}}                                                       
-                    <img class="block w-full round-md" src="{{- $cover -}}" alt="{{- .Title -}}" loading="lazy" decoding="async">   
+                    <img class="block w-full round-xs" src="{{- $cover -}}" alt="{{- .Title -}}" loading="lazy" decoding="async">   
                         {{- $status = false -}}
                     {{- end -}}                                   
                 </a>                                                                                                                                               
