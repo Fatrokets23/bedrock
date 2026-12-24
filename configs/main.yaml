@@ -27,7 +27,7 @@ languages:
           pageRef: /latest
           weight: 3
         - name: Documentation
-          pageRef: /docuse
+          pageRef: /guides
           weight: 4
       drop:
         - name: About
@@ -58,7 +58,7 @@ languages:
           pageRef: /latest
           weight: 3
         - name: Dokumentasi
-          pageRef: /docuse
+          pageRef: /guides
           weight: 4
       drop:
         - name: About
@@ -89,7 +89,7 @@ languages:
           pageRef: /latest
           weight: 3
         - name: Library
-          pageRef: /docuse
+          pageRef: /guides
           weight: 4
       drop:
         - name: About
