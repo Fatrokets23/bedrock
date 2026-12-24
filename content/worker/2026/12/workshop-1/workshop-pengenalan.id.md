@@ -7,12 +7,12 @@ meta:
   file: "image.webp"
   desc: "Banner Training Instalasi Radova Linux"
 term: linux
-date: 2026-12-25T13:30:00+07:00
+date: 2026-12-28T15:00:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-28T10:00:00+07:00
-  close: 2026-12-28T16:00:00+07:00
+  start: 2026-12-28T15:00:00+07:00
+  close: 2026-12-28T18:00:00+07:00
   label: "Workshop Online"
   level: "Pemula"
   certs: Peserta
@@ -43,9 +43,9 @@ enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2026-12-25T14:00:00+07:00
-  close: 2026-12-27T23:59:00+07:00
-  price: 150000
+  start: 2026-12-25T16:00:00+07:00
+  close: 2026-12-27T22:00:00+07:00
+  price: gratis
 Description: "Pelajari cara mengunduh, membuat media bootable, mempartisi disk Btrfs, hingga menginstal dan mengonfigurasi Radova Linux secara praktis dari nol."
 ---
 
@@ -60,10 +60,10 @@ Training ini dirancang khusus untuk pemula maupun pengguna Linux yang ingin meng
 ## Detail Pelaksanaan
 
 - **Tanggal:** Senin, 28 Desember 2026
-- **Waktu:** 10.00–16.00 WIB (UTC+7)
+- **Waktu:** 15.00–18.00 WIB (UTC+7)
 - **Format:** Workshop Online (Google Meet / Zoom)
 - **Kapasitas:** 8 peserta
-- **Harga Tiket:** Rp150.000
+- **Harga Tiket:** Gratis
 - **Mentor:** Akan diumumkan segera.
 
 ## Materi yang Akan Dipelajari
@@ -88,13 +88,13 @@ Menjalankan proses instalasi sistem hingga selesai, mengatur akun pengguna, mela
 
 | Waktu | Kegiatan |
 | --- | --- |
-| 10.00–10.30 | Registrasi ulang, pengecekan perangkat, dan perkenalan |
-| 10.30–11.30 | Persiapan berkas ISO dan pembuatan bootable USB |
-| 11.30–12.30 | Konfigurasi BIOS/UEFI dan pengenalan Live Environment |
-| 12.30–13.30 | Istirahat |
-| 13.30–15.00 | Praktik partisi Btrfs dan proses instalasi Radova Linux |
-| 15.00–15.45 | Konfigurasi pasca-instalasi, tanya jawab, dan pemecahan kendala |
-| 15.45–16.00 | Penutupan dan dokumentasi |
+| 15.00–15.15 | Registrasi ulang, pengecekan perangkat, dan perkenalan |
+| 15.15–15.45 | Persiapan berkas ISO dan pembuatan bootable USB |
+| 15.45–16.15 | Konfigurasi BIOS/UEFI dan pengenalan Live Environment |
+| 16.15–16.30 | Istirahat |
+| 16.30–17.25 | Praktik partisi Btrfs dan proses instalasi Radova Linux |
+| 17.25–17.50 | Konfigurasi pasca-instalasi, tanya jawab, dan pemecahan kendala |
+| 17.50–18.00 | Penutupan dan dokumentasi |
 
 ## Persyaratan Peserta
 
@@ -105,10 +105,10 @@ Menjalankan proses instalasi sistem hingga selesai, mengatur akun pengguna, mela
 
 ## Informasi Pendaftaran
 
-Pendaftaran dibuka mulai **25 Desember 2026 pukul 14.00 WIB** hingga **27 Desember 2026 pukul 23.59 WIB**.
+Pendaftaran dibuka mulai **25 Desember 2026 pukul 16.00 WIB** hingga **27 Desember 2026 pukul 22.00 WIB**.
 
 Dengan kapasitas terbatas hanya untuk **8 peserta** agar sesi praktik berjalan kondusif dan interaktif, pastikan kamu segera mengamankan kursimu sebelum pendaftaran ditutup.
 
-Harga tiket training adalah **Rp150.000 per peserta**.
+Harga tiket training adalah **Gratis tidak dipungut biaya**.
 
 **Sampai jumpa di sesi Training Instalasi Radova Linux!**

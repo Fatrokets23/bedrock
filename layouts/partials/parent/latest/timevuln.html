@@ -15,7 +15,8 @@
                 <div class="card xs:pl-6 lg:pl-8 " href="{{ .RelPermalink }}"><article aria="CVE Item {{- .Params.cveid -}}">
                     <div class="head flex flex-wrap items-center justify-between xs:gap-2 xs:mb-3 lg:mb-4">
                         <time class="dates text-xs uppercase fw-600" datetime="{{- .Date.UTC.Format "2006-01-02T15:04:05Z" -}}">
-                            {{- .Date.UTC.Format "02 Jan 2006" -}}<span class="time"> | {{- .Date.UTC.Format "15:04 GMT" -}}</span>
+                            {{- $submit := time.AsTime .Params.General.submit -}}
+                            {{- $submit.UTC.Format "02 Jan 2006" -}}<span class="time"> | {{- $submit.UTC.Format "15:04 GMT" -}}</span>
                         </time>
                         {{- with .Params.levels -}}<div class="level-{{- . -}} level text-xss uppercase fw-600 py-1 px-2">{{- . -}}</div>{{- end -}}
                     </div>

@@ -1,5 +1,6 @@
 ---
-title: "Panduan instalasi office di Linux Radova"
+title: "Office Installation"
+sorts: 4
 heros:
     lead_bold: Learn by Doing,
     lead_base: Not Just Watching

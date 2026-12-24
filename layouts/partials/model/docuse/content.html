@@ -6,25 +6,8 @@
             </aside>
             <div class="docs-col xs:col-span-1 lg:col-span-9">
                 {{- partial "model/docuse/verdrop.html" . -}}
-                {{- partial "modul/section/heroest.html" . -}}
-
-                {{- with .RegularPages -}}
-                    {{- $pnum := 0 -}}
-                    <ul class="index-list xs:mt-8">
-                        {{- range . -}}
-                            {{- $pnum = add $pnum 1 -}}
-                            <li>
-                                <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .RelPermalink }}">
-                                    <span class="flex items-center xs:gap-3">
-                                        <span class="glyph ff-mono fw-700 xs:text-xs">{{ printf "%02d" $pnum }}</span>
-                                        <span class="fw-600 xs:text-sm">{{ .LinkTitle }}</span>
-                                    </span>
-                                    <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>
-                                </a>
-                            </li>
-                        {{- end -}}
-                    </ul>
-                {{- end -}}
+                {{- partial "model/docuse/heroes.html" . -}}
+                
             </div>
         </div>
     </section>

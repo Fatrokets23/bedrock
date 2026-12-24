@@ -46,7 +46,7 @@ rail_1:
       lead: "Sistem Audit Keamanan dan Pengujian Penetrasi"
       icon: "ph-desktop"
       desc:
-        - "Dilengkapi persenjataan lengkap untuk pengujian penetrasi agresif dan eksekusi skenario serangan yang presisi di berbagai infrastruktur."
+        - "Dilengkapi aplikasi lengkap untuk pengujian penetrasi agresif dan eksekusi skenario serangan yang presisi di berbagai infrastruktur."
       path:
         - name: "Jelajahi"
           link: "/core"
@@ -57,7 +57,7 @@ rail_1:
       lead: "Sistem Otomasi Galeri, Arsip, Perpustakaan, dan Museum"
       icon: "ph-hard-drives"
       desc:
-        - "Sudah terintegrasi dengan berbagai layanan open source dan komersial terbaik, termasuk PostgreSQL, Ceph, dan Kubernetes."
+        - "Sistem operasi yang sudah terintegrasi dengan berbagai layanan open source dan komersial terbaik, termasuk PostgreSQL, Ceph, dan Kubernetes."
       path:
         - name: "Jelajahi"
           link: "/server"
@@ -70,7 +70,7 @@ rail_1:
       lead: "Sistem Otomasi Bisnis Skala Kecil"
       icon: "ph-hard-drives"
       desc:
-        - "Image siap pakai untuk berbagai penyedia cloud dengan fondasi sistem yang telah diperkuat keamanannya."
+        - "Sistem operasi andal yang dirancang khusus untuk mendukung operasional bisnis Anda secara efisien, stabil, dan aman."
       path:
         - name: "Jelajahi"
           link: "/cloud/public-cloud"
@@ -93,10 +93,10 @@ feat_1:
       desc: Melindungi sistem dan data penting Anda melalui keamanan kernel Linux yang andal serta kontrol akses yang ketat demi menjaga privasi dan kenyamanan saat bekerja.
     - iter: "03"
       lead: Hackable
-      desc: Bebas dikustomisasi dari tampilan antarmuka hingga fungsi utama sistem, memungkinkan Anda mengatur perangkat sesuai gaya kerja sehingga terasa nyaman dan sepenuhnya milik Anda.
+      desc: Bebas dikustomisasi dari tampilan hingga fungsi utama sistem, memungkinkan Anda mengatur perangkat sesuai gaya kerja sehingga nyaman dan sepenuhnya milik Anda.
     - iter: "04"
       lead: Prevention
-      desc: Lindungi privasi serta seluruh berkas penting Anda di ekosistem Linux dengan lapisan perlindungan yang maksimal, memastikan setiap data tetap aman dan terkendali dalam penggunaan harian.
+      desc: Lindungi privasi serta seluruh data Anda di ekosistem Linux dengan lapisan perlindungan maksimal, memastikan setiap data tetap aman dan terkendali dalam penggunaan harian.
 rice_1:
   label: "Radova desktop preview"
   preload: "metadata"

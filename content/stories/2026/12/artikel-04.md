@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25T00:00:00-07:00
+date: 2026-12-25T01:00:00+07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
@@ -19,30 +19,30 @@ owner: "Rakha Herlambang"
 description: "mengenal plugin di noctalia" 
 ---
 
-# Mengenal Noctalia Plugins
+# Getting to Know Noctalia Plugins
 
-Waktu awal memakai tampilan desktop di Linux, saya sering merasa serba salah. Ada tampilan yang fiturnya lengkap sekali, tapi kebanyakan malah tidak pernah saya pakai dan bikin layar terasa ramai. Sebaliknya, ada juga yang super polos, tapi akhirnya bikin saya repot mencari aplikasi tambahan satu per satu untuk kebutuhan kecil.
+When I first started using Linux desktops, I often felt caught in a dilemma. Some desktops come packed with features, but most of them I never use and they just clutter the screen. On the other hand, some are super bare-bones, which ends up making me hunt down extra apps one by one just for small tasks.
 
-Di sinilah saya merasa fitur **Noctalia Plugins** itu pintar sekali. Daripada memasukkan semua fitur langsung ke dalam sistem utama sampai terasa berat, Noctalia memilih tetap tampil bersih dan ringan sejak awal. Nah, kalau saya butuh fitur tambahan, saya tinggal menambahkannya lewat plugin.
+This is where I think the **Noctalia Plugins** feature is really clever. Instead of stuffing every feature directly into the core system until it feels heavy, Noctalia chooses to stay clean and lightweight right from the start. Then, whenever I need an extra feature, I just add it through a plugin.
 
-## Pilih Sendiri Fitur yang Memang Dibutuhkan
+## Pick Only the Features You Actually Need
 
-Buat saya, hal yang paling enak dari sistem plugin ini adalah kebebasannya. Secara bawaan, Noctalia hanya menyiapkan hal hal yang paling pokok saja, seperti menu bar, pencari aplikasi, pusat pengaturan, dan layar kunci. Untuk fitur pelengkap lainnya, misalnya jam pengingat di layar, kalkulator cepat, atau tombol pintas tambahan, semuanya tersedia sebagai plugin terpisah.
+For me, the best part of this plugin system is the freedom. Out of the box, Noctalia only provides the essentials, like the menu bar, app launcher, settings center, and lock screen. Other extras—such as an on-screen reminder clock, a quick calculator, or additional shortcut buttons—are all available as separate plugins.
 
-Jadi, tampilan desktop saya tetap rapi dan tidak penuh sesak oleh fitur yang jarang disentuh. Kalau sedang butuh alat tertentu, tinggal aktifkan pluginnya. Kalau sudah tidak butuh, tinggal dimatikan lagi tanpa bikin komputer jadi berat.
+So, my desktop stays neat and isn't crowded with features I rarely touch. If I need a certain tool, I just turn the plugin on. If I don't need it anymore, I just turn it off again without slowing down my computer.
 
-## Banyak Pilihan dari Tim dan Komunitas
+## Plenty of Choices from the Team and Community
 
-Saat saya iseng melihat daftar katalognya, ternyata pilihan pluginnya banyak sekali. Ada ratusan plugin, baik yang dibuat langsung oleh timnya maupun sumbangan dari sesama pengguna. Jenisnya pun macam macam dan dekat dengan kebutuhan sehari hari:
+When I casually browsed through the catalog, I was surprised by how many plugins there were. There are hundreds of them, both made directly by the team and contributed by fellow users. The types are really varied and practical for everyday use:
 
-* **Alat bantu harian:** Ada timer, alarm, kalkulator yang tampilannya senada dengan tema desktop, sampai fitur untuk menahan layar supaya tidak mati sendiri saat sedang dibaca.
-* **Info dan pengaturan komputer:** Ada plugin untuk mengecek pembaruan aplikasi, mengatur suara dan perangkat Bluetooth dengan cepat, sampai memantau sisa baterai dan mode hemat daya.
-* **Fitur tambahan lainnya:** Ada juga berbagai alat kecil yang membantu aktivitas kerja, berbagi layar, dan penyesuaian tampilan lainnya sesuai kebiasaan masing masing.
+* **Daily utility tools:** Everything from timers, alarms, and a calculator that matches the desktop theme, to a feature that keeps the screen from turning off while you're reading.
+* **System info and controls:** Plugins to check for app updates, quickly manage sound and Bluetooth devices, and monitor battery life or power-saving modes.
+* **Other extras:** Various small tools that help with work, screen sharing, and other visual tweaks tailored to your habits.
 
-Satu hal lagi yang bikin saya tenang, plugin yang sudah terpasang tidak akan langsung berjalan otomatis. Semuanya tetap menunggu sampai saya sendiri yang menyalakannya. Jadi, saya selalu tahu persis apa saja yang sedang aktif di komputer saya.
+One more thing that gives me peace of mind is that installed plugins don't run automatically. They all wait until I turn them on myself. So, I always know exactly what is active on my computer.
 
-## Pengalaman yang Lebih Nyaman dan Fleksibel
+## A More Comfortable and Flexible Experience
 
-Pada akhirnya, plugin di Noctalia bukan cuma buat gaya atau mempercantik layar. Bagi saya, ini adalah cara paling praktis supaya tampilan komputer bisa mengikuti kebiasaan kita sehari hari, bukan kita yang harus pusing menyesuaikan diri dengan batasan sistem.
+At the end of the day, Noctalia plugins aren't just for show or making the screen look pretty. For me, they're the most practical way to make the computer adapt to our daily habits, rather than us stressing out trying to fit into the system's limits.
 
-Setiap sistem operasi dan tampilan desktop tentu punya kelebihan masing masing sesuai selera penggunanya. Namun dari pengalaman saya memakai **Radova OS**, perpaduan antara Noctalia yang sederhana dengan pilihan plugin yang fleksibel membuat urusan mengatur tampilan desktop terasa jauh lebih gampang, ringan, dan menyenangkan.
+Every operating system and desktop environment certainly has its own strengths depending on user taste. However, from my experience using **Radova OS**, the combination of Noctalia's simplicity and its flexible plugin selection makes customizing the desktop feel much easier, lighter, and more enjoyable.
