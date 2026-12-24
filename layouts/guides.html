@@ -10,13 +10,14 @@
 
 {{- end -}}
 
-{{- define "data" }} data-page="index" {{ end -}}
 
 {{- define "main" -}}
     <div class="main docuse">
         {{- partial "modul/section/heroest.html" . -}}
         {{- partial "parent/guides/docuse.html" . -}}
-        <div class="grid grid-cols-12">
+
+        {{/*        
+        <div class="divider grid grid-cols-12 gap-12">
             <div class="col-span-8">
                 {{- partial "parent/guides/package.html" . -}}
             </div>
@@ -24,6 +25,8 @@
                 {{- partial "parent/guides/clouder.html" . -}}
             </div>
         </div>
+        */}}
+
     </div>
 {{- end -}}
 

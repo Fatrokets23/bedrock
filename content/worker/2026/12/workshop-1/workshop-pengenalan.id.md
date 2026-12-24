@@ -1,18 +1,18 @@
 ---
-title: "Selamat Datang di Radova: Sesi Pengenalan & Eksplorasi Ekosistem Radova"
+title: "Training Instalasi Radova Linux: Panduan Lengkap Pemasangan & Konfigurasi Awal"
 feat:
   file: "image.webp"
-  desc: "Selamat Datang di Radova"
+  desc: "Training Instalasi Radova Linux"
 meta:
   file: "image.webp"
-  desc: "Selamat Datang di Radova"
+  desc: "Banner Training Instalasi Radova Linux"
 term: linux
 date: 2026-12-25T13:30:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2027-02-05T10:00:00+07:00
-  close: 2027-03-05T16:00:00+07:00
+  start: 2026-12-28T10:00:00+07:00
+  close: 2026-12-28T16:00:00+07:00
   label: "Workshop Online"
   level: "Pemula"
   certs: Peserta
@@ -24,100 +24,91 @@ detail:
       link: "https://meet.example.com/dummy-session"
   venue:
     name: "Gol D Roger Bay"
-    addr: "Jl. Lele 5, Bambu Apus, Pamulang District, South Tangerang City, Banten 15415"
+    addr: "Jl. Lele 5, Bambu Apus, Kec. Pamulang, Kota Tangerang Selatan, Banten 15415"
     maps: "https://share.google/kl6SkLY48xDbLrSdW"
 require:
-  - name: Personal computer
+  - name: Komputer atau laptop pribadi
     icon: ph-desktop
-  - name: Personal computer
+  - name: USB flashdisk minimal 8 GB (untuk instalasi langsung)
     icon: ph-usb
 owners:
   name: "Radova Team"
-  desc: "Radova Development Team"
+  desc: "Tim Pengembang Radova"
   repo: github.username
 mentor:
   name: "Akan Diumumkan"
-  role: "Senior Network Engineer"
+  role: "Linux System Engineer"
   repo: github.username
 enroll:
   stat: true
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2027-02-05T10:00:00+07:00
-  close: 2027-03-05T16:00:00+07:00
-  price: 150000 
-Description: "Jelajahi visi, teknologi, dan ekosistem Radova melalui sesi pengenalan interaktif, eksplorasi produk, dan diskusi komunitas."
+  start: 2026-12-25T14:00:00+07:00
+  close: 2026-12-27T23:59:00+07:00
+  price: 150000
+Description: "Pelajari cara mengunduh, membuat media bootable, mempartisi disk Btrfs, hingga menginstal dan mengonfigurasi Radova Linux secara praktis dari nol."
 ---
 
-# Selamat Datang di Radova: Sesi Pengenalan & Eksplorasi Ekosistem Radova
+# Training Instalasi Radova Linux: Panduan Lengkap Pemasangan & Konfigurasi Awal
 
-Selamat datang di Radova!
+Ingin mulai menggunakan Radova Linux sebagai sistem operasi harianmu tetapi masih ragu saat proses instalasi?
 
-Radova hadir sebagai sebuah inisiatif pengembangan ekosistem teknologi yang berfokus pada kebutuhan pengelolaan perpustakaan, arsip, dan aset digital. Melalui pendekatan yang menggabungkan sistem operasi, perangkat lunak, dan pengalaman pengguna, Radova berupaya menghadirkan lingkungan teknologi yang lebih terintegrasi, fleksibel, dan mudah digunakan.
+Melalui sesi training ini, kamu akan dibimbing langkah demi langkah untuk menginstal Radova Linux secara aman dan tepat. Mulai dari persiapan media instalasi, pengaturan partisi penyimpanan, hingga pengenalan antarmuka desktop Niri dan Noctalia Shell setelah instalasi selesai.
 
-Melalui workshop ini, kamu akan diajak untuk mengenal lebih dekat latar belakang, visi, serta arah pengembangan Radova. Tidak hanya melalui pemaparan materi, kegiatan ini juga menghadirkan demonstrasi langsung dan sesi diskusi interaktif agar peserta dapat mengeksplorasi ekosistem Radova secara lebih mendalam.
-
-Workshop ini terbuka bagi siapa saja yang tertarik mengenal Radova, baik dari kalangan penggiat teknologi, mahasiswa, pengelola informasi, maupun masyarakat umum.
+Training ini dirancang khusus untuk pemula maupun pengguna Linux yang ingin mengenal arsitektur sistem Radova secara langsung melalui praktik terpandu.
 
 ## Detail Pelaksanaan
 
-- **Tanggal:** Minggu, 21 Februari 2027
-- **Waktu:** 15.00–19.00 WIB (UTC+7)
-- **Lokasi:** Jl. Lele 5, Bambu Apus, Kec. Pamulang, Kota Tangerang Selatan, Banten 15415
-- **Format:** Offline Workshop
+- **Tanggal:** Senin, 28 Desember 2026
+- **Waktu:** 10.00–16.00 WIB (UTC+7)
+- **Format:** Workshop Online (Google Meet / Zoom)
 - **Kapasitas:** 8 peserta
 - **Harga Tiket:** Rp150.000
-- **Mentor:** Akan diumumkan segera (TBA).
-    
+- **Mentor:** Akan diumumkan segera.
 
 ## Materi yang Akan Dipelajari
 
-### 1. Mengenal Radova Lebih Dekat
+### 1. Persiapan & Pembuatan Bootable USB
 
-Mengenal latar belakang, visi, nilai, serta tujuan pengembangan Radova. Peserta akan diperkenalkan pada permasalahan yang ingin dijawab dan bagaimana Radova membangun ekosistem teknologi untuk pengelolaan informasi digital.
+Memahami spesifikasi perangkat keras yang dibutuhkan, cara mengunduh berkas ISO resmi Radova Linux, memverifikasi integritas berkas, serta membuat media instalasi menggunakan USB flashdisk.
 
-### 2. Menjelajahi Ekosistem Radova
+### 2. Pengaturan BIOS/UEFI & Live Environment
 
-Mengeksplorasi komponen utama dalam ekosistem Radova, termasuk sistem operasi, lingkungan desktop, aplikasi, serta teknologi pendukung yang digunakan dalam pengembangannya.
+Mengatur urutan *boot* pada BIOS/UEFI, menonaktifkan *Secure Boot* jika diperlukan, serta mencoba Radova Linux secara langsung melalui mode *Live Environment* sebelum pemasangan permanen.
 
-### 3. Demonstrasi Langsung
+### 3. Manajemen Partisi & Sistem Berkas Btrfs
 
-Melihat secara langsung bagaimana Radova bekerja melalui demonstrasi fitur, tampilan antarmuka, dan pengalaman penggunaan. Peserta juga berkesempatan memahami pendekatan pengembangan yang diterapkan dalam proyek Radova.
+Mempelajari struktur partisi dasar pada Linux (EFI, Root, Home) serta memanfaatkan sistem berkas Btrfs untuk mendukung fitur *snapshot* dan pemulihan sistem (*system recovery*).
 
-### 4. Diskusi & Kolaborasi
+### 4. Proses Instalasi & Konfigurasi Pasca-Instalasi
 
-Sesi diskusi terbuka untuk bertukar gagasan, menyampaikan pertanyaan, serta mengeksplorasi peluang kontribusi dan kolaborasi dalam pengembangan ekosistem Radova.
+Menjalankan proses instalasi sistem hingga selesai, mengatur akun pengguna, melakukan pembaruan sistem pertama kali, serta mengenal pintasan dasar pada lingkungan desktop Niri dan Noctalia Shell.
 
 ## Susunan Acara
 
 | Waktu | Kegiatan |
 | --- | --- |
-| 15.00–15.30 | Registrasi dan perkenalan peserta |
-| 15.30–16.30 | Pengenalan Radova |
-| 16.30–17.30 | Eksplorasi ekosistem dan demonstrasi |
-| 17.30–18.00 | Rehat kopi dan jejaring |
-| 18.00–18.45 | Diskusi dan kolaborasi |
-| 18.45–19.00 | Penutupan dan dokumentasi |
+| 10.00–10.30 | Registrasi ulang, pengecekan perangkat, dan perkenalan |
+| 10.30–11.30 | Persiapan berkas ISO dan pembuatan bootable USB |
+| 11.30–12.30 | Konfigurasi BIOS/UEFI dan pengenalan Live Environment |
+| 12.30–13.30 | Istirahat |
+| 13.30–15.00 | Praktik partisi Btrfs dan proses instalasi Radova Linux |
+| 15.00–15.45 | Konfigurasi pasca-instalasi, tanya jawab, dan pemecahan kendala |
+| 15.45–16.00 | Penutupan dan dokumentasi |
 
 ## Persyaratan Peserta
 
-- Memiliki ketertarikan terhadap teknologi, sistem operasi, atau pengelolaan informasi digital.
-    
-- Tidak diperlukan pengalaman teknis maupun kemampuan pemrograman sebelumnya.
-    
-- Membawa laptop pribadi apabila ingin mengikuti sesi eksplorasi secara langsung.
-    
-- Memiliki antusiasme untuk berdiskusi, berbagi gagasan, dan mengenal komunitas baru.
-    
+- Memiliki komputer atau laptop pribadi yang siap digunakan untuk praktik (dapat menggunakan mesin virtual seperti VirtualBox/QEMU atau perangkat fisik).
+- Menyiapkan USB flashdisk kosong dengan kapasitas minimal 8 GB (jika menginstal langsung di perangkat fisik).
+- Telah mencadangkan (*backup*) seluruh data penting sebelum sesi dimulai.
+- Koneksi internet yang stabil untuk mengikuti sesi daring dan mengunduh paket pembaruan.
 
 ## Informasi Pendaftaran
 
-Pendaftaran workshop dibuka mulai **1 Februari 2027 pukul 15.00 WIB** hingga **20 Februari 2027 pukul 23.59 WIB**.
+Pendaftaran dibuka mulai **25 Desember 2026 pukul 14.00 WIB** hingga **27 Desember 2026 pukul 23.59 WIB**.
 
-Dengan kapasitas terbatas hanya untuk 14 peserta, pastikan kamu melakukan pendaftaran sebelum periode registrasi berakhir.
+Dengan kapasitas terbatas hanya untuk **8 peserta** agar sesi praktik berjalan kondusif dan interaktif, pastikan kamu segera mengamankan kursimu sebelum pendaftaran ditutup.
 
-Harga tiket workshop adalah **Rp150.000 per peserta**.
+Harga tiket training adalah **Rp150.000 per peserta**.
 
-Jangan lewatkan kesempatan untuk mengenal Radova lebih dekat, bertemu dengan orang-orang yang memiliki ketertarikan serupa, dan menjadi bagian dari perjalanan pengembangan ekosistem Radova.
-
-**Sampai jumpa di sesi Selamat Datang di Radova!**
+**Sampai jumpa di sesi Training Instalasi Radova Linux!**

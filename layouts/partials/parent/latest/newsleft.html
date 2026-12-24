@@ -20,7 +20,7 @@
                         {{- $status = false -}}
                     {{- end -}}                                   
                 </a>                                                                                                                                               
-                <p class="meta flex flex-wrap items-center ff-mono xs:gap-1 xs:text-xss xs:mb-2">                                                                  
+                <p class="meta flex flex-wrap items-center ff-mono xs:gap-1 xs:text-xss xs:mb-4">                                                                  
                     <span class="cat uppercase fw-700">{{ .Params.terms | default "Article" }}</span>                                                              
                     {{- with .Params.owner -}}                                                                                                                     
                         <span aria-hidden="true">·</span>                                                                                                          
@@ -29,7 +29,7 @@
                     <span aria-hidden="true">·</span>                                                                                                              
                     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>                                                       
                 </p>                                                                                                                                               
-                <h2 class="fw-700 xs:text-sm xs:mb-2 md:text-md lg:text-2xl">                                                                                                             
+                <h2 class="fw-700 xs:text-sm xs:mb-4 md:text-md lg:text-xl">                                                                                                             
                     <a href="{{ .RelPermalink }}">{{ .Title }}</a>                                                                                                 
                 </h2>                                                                                                                                              
                 {{- with .Description -}}                                                                                                                          
@@ -39,8 +39,8 @@
         {{- end -}} 
         
         <li class="flex mb-12">
-            <a class="action cta inline-flex items-center fw-600 xs:gap-1" href="/download/desktop">
+            <div class="action cta inline-flex items-center text-md fw-600 xs:gap-1" href="/download/desktop">
             Read More <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
-            </a>
+            </div>
         </li>
     </aside>     

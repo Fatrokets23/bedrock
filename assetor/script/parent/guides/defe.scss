@@ -1,1 +1,6 @@
-@use "manual.scss"
+@use "docuse.scss";
+@use "package.scss";
+
+.divider{
+    padding-inline: var(--section-gaps);
+}

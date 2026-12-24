@@ -57,8 +57,7 @@ rail_1:
       lead: "Gallery, Archive, Library, and Museum Automation System"
       icon: "ph-hard-drives"
       desc:
-        - "Run your various tasks quickly, efficiently, and easily."
-        - "Pre-integrated with the best open source and commercial services, including PostgreSQL, Ceph, and Kubernetes."
+        - "Run your various tasks quickly, efficiently, and easily. Pre-integrated with the best open source and commercial services, including PostgreSQL, Ceph, and Kubernetes."
       path:
         - name: "Explore"
           link: "/server"
@@ -66,37 +65,6 @@ rail_1:
           link: "/download/desktop"
         - name: "Download Server"
           link: "/download/desktop"
-    - type: "Desktop"
-      name: "OKINAWA"
-      lead: "Small Business Automation System"
-      icon: "ph-hard-drives"
-      desc:
-        - "Ready-to-use images for various cloud providers with a hardened system foundation."
-      path:
-        - name: "Explore"
-          link: "/cloud/public-cloud"
-        - name: "Download Client"
-          link: "/download/desktop"
-        - name: "Download Server"
-          link: "/download/desktop"
-    - type: "Desktop"
-      name: "NICORIA"
-      lead: "Tell Us What You Need"
-      icon: "ph-table"
-      desc:
-        - "Enjoy the same OS from development to deployment, with minimal security vulnerabilities."
-      path:
-        - name: "Submit Your Idea"
-          link: "/core"
-    - type: "Desktop"
-      name: "NICOYA"
-      lead: "Tell Us What You Need"
-      icon: "ph-table"
-      desc:
-        - "Enjoy the same OS from development to deployment, with minimal security vulnerabilities."
-      path:
-        - name: "Submit Your Idea"
-          link: "/core"
 lead_2:
     lead_bold: Four Core Pillars Built
     lead_base: Into One Linux system
