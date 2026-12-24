@@ -19,72 +19,16 @@ published: 2026-01-08T07:00:00
 description: "Panduan langkah demi langkah untuk mengganti dan mengatur posisi wallpaper di lingkungan desktop Noctalia pada Radova Linux."
 ---
 
-# Cara Mengganti Wallpaper di Noctalia (Radova Linux)
+## Cara Mengganti Wallpaper di Noctalia (Radova Linux)
 
-Mengubah latar belakang desktop adalah salah satu cara termudah untuk menyesuaikan tampilan Linux Radova Anda. Ikuti panduan langkah demi langkah berikut untuk mengganti dan mengatur posisi wallpaper melalui menu pengaturan bawaan lingkungan desktop Noctalia.
+Masuk ke menu settings, lalu masuk ke menu wallpaper kemudian klik opsi "open panel"
+![thumbnail](ganti-wallpaper-1.jpg)
 
----
+Lalu anda pilih beberapa wallpaper yang tersedia pada Linux Radova anda
+![thumbnail](ganti-wallpaper-2.jpg)
 
-### 1. Buka Desktop dan Akses Panel Atas
-Setelah selesai menginstal dan masuk ke Linux Radova, pastikan Anda sudah berada di tampilan utama desktop atau layar beranda (home screen). Arahkan kursor mouse ke bagian panel atas (sidebar), lalu klik kanan pada area kosong di panel tersebut untuk memunculkan menu opsi yang tersedia.
+Setelah anda klik wallpaper yang anda inginkan, tampilan nya akan langsung berubah
+![thumbnail](ganti-wallpaper-3.jpg)
 
-![thumbnail](image-wallpaper-1.png)
-
-
-Setelah menu opsi muncul dari panel atas, cari dan klik pilihan Settings atau ikon pengaturan untuk membuka jendela konfigurasi sistem.
-
----
-
-### 2. Masuk ke Menu Pengaturan User
-Setelah jendela pengaturan terbuka, pastikan tampilan layar Anda sudah sesuai dengan gambar di bawah ini. Pada daftar menu navigasi yang tersedia, klik tab User untuk membuka pengaturan profil dan tampilan personal desktop Anda.
-
-> Sebelum melanjutkan: Pastikan Anda sudah menyiapkan atau menyimpan gambar yang ingin dijadikan wallpaper di dalam folder lokal Pictures, Images, atau Wallpaper agar file-nya mudah ditemukan saat dipilih.
-
-![thumbnail](image-wallpaper-1.png)
-
-
----
-
-### 3. Pilih Gambar atau Wallpaper yang Diinginkan
-Setelah masuk ke menu tampilan User seperti yang terlihat pada gambar di bawah ini, telusuri galeri wallpaper yang tersedia atau pilih opsi untuk mengambil gambar dari folder lokal Anda. Klik foto atau gambar yang ingin dijadikan latar belakang, dan Noctalia akan menerapkannya sebagai wallpaper desktop Radova Linux Anda.
-
-![thumbnail](image-wallpaper-2.png)
-
----
-
-### 4. Atur Posisi dan Skala Gambar Sesuai Keinginan
-Setelah memilih gambar wallpaper, Anda dapat menyesuaikan bagaimana gambar tersebut ditampilkan dan diposisikan pada layar. Noctalia menyediakan enam pilihan posisi gambar yang bisa Anda sesuaikan dengan resolusi layar maupun selera tampilan Anda.
-
-Untuk mengaturnya, perhatikan menu dropdown yang terletak di bagian kanan panel pengaturan tepat di samping pengaturan mode tema (Dark, Light, dan Auto). Klik menu tersebut dan pilih mode posisi atau skala gambar yang paling sesuai agar wallpaper tampil rapi tanpa terpotong atau terlihat meregang.
-
-![thumbnail](image-wallpaper-3.png)
-
-
-Sebagai referensi, berikut ini adalah contoh tampilan wallpaper saat diatur pada posisi Center:
-
-![thumbnail](image-wallpaper-4.png)
-
-
----
-
-### 5. Menggunakan Warna Solid (Alternatif Selain Gambar)
-Selain menggunakan gambar atau foto, Noctalia di Radova Linux juga menyediakan opsi untuk menggunakan latar belakang warna solid pada desktop Anda.
-
-Langkah awalnya masih sama pastikan Anda sudah berada di dalam menu pengaturan User Setelah itu, perhatikan bagian atas panel pengaturan dan klik ikon pensil, tinta, atau palet warna (seperti yang ditunjukkan pada gambar di bawah ini) untuk beralih ke mode pemilihan warna:
-
-![thumbnail](image-wallpaper-5.png)
-
-
-Setelah diklik, panel pemilih warna (color picker) akan muncul di layar. Anda dapat langsung memilih atau menyesuaikan warna apa pun yang Anda sukai untuk tampilan desktop Radova Linux yang lebih bersih dan minimalis. Berikut adalah tampilan panel palet warnanya:
-
-![thumbnail](image-wallpaper-6.png)
-
-
-Dan berikut ini adalah contoh tampilan desktop saat menggunakan wallpaper berwarna solid:
-
-![thumbnail](image-wallpaper-7.png)
-
-
----
-
-Selamat! Sampai di sini Anda sudah berhasil dan bisa mengatur wallpaper desktop sesuka hati baik menggunakan gambar maupun warna solid—di Radova Linux.
+Hasil dari pergantian wallpaper akan seperti ini
+![thumbnail](ganti-wallpaper-4.jpg)

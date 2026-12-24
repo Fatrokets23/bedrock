@@ -1,5 +1,7 @@
 ---
-title: "Connect Wifi"
+date: 2026-12-24T09:00:00+07:00
+title: "Network"
+sorts: 3
 heros:
     lead_bold: Learn by Doing,
     lead_base: Not Just Watching

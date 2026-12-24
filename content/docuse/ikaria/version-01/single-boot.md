@@ -1,5 +1,6 @@
 ---
-date: 2026-12-22T07:00:00-07:00
+date: 2026-12-24T09:00:01+07:00
+sorts: 1
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
@@ -9,7 +10,7 @@ meta:
   desc: "Welcome to Radova Workshop Banner"
   capt: "caption data"
 draft: false
-title: "Radova Single Boot Installation Tutorial"
+title: "Installation"
 terms: "Installation"
 owner: "Gibran Zizzami"
 description: "This module explains how to perform a full installation of Radova Linux with no other operating system installed."

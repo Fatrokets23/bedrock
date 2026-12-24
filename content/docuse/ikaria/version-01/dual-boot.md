@@ -1,5 +1,6 @@
 ---
 date: 2026-12-22T07:00:00-07:00
+sorts: 2
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
@@ -9,7 +10,7 @@ meta:
   desc: "Welcome to Radova Workshop Banner"
   capt: "caption data"
 draft: false
-title: "Radova Dual Boot Installation Tutorial"
+title: "Dual Boot Installation"
 terms: "Installation"
 owner: "Gibran Zizzami"
 description: "This module explains how to perform a full installation of Radova Linux in dual boot or alongside another operating system."

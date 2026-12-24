@@ -57,7 +57,7 @@ rail_1:
       lead: "Sistem Otomasi Galeri, Arsip, Perpustakaan, dan Museum"
       icon: "ph-hard-drives"
       desc:
-        - "Sistem oprasi yang sudah terintegrasi dengan berbagai layanan open source dan komersial terbaik, termasuk PostgreSQL, Ceph, dan Kubernetes."
+        - "Sistem operasi yang sudah terintegrasi dengan berbagai layanan open source dan komersial terbaik, termasuk PostgreSQL, Ceph, dan Kubernetes."
       path:
         - name: "Jelajahi"
           link: "/server"
