@@ -15,8 +15,8 @@ issue:
   - "plugins"
   - "noctalia"
 terms: "dekstop"
-owner: "Rakha Herlambang"
-description: "mengenal plugin di noctalia" 
+owner: "rakha-herlambang"
+description: "Panduan singkat untuk mengenal konsep dan keunggulan sistem plugin di Noctalia, serta bagaimana pilihan plugin resmi dan komunitas membantu desktop tetap ringan, rapi, dan sesuai kebutuhan harian di Radova OS." 
 ---
 
 # Mengenal Noctalia Plugins
