@@ -2,7 +2,7 @@
 
 {{- define "inline" -}}
 
-    {{- with resources.Get "script/model/upfront/head.scss" -}}
+    {{- with resources.Get "script/model/docuse/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -13,27 +13,34 @@
 {{- define "data" }} data-page="index" {{ end -}}
 
 {{- define "main" -}}
-
-    {{- partial "modul/section/heroest.html" . -}}
-    
+    <div class="main docuse">
+        {{- partial "modul/section/heroest.html" . -}}
+        {{- partial "parent/guides/docuse.html" . -}}
+        <div class="grid grid-cols-12">
+            <div class="col-span-8">
+                {{- partial "parent/guides/package.html" . -}}
+            </div>
+            <div class="col-span-4">
+                {{- partial "parent/guides/clouder.html" . -}}
+            </div>
+        </div>
+    </div>
 {{- end -}}
-
 
 {{- define "defers" -}}
 
-    {{- with resources.Get "script/model/upfront/defe.scss" -}}
-        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+    {{- with resources.Get "script/parent/guides/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
 
-    {{- with resources.Get "script/model/upfront/defe.js" -}}
+    {{- with resources.Get "script/model/docuse/defe.js" -}}
         {{- $jsx := . -}}
         {{- if hugo.IsProduction -}}
         {{- $jsx = . | minify | fingerprint -}}
         {{- end -}}
         <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
     {{- end -}}
-
 
 {{- end -}}

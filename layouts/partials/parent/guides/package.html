@@ -1,0 +1,26 @@
+<section class="package xs:py-8 md:py-12" aria-label="Package Repository">
+    <div class="wrap">
+        <div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4 xs:mb-8">
+            <span class="kicker ff-mono uppercase fw-700 xs:text-xs">03 // PACKAGE REPOSITORY</span>
+            <span class="meta-count ff-mono uppercase xs:text-xss">Letters</span>
+        </div>
+        {{- with site.GetPage "/packer" -}}
+        <ul class="pkg-grid grid xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+            {{ range .Sections }}
+                <li class="pkg-cell">
+                    <a class="pkg-link flex flex-col justify-between xs:gap-4 xs:p-4" href="{{ .RelPermalink }}">
+                        <span class="flex items-start justify-between xs:gap-2">
+                            <span class="pkg-letter ff-mono uppercase fw-900 xs:text-2xl">{{ .Title }}</span>
+                            <span class="pkg-count ff-mono xs:text-xss">{{ len  .Sections }}</span>
+                        </span>
+                        <span class="pkg-sample ff-mono xs:text-xss">
+                            {{ range first 1 .Sections  }}{{ .Title }}{{ end }}
+                        </span>
+                    </a>
+                </li>
+            {{- end -}}
+        </ul>
+        {{- end -}}
+    </div>
+</section>
+
