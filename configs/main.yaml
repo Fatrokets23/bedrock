@@ -73,13 +73,13 @@ languages:
     title: Linux Radova 
     menus:
       main:
-        - name: Agenda
+        - name: Events
           pageRef: /events
           weight: 1
-        - name: Berita
+        - name: Update
           pageRef: /latest
           weight: 3
-        - name: Library
+        - name: Documentation
           pageRef: /guides
           weight: 4
       drop:
