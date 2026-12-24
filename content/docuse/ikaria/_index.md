@@ -1,6 +1,7 @@
 ---
 title: "Ikaria"
 layout: "mids"
+sorts: 1
 heros:
     lead_bold: Chapter Ikaria,
     lead_base: Documentation
