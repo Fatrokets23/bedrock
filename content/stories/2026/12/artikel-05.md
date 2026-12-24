@@ -18,56 +18,56 @@ owner: "Rakha Herlambang"
 description: "Cara menggunakan plugins di noctalia"
 ---
 
-# Cara Menggunakan Noctalia Plugins
+# How to Use Noctalia Plugins
 
-Setelah kemarin saya sempat bercerita soal konsep dasar plugin di Noctalia, kali ini saya mau berbagi pengalaman bagaimana cara menggunakannya sehari hari. Tenang saja, prosesnya tidak serumit yang dibayangkan. Semuanya bisa diatur lewat tampilan menu biasa, tanpa perlu pusing menghafal hal teknis.
+After briefly talking about the basic concept of plugins in Noctalia yesterday, this time I want to share my experience on how to use them day to day. Don't worry, the process isn't as complicated as it sounds. Everything can be managed through regular menus, without having to stress about memorizing technical details.
 
-## Mencari Plugin yang Cocok
+## Finding the Right Plugin
 
-Sebelum mulai memasang, saya biasanya mencari tahu dulu plugin apa saja yang tersedia. Ada dua cara gampang untuk melakukan ini:
+Before installing anything, I usually look around to see what plugins are available. There are two easy ways to do this:
 
-* Langsung lewat menu **Pengaturan → Plugin → Toko Plugin** di dalam desktop.
-* Melihat daftar lengkapnya lewat browser di [https://noctalia.dev/plugins](https://noctalia.dev/plugins).
+* Directly through the **Settings → Plugins → Plugin Store** menu on the desktop.
+* Browsing the full list in a web browser at [https://noctalia.dev/plugins](https://noctalia.dev/plugins).
 
-Di toko plugin bawaan, pilihannya diurutkan dari yang paling banyak direkomendasikan. Kita juga bisa melihat tab **Trending** untuk mencari plugin yang sedang ramai dipakai, atau mengurutkannya berdasarkan nama dan yang paling baru ditambahkan. Kalau ada plugin yang menurut kita berguna, kita cukup klik tombol jempol ke atas untuk ikut merekomendasikannya tanpa perlu bikin akun.
+In the built-in plugin store, options are sorted by the most recommended. We can also check the **Trending** tab to see what's currently popular, or sort them by name and most recently added. If we find a plugin useful, we just click the thumbs-up button to recommend it—no account needed.
 
-## Memasang dan Mengaktifkan Plugin
+## Installing and Enabling Plugins
 
-Ada satu hal penting yang selalu saya ingat saat memakai Noctalia: plugin yang sudah terpasang belum tentu langsung aktif. Semuanya tetap diam sampai kita benar benar menyalakannya.
+There's one important thing I always keep in mind when using Noctalia: installed plugins aren't necessarily active right away. Everything stays off until we actually turn it on.
 
-Untuk mengaktifkannya lewat tampilan grafis:
+To enable them through the graphical interface:
 
-1. Buka **Pengaturan → Plugin**.
-2. Cari plugin yang diinginkan, lalu geser tombol aktifkan di samping namanya. Noctalia akan otomatis mengunduh dan menyalakannya.
-3. Kalau nanti sudah tidak terpakai, cukup geser lagi tombolnya untuk menonaktifkan.
+1. Open **Settings → Plugins**.
+2. Find the plugin you want, then flip the toggle next to its name. Noctalia will automatically download and enable it.
+3. When you no longer need it, just flip the toggle again to disable it.
 
-Jika ada plugin yang punya pengaturan tambahan, akan muncul ikon roda gigi di barisnya. Saya tinggal mengklik ikon tersebut untuk menyesuaikan pilihan sesuai kebutuhan, misalnya mengatur kualitas dan folder penyimpanan pada perekam layar.
+If a plugin has extra settings, a gear icon will appear on its row. I just click that icon to tweak the options as needed, such as adjusting the quality and save folder on the screen recorder.
 
-Kalau suatu saat saya ingin menambah sumber plugin lain di luar sumber resmi dan komunitas bawaan, saya tinggal menekan tombol **Tambah sumber**, lalu memasukkan alamat repositori git atau lokasi folder di komputer.
+If I ever want to add another plugin source beyond the built-in official and community sources, I just click the **Add source** button and enter a git repository URL or a local folder path on the computer.
 
-## Mengatur Lewat Terminal
+## Managing via the Terminal
 
-Bagi yang lebih suka cara cepat lewat terminal, Noctalia juga menyediakan perintah yang sangat mudah diingat. Misalnya, untuk melihat daftar semua plugin beserta statusnya:
+For those who prefer the quick route via the terminal, Noctalia also provides very easy-to-remember commands. For example, to see a list of all plugins along with their status:
 
 ```bash
 noctalia msg plugins list
 ```
 
-Untuk mengaktifkan atau mematikan plugin tertentu (contohnya perekam layar):
+To enable or disable a specific plugin (for example, the screen recorder):
 
 ```bash
 noctalia msg plugins enable noctalia/screen_recorder
 noctalia msg plugins disable noctalia/screen_recorder
 ```
 
-Dan untuk memperbarui plugin dari sumber resmi sekaligus memuat ulang otomatis tanpa perlu restart desktop:
+And to update plugins from the official source while automatically reloading them without needing to restart the desktop:
 
 ```bash
 noctalia msg plugins update official
 ```
 
-## Soal Pembaruan dan Kecocokan
+## On Updates and Compatibility
 
-Menariknya, saya tidak perlu repot mengecek pembaruan satu per satu. Secara bawaan, Noctalia akan memperbarui semua sumber plugin di latar belakang saat komputer menyala dan setiap 6 jam sekali. Kalau ada plugin baru yang ternyata belum cocok dengan versi Noctalia yang sedang berjalan, sistem tidak akan memaksanya rusak, melainkan memberi label peringatan dan tetap menyimpan versi lama yang masih berjalan lancar.
+Interestingly, I don't have to bother checking for updates one by one. By default, Noctalia updates all plugin sources in the background at startup and every 6 hours. If a new plugin version turns out to be incompatible with the running version of Noctalia, the system won't force it to break; instead, it shows a warning label and keeps the older version that still works smoothly.
 
-Setiap sistem tentu punya caranya masing masing dalam mengatur tampilan dan fitur tambahan. Namun dari pengalaman saya memakai **Radova OS**, alur memasang dan mengatur plugin di Noctalia terasa sangat rapi, aman, dan ramah bahkan untuk pengguna baru sekalipun.
+Every system certainly has its own way of managing appearances and extra features. However, from my experience using **Radova OS**, the workflow of installing and managing plugins in Noctalia feels very neat, safe, and welcoming even for brand-new users.
