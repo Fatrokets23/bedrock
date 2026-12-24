@@ -85,6 +85,4 @@ Untuk membersihkan cache dari paket yang sudah tidak lagi terpasang di sistem, g
 
     sudo pacman -Sc
 
-## Penutup
-
 Pada awalnya, mengetik perintah seperti `-Syu`, `-Rns`, atau `-Ss` mungkin terasa sedikit asing. Namun setelah terbiasa, ritme kerja menggunakan `pacman` justru jauh lebih efisien dan memberi kita kendali penuh atas apa saja yang masuk dan keluar dari sistem operasi. Tanpa perlu membuka banyak jendela, seluruh perawatan sistem dapat selesai dalam hitungan detik.
