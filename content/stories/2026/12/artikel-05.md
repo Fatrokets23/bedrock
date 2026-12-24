@@ -1,5 +1,5 @@
 ---
-date: 2026-12-22T09:00:00-07:00
+date: 2026-12-25T09:00:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
@@ -9,14 +9,13 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "pengaruh kesurupan di dunia"
+title: "Cara Menggunakan Noctalia Plugins"
 issue:
-  - "firewall"
-  - "nftables"
-  - "linux networking"
-terms: "traditional"
-owner: "Ahmad Bayhaqi"
-description: "A practical guide to managing network interfaces, configuring nftables firewalls, and securing remote access on Radova Linux."
+  - "noctalia"
+  - "plugins"
+terms: "dekstop"
+owner: "Rakha Herlambang"
+description: "Cara menggunakan plugins di noctalia"
 ---
 
 # Cara Menggunakan Noctalia Plugins
