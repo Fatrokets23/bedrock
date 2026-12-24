@@ -54,27 +54,27 @@ Jika ingin lebih bersih lagi—termasuk menghapus file konfigurasi sistem yang d
 Dengan dua pola dasar `-S` dan `-R` ini saja, sebagian besar kebutuhan harian dalam mengelola perangkat lunak di **Radova OS** sebenarnya sudah terpenuhi. Sederhana, efisien, dan memberi kita kendali penuh atas apa saja yang terpasang di dalam sistem.
 
 Namun, perintah dasar di atas hanya menghapus paket utamanya saja. Agar dependensi yang ikut terpasang bersama aplikasi tersebut—dan tidak lagi dibutuhkan oleh aplikasi lain—juga ikut dibersihkan, tambahkan flag `-s`:
-
+```
     sudo pacman -Rs nama_paket
-
+```
 Jika ingin sekalian menghapus file konfigurasi sistem yang ditinggalkan oleh aplikasi tersebut agar sistem benar-benar bersih, gunakan kombinasi `-ns`:
-
+```
     sudo pacman -Rns nama_paket
-
+```
 ## Mencari dan Memeriksa Paket dengan `pacman -Q` dan `-Ss`
 
 Sebelum memasang aplikasi, terkadang kita lupa nama pasti paketnya di dalam repositori. Untuk mencarinya di server repositori, gunakan perintah `-Ss`:
-
+```
     pacman -Ss kata_kunci
-
+```
 Sementara itu, untuk mengelola atau mengecek aplikasi yang **sudah terpasang** di komputer kita, gunakan flag `-Q` (singkatan dari *Query*). Misalnya, untuk melihat semua daftar paket yang terpasang:
-
+```
     pacman -Q
-
+```
 Atau jika ingin melihat paket apa saja yang sebenarnya adalah "paket yatim" (*orphan*)—yaitu dependensi lama yang sudah tidak dibutuhkan oleh aplikasi mana pun:
-
+```
     pacman -Qdt
-
+```
 Jika ada daftar yang muncul dari perintah tersebut, kita bisa membersihkannya sekaligus agar ruang penyimpanan tetap lega.
 
 ## Membersihkan Cache Paket dengan `pacman -Sc`
@@ -82,7 +82,7 @@ Jika ada daftar yang muncul dari perintah tersebut, kita bisa membersihkannya se
 Setiap kali kita mengunduh dan memasang aplikasi, `pacman` akan menyimpan file installer (cache) di dalam sistem. Hal ini berguna jika suatu saat kita perlu melakukan *downgrade* versi aplikasi, tetapi seiring waktu ukurannya bisa membengkak.
 
 Untuk membersihkan cache dari paket yang sudah tidak lagi terpasang di sistem, gunakan:
-
+```
     sudo pacman -Sc
-
+```
 Pada awalnya, mengetik perintah seperti `-Syu`, `-Rns`, atau `-Ss` mungkin terasa sedikit asing. Namun setelah terbiasa, ritme kerja menggunakan `pacman` justru jauh lebih efisien dan memberi kita kendali penuh atas apa saja yang masuk dan keluar dari sistem operasi. Tanpa perlu membuka banyak jendela, seluruh perawatan sistem dapat selesai dalam hitungan detik.
