@@ -14,8 +14,8 @@ issue:
   - "file manager"
   - "luciole"
 terms: "file manager"
-owner: "Rakha Herlambang"
-description: " menggunakan file manager luciole."
+owner: "rakha-herlambang"
+description: "Panduan praktis untuk mengenal dan menggunakan Luciole sebagai file manager harian di Radova OS, mulai dari navigasi folder, membuat direktori baru, hingga mengatur tampilan dan urutan file dengan nyaman."
 ---
 # Mengenal Luciole di Radova OS: Pengalaman Mengelola File yang Rapi dan Nyaman
 
