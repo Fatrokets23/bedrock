@@ -14,7 +14,9 @@ issue:
 - "file manager"
 - "luciole"
 terms: "مدير الملفات"
-owner: "Rakha Herlambang"
+owner:
+- "rakha-herlambang"
+- "suyuthi-al-kautsar"
 description: "استخدام مدير الملفات Luciole"
 ---
 # التعرف على Luciole في نظام رادوفا: تجربة منظمة ومريحة لإدارة الملفات
