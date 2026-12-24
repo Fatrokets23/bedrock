@@ -15,8 +15,8 @@ issue:
   - "keamanan"
   - "komputasi ai"
 owner: "Muhammad Ridho Nur Islam"
-modified: 2026-12-10T07:00:00
-published: 2026-12-10T07:00:00
+modified: 2026-12-24 23:59:00 +0700
+published: 2026-12-24 23:59:00 +0700
 description: "Linux Radova berbasis Linux-tkg dengan upstream Linux 7.3.2, dirilis bersama distribusi Radova melalui repositori SourceForge."
 ---
  

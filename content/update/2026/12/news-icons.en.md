@@ -1,5 +1,5 @@
 ---
-date: 2026-12-11T07:00:00
+date: 2026-12-24 23:59:00 +0700
 feat:
   file: ""
   desc: ""
@@ -15,8 +15,8 @@ issue:
 - "visual identity"
 - "linux"
 owner: "Hisyam Habiburahman"
-modified: 2026-12-11T07:00:00
-published: 2026-12-11T07:00:00
+modified: 2026-12-24 23:59:00 +0700
+published: 2026-12-24 23:59:00 +0700
 description: "Radova chose one of three icon candidates because it has the highest contrast, the clearest shape, and a modern style."
 ---
 
