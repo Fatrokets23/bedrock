@@ -1,11 +1,9 @@
-<main class="ev-single xs:py-6 md:py-12">
+<main class="up-single xs:py-6 md:py-12">
     <div class="wrap">
-        {{- partial "parent/events/single/banner.html" . -}}
-        {{- partial "parent/events/single/header.html" . -}}
-
-        <div class="grid items-start xs:grid-cols-1 xs:gap-8 xs:pt-8 lg:grid-cols-12 lg:gap-12">
-            {{- partial "parent/events/single/prose.html" . -}}
-            {{- partial "parent/events/single/action.html" . -}}
-        </div>
+        <article class="up-article mx-auto">
+            {{- partial "parent/update/banner.html" . -}}
+            {{- partial "parent/update/header.html" . -}}
+            {{- partial "parent/update/prose.html" . -}}
+        </article>
     </div>
 </main>
