@@ -6,8 +6,10 @@
 
    {{- $num := 0 -}}
     <ul class="tag-list xs:mb-8">
-    {{- range index site.Taxonomies.issue -}}
+    {{- range site.Taxonomies.issue -}}
     {{- $num = add $num 1 -}}
+
+       {{ if le $num 11 }}
         <li>
             <div class="tag-item flex item-center justify-between xs:gap-3 xs:py-3" href="{{ .Page.RelPermalink }}">
                 <div class="flex items-center xs:gap-3">
@@ -17,6 +19,7 @@
                 </div>
             </div>
         </li>
+        {{ end }}
     {{- end -}}
     </ul>
 
