@@ -14,8 +14,8 @@ issue:
   - "noctalia"
   - "plugins"
 terms: "dekstop"
-owner: "Rakha Herlambang"
-description: "Cara menggunakan plugins di noctalia"
+owner: "rakha-herlambang"
+description: "Panduan praktis untuk mencari, memasang, mengaktifkan, hingga mengelola pembaruan plugin di Noctalia, baik melalui menu pengaturan maupun perintah terminal, agar pengalaman memakai Radova OS tetap rapi dan aman."
 ---
 
 # Cara Menggunakan Noctalia Plugins
