@@ -7,12 +7,12 @@ meta:
   file: "image.webp"
   desc: "Network Advance Troubleshooting Banner"
 term: network
-date: 2026-12-20T13:30:00+07:00
+date: 2026-12-25T13:30:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2027-12-20T13:30:00+07:00
-  close: 2027-12-20T13:30:00+07:00
+  start: 2027-02-05T13:30:00+07:00
+  close: 2027-03-05T13:30:00+07:00
   label: "Online Workshop"
   level: "Intermediet"
   certs: attende
