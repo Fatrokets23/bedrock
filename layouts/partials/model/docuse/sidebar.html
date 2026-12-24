@@ -21,7 +21,6 @@
     </button>
 </div>
 
-{{- /* Tab 1: Manual (halaman artikel di version aktif, fallback ke section clouder) */ -}}
 {{- $manuals := .RegularPages -}}
 {{- if and (eq (len $manuals) 0) .IsPage .Parent -}}
     {{- $manuals = .Parent.RegularPages -}}
@@ -68,7 +67,7 @@
 <div id="panel-package" class="side-panel hidden" role="tabpanel">
     {{- $pnum := 0 -}}
     {{- $packages := slice -}}
-    {{- with site.GetPage "/packer" -}}
+    {{- with site.GetPage "/clouder" -}}
         {{- range .Sections -}}
             {{- range .Sections -}}
                 {{- $packages = $packages | append . -}}

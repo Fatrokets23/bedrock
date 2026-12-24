@@ -1,14 +1,30 @@
 .docuse .library {
     border-top: 1px solid var(--border-line);
 
-    .wrap { padding-inline: var(--section-gaps); }
-    .side-col { top: 6rem; }
-    .docs-col .hero { padding-inline: 0; }
-    .doc-article { color: var(--text-primary-900); line-height: 1.75; }
-    .doc-article .desc { color: var(--text-primary-400); }
+    .wrap {
+        padding-inline: var(--section-gaps);
+    }
 
-    // Kiri: Tab Switch Manual | Package
-    .side-tabs { border-bottom: 1px solid var(--border-line); }
+    .side-col {
+        top: 6rem;
+    }
+
+    .docs-col .hero {
+        padding-inline: 0;
+    }
+
+    .doc-article {
+        color: var(--text-primary-900);
+        line-height: 1.75;
+
+        .desc {
+            color: var(--text-primary-400);
+        }
+    }
+
+    .side-tabs {
+        border-bottom: 1px solid var(--border-line);
+    }
 
     .side-tab {
         background: transparent;
@@ -25,32 +41,59 @@
         }
     }
 
-    .index-list li { border-bottom: 1px solid var(--border-line); }
+    .index-list li {
+        border-bottom: 1px solid var(--border-line);
+    }
 
     .row-link {
         color: var(--text-primary-900);
         transition: color 0.16s ease;
 
-        .glyph, i { color: var(--text-primary-400); transition: color 0.16s ease, transform 0.16s ease; }
+        .glyph,
+        i {
+            color: var(--text-primary-400);
+            transition: color 0.16s ease, transform 0.16s ease;
+        }
 
         &:hover {
             color: var(--red-600);
-            .glyph, i { color: var(--red-600); }
-            i { transform: translateX(0.25rem); }
+
+            .glyph,
+            i {
+                color: var(--red-600);
+            }
+
+            i {
+                transform: translateX(0.25rem);
+            }
         }
     }
 
-    // Kanan: Header & Dropdown Chapter / Version
     .docs-head {
         border-bottom: 1px solid var(--border-over);
-        .kicker { color: var(--red-600); letter-spacing: 0.06em; }
+
+        .kicker {
+            color: var(--red-600);
+            letter-spacing: 0.06em;
+        }
+
+        .meta-count {
+            color: var(--text-primary-400);
+            letter-spacing: 0.06em;
+        }
     }
 
     .chap-btn,
     .ver-btn {
         cursor: pointer;
-        .caret { transition: transform 0.2s ease; }
-        &[aria-expanded="true"] .caret { transform: rotate(180deg); }
+
+        .caret {
+            transition: transform 0.2s ease;
+        }
+
+        &[aria-expanded="true"] .caret {
+            transform: rotate(180deg);
+        }
     }
 
     .chap-btn {
@@ -78,13 +121,18 @@
         min-width: 12rem;
         background: var(--surface-900);
         border: 1px solid var(--border-line);
+        border-top: 2px solid var(--red-600);
 
         .ver-label {
             color: var(--text-primary-400);
+            background: var(--surface-800);
             letter-spacing: 0.08em;
+            border-bottom: 1px solid var(--border-line);
         }
 
-        li:not(:last-child) { border-bottom: 1px solid var(--border-line); }
+        li:not(:last-child) {
+            border-bottom: 1px solid var(--border-line);
+        }
     }
 
     .ver-opt {
@@ -93,7 +141,9 @@
         white-space: nowrap;
         transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 
-        .ver-meta { color: var(--text-primary-400); }
+        .ver-meta {
+            color: var(--text-primary-400);
+        }
 
         &:hover {
             background: var(--surface-800);
@@ -104,22 +154,33 @@
             background: var(--surface-800);
             color: var(--red-600);
             border-left-color: var(--red-600);
-            .ver-meta { color: var(--red-600); }
+
+            .ver-meta {
+                color: var(--red-600);
+            }
         }
     }
 
-    // Card Documentation (peta utuh)
-    .doc-card {
+    .atlas-row {
         background: var(--surface-900);
-        border: 1px solid var(--border-card);
-        transition: border-color 0.16s ease, background-color 0.16s ease;
+        border-bottom: 1px solid var(--border-line);
+        border-left: 2px solid transparent;
+        transition: background-color 0.16s ease, border-color 0.16s ease;
 
-        > a { flex: 1; }
+        .atlas-num {
+            color: var(--text-primary-400);
+            transition: color 0.16s ease;
+        }
+
+        .atlas-body {
+            min-width: 0;
+        }
 
         .media {
             overflow: hidden;
             background: var(--surface-800);
             border: 1px solid var(--border-line);
+            transition: border-color 0.16s ease;
 
             img {
                 aspect-ratio: 16 / 9;
@@ -127,22 +188,61 @@
             }
         }
 
-        .ch { color: var(--red-900); letter-spacing: 0.05em; }
-        .ver, .desc { color: var(--text-primary-400); }
-        .title { color: var(--text-primary-900); }
+        .ch {
+            color: var(--red-900);
+            letter-spacing: 0.05em;
+        }
+
+        .ver,
+        .desc {
+            color: var(--text-primary-400);
+        }
+
+        .title a {
+            color: var(--text-primary-900);
+            transition: color 0.16s ease;
+        }
+
+        .ver-link {
+            background: var(--surface-900);
+            color: var(--text-primary-900);
+            border: 1px solid var(--border-line);
+            letter-spacing: 0.04em;
+            transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+
+            &:hover {
+                color: var(--red-600);
+                border-color: var(--border-over);
+            }
+        }
 
         .cta {
             margin-top: auto;
             border-top: 1px solid var(--border-line);
             color: var(--text-accents-600);
-            i { transition: transform 0.16s ease; }
+            letter-spacing: 0.04em;
+
+            i {
+                transition: transform 0.16s ease;
+            }
+
+            &:hover i {
+                transform: translateX(0.25rem);
+            }
         }
 
         &:hover {
             background: var(--surface-800);
-            border-color: var(--border-over);
-            .title { color: var(--red-600); }
-            .cta i { transform: translateX(0.25rem); }
+            border-left-color: var(--red-600);
+
+            .atlas-num,
+            .title a {
+                color: var(--red-600);
+            }
+
+            .media {
+                border-color: var(--border-over);
+            }
         }
     }
 }

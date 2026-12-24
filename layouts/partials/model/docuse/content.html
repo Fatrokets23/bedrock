@@ -1,72 +1,31 @@
-    <div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4 xs:mb-6">                                                                   
-        <span class="kicker ff-mono uppercase fw-700 xs:text-xs">DOC // DOCUMENTATION</span>                                                                       
-                                                                                                                                                                   
-        <div class="ver-drop relative">                                                                                                                            
-            <button                                                                                                                                                
-                type="button"                                                                                                                                      
-                id="doc-ver-toggle"                                                                                                                                
-                class="ver-btn inline-flex items-center round-md fw-600 xs:gap-2 xs:py-2 xs:px-3 xs:text-xs"                                                       
-                aria-expanded="false"                                                                                                                              
-                aria-controls="doc-ver-menu"                                                                                                                       
-            >                                                                                                                                                      
-                <span id="doc-ver-label">All Chapters</span>                                                                                                       
-                <i class="ph ph-caret-down caret xs:text-xs" aria-hidden="true"></i>                                                                               
-            </button>                                                                                                                                              
-                                                                                                                                                                   
-            <ul id="doc-ver-menu" class="ver-menu absolute right-0 z-30 round-md shadow-lg hidden xs:p-2" role="menu">                                             
-                <li>                                                                                                                                               
-                    <button type="button" class="ver-opt flex items-center justify-between w-full round-sm xs:py-2 xs:px-3 xs:text-xs" data-doc-filter="all"       
-                    aria-current="true">                                                                                                                           
-                        <span>All Chapters</span>                                                                                                                  
-                    </button>                                                                                                                                      
-                </li>                                                                                                                                              
-                {{- range .Sections -}}                                                                                                                            
-                    <li>                                                                                                                                           
-                        <button type="button" class="ver-opt flex items-center justify-between w-full round-sm capitalize xs:py-2 xs:px-3 xs:text-xs"              
-                        data-doc-filter="{{ lower .Title }}">                                                                                                      
-                            <span>{{ .Title }}</span>                                                                                                              
-                            {{- if .Sections -}}<span class="ff-mono xs:text-xss">{{ len .Sections }}v</span>{{- end -}}                                           
-                        </button>                                                                                                                                  
-                    </li>                                                                                                                                          
-                {{- end -}}                                                                                                                                        
-            </ul>                                                                                                                                                  
-        </div>                                                                                                                                                     
-    </div>                                                                                                                                                         
-                                                                                                                                                                   
-    {{- $dnum := 0 -}}                                                                                                                                             
-    <ul class="grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2">                                                                                                       
-        {{- range .Sections -}}                                                                                                                                    
-            {{- $dnum = add $dnum 1 -}}                                                                                                                            
-            {{- $cover := "" -}}                                                                                                                                   
-            {{- with .Resources.Get "cover.webp" -}}                                                                                                               
-                {{- $cover = .RelPermalink -}}                                                                                                                     
-            {{- end -}}
-  
-            <li class="doc-card flex flex-col round-md" data-chapter="{{ lower .Title }}">
-                <a class="flex flex-col w-full xs:p-4 sm:p-6" href="{{ .RelPermalink }}">
-                    {{- with $cover -}}
-    			<figure class="media w-full round-md xs:p-3 xs:mb-4">
-                            <img class="block w-full" src="{{ . }}" alt="{{ $.Title }}" loading="lazy" decoding="async">
-    			</figure>
-                    {{- end -}}
-  
-                    <div class="card-meta flex items-center justify-between ff-mono xs:mb-2">
-    			<span class="ch uppercase fw-700 xs:text-xss">CH.{{ printf "%02d" $dnum }}</span>
-    			{{- if .Sections -}}
-                            <span class="ver xs:text-xss">{{ len .Sections }} Version</span>
-    			{{- end -}}
-                    </div>
-  
-                    <h2 class="title fw-700 capitalize xs:text-lg xs:mb-2 md:text-xl">{{ .Title }}</h2>
-  
-                    {{- with (or .Params.heros.desc .Description) -}}
-    			<p class="desc xs:text-xs xs:mb-4 md:text-sm">{{ . | plainify | truncate 100 }}</p>
-                    {{- end -}}
-  
-                    <span class="cta inline-flex items-center fw-600 xs:gap-2 xs:pt-3 xs:text-xs">
-    			Open Docs <i class="ph ph-arrow-right" aria-hidden="true"></i>
-                    </span>
-                </a>
-            </li>
-        {{- end -}}
-    </ul>
+<div class="main docuse">
+    <section class="library xs:py-8 md:py-12">
+        <div class="wrap grid items-start xs:grid-cols-1 xs:gap-8 lg:grid-cols-12 lg:gap-12">
+            <aside class="side-col xs:col-span-1 lg:col-span-3 lg:sticky">
+                {{- partial "model/docuse/sidebar.html" . -}}
+            </aside>
+            <div class="docs-col xs:col-span-1 lg:col-span-9">
+                {{- partial "model/docuse/verdrop.html" . -}}
+                {{- partial "modul/section/heroest.html" . -}}
+
+                {{- with .RegularPages -}}
+                    {{- $pnum := 0 -}}
+                    <ul class="index-list xs:mt-8">
+                        {{- range . -}}
+                            {{- $pnum = add $pnum 1 -}}
+                            <li>
+                                <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .RelPermalink }}">
+                                    <span class="flex items-center xs:gap-3">
+                                        <span class="glyph ff-mono fw-700 xs:text-xs">{{ printf "%02d" $pnum }}</span>
+                                        <span class="fw-600 xs:text-sm">{{ .LinkTitle }}</span>
+                                    </span>
+                                    <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                        {{- end -}}
+                    </ul>
+                {{- end -}}
+            </div>
+        </div>
+    </section>
+</div>
