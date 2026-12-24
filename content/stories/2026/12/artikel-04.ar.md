@@ -15,7 +15,9 @@ issue:
 - "plugins"
 - "noctalia"
 terms: "سطح المكتب"
-owner: "Rakha Herlambang"
+owner:
+- "rakha-herlambang"
+- "suyuthi-al-kautsar"
 description: "التعرف على الإضافات في Noctalia"
 ---
 
