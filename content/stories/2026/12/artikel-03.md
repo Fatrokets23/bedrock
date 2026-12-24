@@ -9,13 +9,13 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "Mengenal Luciole di Radova OS: Pengalaman Mengelola File yang Rapi dan Nyaman"
+title: "Getting to Know Luciole on Radova OS: A Neat and Comfortable File Management Experience"
 issue:
   - "file manager"
   - "luciole"
 terms: "file manager"
 owner: "Rakha Herlambang"
-description: " menggunakan file manager luciole."
+description: "A practical guide to getting to know and using Luciole as your daily file manager on Radova OS, from navigating folders and creating new directories to comfortably organizing and sorting your files."
 ---
 # Getting to Know Luciole on Radova OS: A Neat and Comfortable File Management Experience
 
