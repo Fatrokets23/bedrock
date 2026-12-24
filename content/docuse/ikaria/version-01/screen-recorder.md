@@ -1,5 +1,5 @@
 ---
-title: "Indonesia"
+title: "Panduan Merekam Layar di Linux Radova"
 heros:
     lead_bold: Learn by Doing,
     lead_base: Not Just Watching
