@@ -15,7 +15,7 @@ issue:
   - "nftables"
   - "linux networking"
 terms: "traditional"
-owner: "Ahmad Bayhaqi"
+owner: "Rakha Herlambang"
 description: "A practical guide to managing network interfaces, configuring nftables firewalls, and securing remote access on Radova Linux."
 ---
 

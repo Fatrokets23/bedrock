@@ -1,5 +1,5 @@
 ---
-date: 2026-12-22T09:00:00-07:00
+date: 2026-12-24T09:00:00-07:00
 feat: 
   file: "cover.jpg"
   desc: "cover.jpg"
@@ -9,14 +9,14 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "pengaruh kesurupan di dunia"
+title: "Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS"
 issue:
-  - "firewall"
-  - "nftables"
-  - "linux networking"
-terms: "traditional"
-owner: "Ahmad Bayhaqi"
-description: "A practical guide to managing network interfaces, configuring nftables firewalls, and securing remote access on Radova Linux."
+  - "linux"
+  - "comand"
+  - "pacman"
+terms: "package manager"
+owner: "Rakha Herlambang"
+description: "Cara mengistal aplikasi menggunakan pacman di linuk"
 ---
 
 # Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS

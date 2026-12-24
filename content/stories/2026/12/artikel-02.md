@@ -9,14 +9,13 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "pengaruh kesurupan di dunia"
+title: "Mengenal Perintah Dasar Terminal: Panduan Praktis untuk Pengguna Radova OS"
 issue:
-  - "firewall"
-  - "nftables"
-  - "linux networking"
-terms: "traditional"
-owner: "Ahmad Bayhaqi"
-description: "A practical guide to managing network interfaces, configuring nftables firewalls, and securing remote access on Radova Linux."
+  - "comand"
+  - "linux"
+terms: "linux"
+owner: "Rakha Herlambang"
+description: "Mengenal perintah perintah dasar di linux"
 ---
 # Mengenal Perintah Dasar Terminal: Panduan Praktis untuk Pengguna Radova OS
 
