@@ -1,5 +1,6 @@
 ---
 date: 2026-01-08T07:00:00
+sorts: 5
 feat:
   file: "image-wallpaper-1.png"
   desc: "Thumbnail cara mengganti wallpaper di Noctalia"
