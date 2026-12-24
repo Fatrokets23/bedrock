@@ -15,7 +15,9 @@ issue:
 - "command"
 - "pacman"
 terms: "مدير الحزم"
-owner: "Rakha Herlambang"
+owner:
+- "rakha-herlambang"
+- "suyuthi-al-kautsar"
 description: "طريقة تثبيت التطبيقات باستخدام أداة pacman في لينكس"
 ---
 
