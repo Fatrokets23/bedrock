@@ -1,0 +1,62 @@
+    <div class="side-tabs flex items-center xs:gap-4 xs:mb-4" role="tablist" aria-label="Sidebar switch">                                                          
+        <button
+            type="button"                                                                                                                                          
+            class="side-tab fw-600 xs:py-2 xs:text-xs md:text-sm"
+            role="tab"                                                                                                                                             
+            data-side-tab="panel-manual"
+            aria-selected="true"                                                                                                                                   
+            aria-controls="panel-manual"                                                                                                                           
+        >                                                                                                                                                          
+            Manual                                                                                                                                                 
+        </button>                                                                                                                                                  
+        <button                                                                                                                                                    
+            type="button"                                                                                                                                          
+            class="side-tab fw-600 xs:py-2 xs:text-xs md:text-sm"                                                                                                  
+            role="tab"                                                                                                                                             
+            data-side-tab="panel-package"                                                                                                                          
+            aria-selected="false"                                                                                                                                  
+            aria-controls="panel-package"
+        >
+            Package                                                                                                                                                
+        </button>                                                                                                                                                  
+    </div>
+
+        <div id="panel-manual" class="side-panel" role="tabpanel">
+        <ul class="index-list">
+            {{- $manuals := slice                                                                                                                                  
+    		(dict "key" "A" "name" "Archival & LUKS2" "url" "/docuse/ikaria/")
+                (dict "key" "B" "name" "Bootloader & UEFI" "url" "/docuse/ikaria/")                                                                                
+                (dict "key" "N" "name" "Networking & Firewall" "url" "/docuse/ikaria/")                                                                            
+    		(dict "key" "S" "name" "Systemd & Services" "url" "/docuse/ikaria/")
+            -}}                                                                                                                                                    
+            {{- range $manuals -}}                                                                                                                                 
+                <li>                                                                                                                                               
+                    <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .url | relLangURL }}">                                         
+                        <span class="flex items-center xs:gap-3">                                                                                                  
+                            <span class="glyph ff-mono fw-700 xs:text-lg">{{ .key }}</span>                                                                        
+                            <span class="xs:text-sm">{{ .name }}</span>                                                                                            
+    			</span>
+                        <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>                                                                            
+                    </a>                                                                                                                                           
+                </li>                                                                                                                                              
+            {{- end -}}
+        </ul>                                                                                                                                                      
+    </div>                                                                                                                                                         
+  
+    <div id="panel-package" class="side-panel hidden" role="tabpanel">                                                                                             
+        {{- $pnum := 0 -}}
+        <ul class="index-list">
+            {{- range first 8 (where site.RegularPages "Section" "packer").ByTitle -}}
+                {{- $pnum = add $pnum 1 -}}                                                                                                                        
+                <li>                                                                                                                                               
+                    <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .RelPermalink }}">                                             
+                        <span class="flex items-center xs:gap-3">                                                                                                  
+                            <span class="glyph ff-mono fw-700 xs:text-sm">{{ printf "%02d" $pnum }}</span>                                                         
+                            <span class="ff-mono xs:text-xs md:text-sm">{{ .Title }}</span>                                                                        
+                        </span>                                                                                                                                    
+                        <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>                                                                            
+                    </a>                                                                                                                                           
+                </li>                                                                                                                                              
+            {{- end -}}                                                                                                                                            
+        </ul>                                                                                                                                                      
+    </div>

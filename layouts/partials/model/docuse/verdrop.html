@@ -1,0 +1,29 @@
+    {{- $versions := cond (gt (len .Sections) 0) .Sections .Parent.Sections -}}                                                                                    
+    <div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4 xs:mb-6">                                                                   
+        <span class="kicker ff-mono uppercase fw-700 xs:text-xs">DOC // {{ .Title }}</span>                                                                        
+                                                                                                                                                                   
+        {{- if $versions -}}                                                                                                                                       
+            <div class="ver-drop relative">                                                                                                                        
+                <button                                                                                                                                            
+                    type="button"                                                                                                                                  
+                    id="doc-ver-toggle"                                                                                                                            
+                    class="ver-btn inline-flex items-center round-md fw-600 xs:gap-2 xs:py-2 xs:px-3 xs:text-xs"                                                   
+                    aria-expanded="false"                                                                                                                          
+                    aria-controls="doc-ver-menu"                                                                                                                   
+                >                                                                                                                                                  
+                    <span id="doc-ver-label">{{ .Title }}</span>                                                                                                   
+                    <i class="ph ph-caret-down caret xs:text-xs" aria-hidden="true"></i>                                                                           
+                </button>                                                                                                                                          
+                                                                                                                                                                   
+                <ul id="doc-ver-menu" class="ver-menu absolute right-0 z-30 round-md shadow-lg hidden xs:p-2" role="menu">                                         
+                    {{- range $versions -}}                                                                                                                        
+                        <li>                                                                                                                                       
+                            <a class="ver-opt flex items-center justify-between w-full round-sm capitalize xs:py-2 xs:px-3 xs:text-xs" href="{{ .RelPermalink }}"> 
+    				<span>{{ .LinkTitle }}</span>
+                            </a>
+    			</li>
+                    {{- end -}}
+                </ul>
+            </div>
+        {{- end -}}
+    </div>

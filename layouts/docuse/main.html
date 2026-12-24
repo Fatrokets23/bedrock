@@ -12,20 +12,22 @@
 
 {{- define "data" }} data-page="index" {{ end -}}
 
-{{- define "main" -}}
-
-   <div class="main docuse">
-
-                {{- partial "modul/section/heroest.html" . -}}
-
-    </div>
-{{- end -}}
-
+    {{- define "main" -}}
+        <div class="main docuse">                                                                                                                                  
+            {{- partial "modul/section/heroest.html" . -}}
+                                                                                                                                                                   
+            <section class="library xs:py-8 md:py-12" aria-label="Radova Library">                                                                                 
+                <div class="wrap">                                                                                                                                 
+                    {{- partial "model/docuse/maindocs.html" . -}}                                                                                                 
+                </div>                                                                                                                                             
+            </section>
+        </div>
+    {{- end -}}
 
 {{- define "defers" -}}
 
     {{- with resources.Get "script/model/docuse/defe.scss" -}}
-        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}

@@ -21,13 +21,15 @@
             {{ end }}
             
         </div>
-        <div class="row grid grid-cols-12">
-            <div class="left col-span-3">
+            <div class="row grid items-start xs:grid-cols-1 xs:gap-6 lg:grid-cols-12 lg:gap-8">
+                <div class="left xs:col-span-1 lg:col-span-3">
+                    {{- partial "model/docuse/sidebar.html" . -}}
+                </div>
+                <div class="right xs:col-span-1 lg:col-span-9">
+                    {{- partial "modul/section/heroest.html" . -}}
+                    {{- partial "model/docuse/content.html" . -}}
+                </div>
             </div>
-            <div class="right col-span-9">
-                {{- partial "modul/section/heroest.html" . -}}
-            </div>
-        </div>
     </div>
 {{- end -}}
 
