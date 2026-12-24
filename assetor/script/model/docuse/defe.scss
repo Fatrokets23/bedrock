@@ -1,113 +1,148 @@
-    .docuse .library {                                                                                                                                             
-        border-top: 1px solid var(--border-line);                                                                                                                  
-                                                                                                                                                                   
-        .wrap { padding-inline: var(--section-gaps); }                                                                                                             
-        .side-col { top: 6rem; }                                                                                                                                   
-                                                                                                                                                                   
-        // Kiri: Tab Switch Manual | Package                                                                                                                       
-        .side-tabs { border-bottom: 1px solid var(--border-line); }                                                                                                
-                                                                                                                                                                   
-        .side-tab {                                                                                                                                                
-            background: transparent;                                                                                                                               
-            border: 0;                                                                                                                                             
-            border-bottom: 2px solid transparent;                                                                                                                  
-            color: var(--text-primary-400);                                                                                                                        
-            cursor: pointer;                                                                                                                                       
-            transition: color 0.16s ease, border-color 0.16s ease;                                                                                                 
-                                                                                                                                                                   
-            &:hover,                                                                                                                                               
-            &[aria-selected="true"] {                                                                                                                              
-                color: var(--text-primary-900);                                                                                                                    
-                border-bottom-color: var(--red-600);                                                                                                               
-            }                                                                                                                                                      
-        }                                                                                                                                                          
-                                                                                                                                                                   
-        .index-list li { border-bottom: 1px solid var(--border-line); }                                                                                            
-                                                                                                                                                                   
-        .row-link {                                                                                                                                                
-            color: var(--text-primary-900);                                                                                                                        
-            transition: color 0.16s ease;                                                                                                                          
-                                                                                                                                                                   
-            .glyph, i { color: var(--text-primary-400); transition: color 0.16s ease, transform 0.16s ease; }                                                      
-                                                                                                                                                                   
-            &:hover {                                                                                                                                              
-                color: var(--red-600);                                                                                                                             
-                .glyph, i { color: var(--red-600); }                                                                                                               
-                i { transform: translateX(0.25rem); }                                                                                                              
-            }                                                                                                                                                      
-        }                                                                                                                                                          
-                                                                                                                                                                   
-        // Kanan: Header & Dropdown Version/Chapter                                                                                                                
-        .docs-head {                                                                                                                                               
-            border-bottom: 1px solid var(--border-line);                                                                                                           
-            .kicker { color: var(--red-600); letter-spacing: 0.06em; }                                                                                             
-        }                                                                                                                                                          
-                                                                                                                                                                   
-        .ver-btn {                                                                                                                                                 
-            background: var(--surface-800);                                                                                                                        
-            color: var(--text-primary-900);                                                                                                                        
-            border: 1px solid var(--border-card);                                                                                                                  
-            cursor: pointer;                                                                                                                                       
-                                                                                                                                                                   
-            .caret { transition: transform 0.2s ease; }                                                                                                            
-            &[aria-expanded="true"] .caret { transform: rotate(180deg); }                                                                                          
-            &:hover { border-color: var(--border-over); }                                                                                                          
-        }                                                                                                                                                          
-                                                                                                                                                                   
-        .ver-menu {                                                                                                                                                
-            top: calc(100% + 0.5rem);                                                                                                                              
-            min-width: 12rem;                                                                                                                                      
-            background: var(--surface-900);                                                                                                                        
-            border: 1px solid var(--border-card);                                                                                                                  
-        }                                                                                                                                                          
-                                                                                                                                                                   
-        .ver-opt {                                                                                                                                                 
-            background: transparent;                                                                                                                               
-            border: 0;                                                                                                                                             
-            color: var(--text-primary-900);                                                                                                                        
-            cursor: pointer;                                                                                                                                       
-                                                                                                                                                                   
-            &:hover, &[aria-current="true"] {                                                                                                                      
-                background: var(--surface-800);                                                                                                                    
-                color: var(--red-600);                                                                                                                             
-            }                                                                                                                                                      
-        }                                                                                                                                                          
-                                                                                                                                                                   
-        // Card Documentation (peta utuh)                                                                                                                          
-        .doc-card {                                                                                                                                                
-            background: var(--surface-900);                                                                                                                        
-            border: 1px solid var(--border-card);                                                                                                                  
-            transition: border-color 0.16s ease, background-color 0.16s ease;                                                                                      
-                                                                                                                                                                   
-            > a { flex: 1; }                                                                                                                                       
-                                                                                                                                                                   
-            .media {                                                                                                                                               
-                overflow: hidden;                                                                                                                                  
-                background: var(--surface-800);                                                                                                                    
-                border: 1px solid var(--border-line);                                                                                                              
-                                                                                                                                                                   
-                img {                                                                                                                                              
-                    aspect-ratio: 16 / 9;                                                                                                                          
-                    object-fit: contain;                                                                                                                           
-                }                                                                                                                                                  
-            }                                                                                                                                                      
-                                                                                                                                                                   
-            .ch { color: var(--red-900); letter-spacing: 0.05em; }                                                                                                 
-            .ver, .desc { color: var(--text-primary-400); }                                                                                                        
-            .title { color: var(--text-primary-900); }                                                                                                             
-                                                                                                                                                                   
-            .cta {                                                                                                                                                 
-                margin-top: auto;                                                                                                                                  
-                border-top: 1px solid var(--border-line);                                                                                                          
-                color: var(--text-accents-600);                                                                                                                    
-                i { transition: transform 0.16s ease; }                                                                                                            
-            }                                                                                                                                                      
-                                                                                                                                                                   
-            &:hover {                                                                                                                                              
-                background: var(--surface-800);                                                                                                                    
-                border-color: var(--border-over);                                                                                                                  
-                .title { color: var(--red-600); }                                                                                                                  
-                .cta i { transform: translateX(0.25rem); }                                                                                                         
-            }                                                                                                                                                      
-        }                                                                                                                                                          
-    } 
+.docuse .library {
+    border-top: 1px solid var(--border-line);
+
+    .wrap { padding-inline: var(--section-gaps); }
+    .side-col { top: 6rem; }
+    .docs-col .hero { padding-inline: 0; }
+    .doc-article { color: var(--text-primary-900); line-height: 1.75; }
+    .doc-article .desc { color: var(--text-primary-400); }
+
+    // Kiri: Tab Switch Manual | Package
+    .side-tabs { border-bottom: 1px solid var(--border-line); }
+
+    .side-tab {
+        background: transparent;
+        border: 0;
+        border-bottom: 2px solid transparent;
+        color: var(--text-primary-400);
+        cursor: pointer;
+        transition: color 0.16s ease, border-color 0.16s ease;
+
+        &:hover,
+        &[aria-selected="true"] {
+            color: var(--text-primary-900);
+            border-bottom-color: var(--red-600);
+        }
+    }
+
+    .index-list li { border-bottom: 1px solid var(--border-line); }
+
+    .row-link {
+        color: var(--text-primary-900);
+        transition: color 0.16s ease;
+
+        .glyph, i { color: var(--text-primary-400); transition: color 0.16s ease, transform 0.16s ease; }
+
+        &:hover {
+            color: var(--red-600);
+            .glyph, i { color: var(--red-600); }
+            i { transform: translateX(0.25rem); }
+        }
+    }
+
+    // Kanan: Header & Dropdown Chapter / Version
+    .docs-head {
+        border-bottom: 1px solid var(--border-over);
+        .kicker { color: var(--red-600); letter-spacing: 0.06em; }
+    }
+
+    .chap-btn,
+    .ver-btn {
+        cursor: pointer;
+        .caret { transition: transform 0.2s ease; }
+        &[aria-expanded="true"] .caret { transform: rotate(180deg); }
+    }
+
+    .chap-btn {
+        background: transparent;
+        border: 0;
+    }
+
+    .ver-btn {
+        background: var(--surface-900);
+        color: var(--text-primary-900);
+        border: 1px solid var(--border-line);
+        letter-spacing: 0.04em;
+        transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+
+        &:hover,
+        &[aria-expanded="true"] {
+            color: var(--red-600);
+            background: var(--surface-800);
+            border-color: var(--border-over);
+        }
+    }
+
+    .ver-menu {
+        top: calc(100% + 0.5rem);
+        min-width: 12rem;
+        background: var(--surface-900);
+        border: 1px solid var(--border-line);
+
+        .ver-label {
+            color: var(--text-primary-400);
+            letter-spacing: 0.08em;
+        }
+
+        li:not(:last-child) { border-bottom: 1px solid var(--border-line); }
+    }
+
+    .ver-opt {
+        color: var(--text-primary-900);
+        border-left: 2px solid transparent;
+        white-space: nowrap;
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+
+        .ver-meta { color: var(--text-primary-400); }
+
+        &:hover {
+            background: var(--surface-800);
+            color: var(--red-600);
+        }
+
+        &[aria-current="true"] {
+            background: var(--surface-800);
+            color: var(--red-600);
+            border-left-color: var(--red-600);
+            .ver-meta { color: var(--red-600); }
+        }
+    }
+
+    // Card Documentation (peta utuh)
+    .doc-card {
+        background: var(--surface-900);
+        border: 1px solid var(--border-card);
+        transition: border-color 0.16s ease, background-color 0.16s ease;
+
+        > a { flex: 1; }
+
+        .media {
+            overflow: hidden;
+            background: var(--surface-800);
+            border: 1px solid var(--border-line);
+
+            img {
+                aspect-ratio: 16 / 9;
+                object-fit: contain;
+            }
+        }
+
+        .ch { color: var(--red-900); letter-spacing: 0.05em; }
+        .ver, .desc { color: var(--text-primary-400); }
+        .title { color: var(--text-primary-900); }
+
+        .cta {
+            margin-top: auto;
+            border-top: 1px solid var(--border-line);
+            color: var(--text-accents-600);
+            i { transition: transform 0.16s ease; }
+        }
+
+        &:hover {
+            background: var(--surface-800);
+            border-color: var(--border-over);
+            .title { color: var(--red-600); }
+            .cta i { transform: translateX(0.25rem); }
+        }
+    }
+}

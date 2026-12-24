@@ -1,41 +1,41 @@
-    <div class="docs-head flex items-center justify-between xs:pb-4 xs:mb-6">                                                                                      
-        <span class="kicker ff-mono uppercase fw-700 xs:text-xs">DOC // DOCUMENTATION</span>                                                                       
-    </div>                                                                                                                                                         
-                                                                                                                                                                   
-    {{- $dnum := 0 -}}
-    <ul class="grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2">                                                                                                       
-        {{- range .Sections -}}
-            {{- $dnum = add $dnum 1 -}}
-            {{- $cover := "" -}}                                                                                                                                   
-            {{- with .Resources.Get "cover.webp" -}}
-                {{- $cover = .RelPermalink -}}
-            {{- end -}}
-  
-            <li class="doc-card flex flex-col round-md">                                                                                                           
-                <a class="flex flex-col w-full xs:p-4 sm:p-6" href="{{ .RelPermalink }}">                                                                          
-                    {{- with $cover -}}
-                        <figure class="media w-full round-md xs:p-3 xs:mb-4">                                                                                      
-                            <img class="block w-full" src="{{ . }}" alt="{{ $.Title }}" loading="lazy" decoding="async">                                           
-                        </figure>                                                                                                                                  
-                    {{- end -}}                                                                                                                                    
-                                                                                                                                                                   
-                    <div class="card-meta flex items-center justify-between ff-mono xs:mb-2">                                                                      
-                        <span class="ch uppercase fw-700 xs:text-xss">CH.{{ printf "%02d" $dnum }}</span>                                                          
-                        {{- if .Sections -}}                                                                                                                       
-                            <span class="ver xs:text-xss">{{ len .Sections }} Version</span>                                                                       
-                        {{- end -}}                                                                                                                                
-                    </div>                                                                                                                                         
-                                                                                                                                                                   
-                    <h2 class="title fw-700 capitalize xs:text-lg xs:mb-2 md:text-xl">{{ .Title }}</h2>                                                            
-                                                                                                                                                                   
-                    {{- with (or .Params.heros.desc .Description) -}}                                                                                              
-                        <p class="desc xs:text-xs xs:mb-4 md:text-sm">{{ . | plainify | truncate 100 }}</p>                                                        
-                    {{- end -}}                                                                                                                                    
-                                                                                                                                                                   
-                    <span class="cta inline-flex items-center fw-600 xs:gap-2 xs:pt-3 xs:text-xs">                                                                 
-                        Open Docs <i class="ph ph-arrow-right" aria-hidden="true"></i>                                                                             
-                    </span>                                                                                                                                        
-                </a>                                                                                                                                               
-            </li>                                                                                                                                                  
-        {{- end -}}                                                                                                                                                
-    </ul>    
+<div class="docs-head flex items-center justify-between xs:pb-4 xs:mb-6">
+    <span class="kicker ff-mono uppercase fw-700 xs:text-xs">DOC // DOCUMENTATION</span>
+</div>
+
+{{- $dnum := 0 -}}
+<ul class="grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2">
+    {{- range .Sections -}}
+        {{- $dnum = add $dnum 1 -}}
+        {{- $cover := "" -}}
+        {{- with .Resources.Get "cover.webp" -}}
+            {{- $cover = .RelPermalink -}}
+        {{- end -}}
+
+        <li class="doc-card flex flex-col round-md">
+            <a class="flex flex-col xs:p-4 sm:p-6" href="{{ .RelPermalink }}">
+                {{- if $cover -}}
+                    <figure class="media round-md xs:p-3 xs:mb-4">
+                        <img class="block w-full" src="{{ $cover }}" alt="{{ .Title }}" loading="lazy" decoding="async">
+                    </figure>
+                {{- end -}}
+
+                <div class="card-meta flex items-center justify-between ff-mono xs:mb-2">
+                    <span class="ch uppercase fw-700 xs:text-xss">CH.{{ printf "%02d" $dnum }}</span>
+                    {{- if .Sections -}}
+                        <span class="ver xs:text-xss">{{ len .Sections }} Version</span>
+                    {{- end -}}
+                </div>
+
+                <h2 class="title fw-700 capitalize xs:text-lg xs:mb-2 md:text-xl">{{ .Title }}</h2>
+
+                {{- with (or .Params.heros.desc .Description) -}}
+                    <p class="desc xs:text-xs xs:mb-4 md:text-sm">{{ . | plainify | truncate 100 }}</p>
+                {{- end -}}
+
+                <span class="cta inline-flex items-center fw-600 xs:gap-2 xs:pt-3 xs:text-xs">
+                    Open Docs <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                </span>
+            </a>
+        </li>
+    {{- end -}}
+</ul>

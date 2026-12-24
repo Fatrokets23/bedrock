@@ -13,31 +13,34 @@
 {{- define "data" }} data-page="index" {{ end -}}
 
 {{- define "main" -}}
-
-   <div class="main docuse">
-        <div class="panel flex">
-            {{ range .Parent.Parent.Sections }}
-                <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
-            {{ end }}
-            
-        </div>
-            <div class="row grid items-start xs:grid-cols-1 xs:gap-6 lg:grid-cols-12 lg:gap-8">
-                <div class="left xs:col-span-1 lg:col-span-3">
+    <div class="main docuse">
+        <section class="library xs:py-8 md:py-12">
+            <div class="wrap grid items-start xs:grid-cols-1 xs:gap-8 lg:grid-cols-12 lg:gap-12">
+                <aside class="side-col xs:col-span-1 lg:col-span-3 lg:sticky">
                     {{- partial "model/docuse/sidebar.html" . -}}
-                </div>
-                <div class="right xs:col-span-1 lg:col-span-9">
-                    {{- partial "modul/section/heroest.html" . -}}
-                    {{- partial "model/docuse/content.html" . -}}
+                </aside>
+                <div class="docs-col xs:col-span-1 lg:col-span-9">
+                    {{- partial "model/docuse/verdrop.html" . -}}
+
+                    <article class="doc-article">
+                        <h1 class="fw-700 xs:text-2xl xs:mb-3 md:text-3xl">{{ .Title }}</h1>
+                        {{- with .Description -}}
+                            <p class="desc xs:text-sm xs:mb-6 md:text-md">{{ . }}</p>
+                        {{- end -}}
+                        <div class="prose">
+                            {{ .Content }}
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
     </div>
 {{- end -}}
-
 
 {{- define "defers" -}}
 
     {{- with resources.Get "script/model/docuse/defe.scss" -}}
-        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
@@ -49,6 +52,5 @@
         {{- end -}}
         <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
     {{- end -}}
-
 
 {{- end -}}
