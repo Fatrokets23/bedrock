@@ -1,5 +1,6 @@
 ---
 date: 2026-01-08T07:00:00
+sorts: 5
 feat:
   file: "image-wallpaper-1.png"
   desc: "How to change wallpaper in Noctalia thumbnail"
@@ -9,7 +10,7 @@ meta:
   desc: "How to change wallpaper in Noctalia banner"
   capt: "Radova OS Tutorial"
 draft: false
-title: "How to Change the Wallpaper in Noctalia (Radova OS)"
+title: "Change the Wallpaper"
 terms: "Desktop"
 issue:
   - "firewall"

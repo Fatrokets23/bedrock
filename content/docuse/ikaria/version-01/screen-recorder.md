@@ -1,5 +1,6 @@
 ---
-title: "Panduan Merekam Layar di Linux Radova"
+title: "Screen Recording"
+sorts: 6
 heros:
     lead_bold: Learn by Doing,
     lead_base: Not Just Watching
