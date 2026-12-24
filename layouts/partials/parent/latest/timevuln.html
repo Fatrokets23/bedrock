@@ -1,15 +1,8 @@
-<section class="timevuln ">
+<section class="timevuln">
     <div id="arrowvuln" class="head flex items-center justify-between xs:mb-4 md:mb-6 lg:mb-8" aria-label="Move arrowvuln" >
         <h2 class="xs:text-xs xs:pb-1 md:text-sm lg:text-md lg:pb-2">SECURITY UPDATE</h2>
         <div class="flex items-center">
-            <button
-            type="button"
-            id="vuln-toggle"
-            class="vuln-toggle inline-flex items-center lg:hidden"
-            aria-expanded="true"
-            aria-controls="security-update-list"
-            aria-label="Buka atau tutup daftar Security Update"
-            >
+            <button type="button" id="vuln-toggle" class="vuln-toggle inline-flex items-center lg:hidden" aria-expanded="true" aria-controls="security-update-list" aria-label="Buka atau tutup daftar Security Update" >
             <i class="ph ph-arrow-circle-up text-2xl ml-2" aria-hidden="true"></i>
             </button>
            
@@ -19,7 +12,7 @@
         {{- range first 4 (where site.RegularPages "Section" "secure").ByDate.Reverse -}}
             <li class="flex mb-12 xs:mb-6 md:mb-8 lg:mb-12">
                 <div class="mark absolute round-all"></div>
-                <a class="card xs:pl-6 lg:pl-8 " href="{{- .RelPermalink -}}"><article aria="CVE Item {{- .Params.cveid -}}">
+                <div class="card xs:pl-6 lg:pl-8 " href="{{ .RelPermalink }}"><article aria="CVE Item {{- .Params.cveid -}}">
                     <div class="head flex flex-wrap items-center justify-between xs:gap-2 xs:mb-3 lg:mb-4">
                         <time class="dates text-xs uppercase fw-600" datetime="{{- .Date.UTC.Format "2006-01-02T15:04:05Z" -}}">
                             {{- .Date.UTC.Format "02 Jan 2006" -}}<span class="time"> | {{- .Date.UTC.Format "15:04 GMT" -}}</span>
@@ -33,13 +26,13 @@
                         {{- with .Params.general.target -}}<p class="bran text-xs uppercase fw-600">{{- . -}}</p>{{- end -}}
                         {{- with .Params.cveid -}}<p class="cvid xs:text-xs md:text-sm uppercase fw-600">{{- . -}}</p>{{- end -}}
                     </div>
-                </article></a>
+                </article></div>
             </li>
         {{- end -}}
         <li class="flex mb-12">
-            <a class="action cta inline-flex items-center fw-600 xs:gap-1" href="/download/desktop">
+            <div class="action cta inline-flex items-center fw-600 xs:gap-1" href="/secure">
             Read More <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
-            </a>
+            </div>
         </li>
     </ul>
 </section>

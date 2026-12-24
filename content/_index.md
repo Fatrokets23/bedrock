@@ -57,8 +57,7 @@ rail_1:
       lead: "Gallery, Archive, Library, and Museum Automation System"
       icon: "ph-hard-drives"
       desc:
-        - "Run your various tasks quickly, efficiently, and easily."
-        - "Pre-integrated with the best open source and commercial services, including PostgreSQL, Ceph, and Kubernetes."
+        - "Run your various tasks quickly, efficiently, and easily. Pre-integrated with the best open source and commercial services, including PostgreSQL, Ceph, and Kubernetes."
       path:
         - name: "Explore"
           link: "/server"
