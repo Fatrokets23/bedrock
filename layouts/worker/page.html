@@ -1,0 +1,45 @@
+{{- define "title" -}}{{ .Title }}{{ end -}}
+
+{{- define "inline" -}}
+
+    {{- with resources.Get "script/model/upfront/head.scss" -}}
+        {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+        {{ $css := . | css.Sass $opt }}
+        <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
+    {{- end -}}
+
+{{- end -}}
+
+{{- define "data" }} data-page="index" {{ end -}}
+
+{{- define "main" -}}
+    
+    {{- partial "modul/section/heroest.html" . -}}
+    {{- partial "parent/upfront/chapter.html" . -}}
+    {{- partial "parent/upfront/raileds.html" . -}}
+    {{- partial "parent/upfront/leaders.html" . -}}
+    {{- partial "parent/upfront/diciple.html" . -}}
+    {{- partial "parent/upfront/preview.html" . -}}
+    {{- partial "parent/upfront/feature.html" . -}}
+
+{{- end -}}
+
+
+{{- define "defers" -}}
+
+    {{- with resources.Get "script/model/upfront/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+        <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+    {{ end }}
+
+    {{- with resources.Get "script/model/upfront/defe.js" -}}
+        {{- $jsx := . -}}
+        {{- if hugo.IsProduction -}}
+        {{- $jsx = . | minify | fingerprint -}}
+        {{- end -}}
+        <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+    {{- end -}}
+
+
+{{- end -}}

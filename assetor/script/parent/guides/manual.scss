@@ -1,0 +1,43 @@
+// Section 2: Manual Index (Sticky Giant-Letter Split)
+.manual-col {
+    min-width: 0;
+}
+
+.manual-head {
+    border-bottom: 1px solid var(--border-line);
+}
+
+.manual-glyph {
+    color: var(--red-600);
+    line-height: 1;
+}
+
+.alpha-rail {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.alpha-btn {
+    flex-shrink: 0;
+    background: var(--surface-900);
+    color: var(--text-primary-400);
+    border: 1px solid var(--border-line);
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+        color: var(--red-600);
+        border-color: var(--border-over);
+    }
+
+    &[aria-pressed="true"] {
+        color: var(--text-constra-900);
+        background: var(--red-600);
+        border-color: var(--red-600);
+    }
+}
+
+.manual-body,
+.manual-info {
+    min-width: 0;
+}
