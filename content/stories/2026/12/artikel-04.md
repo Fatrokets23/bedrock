@@ -9,14 +9,14 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "Mengenal Noctalia Plugins"
+title: "Getting to Know Noctalia Plugins"
 issue:
   - "fdekstop"
   - "plugins"
   - "noctalia"
 terms: "dekstop"
-owner: "Rakha Herlambang"
-description: "mengenal plugin di noctalia" 
+owner: "rakha-herlambang"
+description: "A brief guide to understanding the concept and benefits of the plugin system in Noctalia, and how official and community plugins help keep your desktop lightweight, neat, and tailored to daily needs on Radova OS." 
 ---
 
 # Getting to Know Noctalia Plugins
