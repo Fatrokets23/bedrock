@@ -1,0 +1,32 @@
+<section class="docuse xs:py-8 md:py-12" aria-label="Chapters Documentation">
+    <div class="wrap">
+        <div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4 xs:mb-8">
+            <span class="kicker ff-mono uppercase fw-700 xs:text-xs">01 // Select Chapters</span>
+            <span class="meta-count ff-mono uppercase xs:text-xss">DOCUMENTATION</span>
+        </div>
+        <div class="grid items-start ">
+        {{- with site.GetPage "/docuse" -}}
+            <ul class="list grid xs:grid-cols-1 lg:grid-cols-3 xs:gap-8 lg:gap-12">
+                {{ range .Sections.ByParam "sorts" }}
+                <li class="item xs:py-5 xs:px-4" >
+                    <a href="{{ .RelPermalink }}">
+                        <div class="flex items-center justify-between xs:gap-3 xs:mb-2">
+                            <span class="title inline-flex items-center xs:gap-3">
+                                <span class="ch ff-mono uppercase fw-700 xs:text-xss"> //</span>
+                                <span class="fw-700 capitalize xs:text-lg md:text-xl">{{ .Title }}</span>
+                            </span>
+                            <span class="vers inline-flex items-center ff-mono xs:gap-2 xs:text-xss">
+                                {{- if .Sections -}}{{ range .Sections }}{{ .Title }}{{- end -}}{{- end -}}
+                                <i class="ph ph-arrow-right xs:text-xs" aria-hidden="true"></i>
+                            </span>
+                        </div>
+                        {{- with (or .Params.heros.desc .Description) -}}
+                            <p class="desc xs:text-xs xs:mb-4 md:text-sm">{{- . | plainify | truncate 115 -}}</p>
+                        {{- end -}}
+                    </a>
+                </li>
+                {{- end -}}
+            </ul>            
+        {{- end -}}
+    </div>
+</section>
