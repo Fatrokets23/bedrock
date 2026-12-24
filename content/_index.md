@@ -7,13 +7,13 @@ heros:
         darks: home-dark.png
         light: home-light.png 
     action_1:
-        name: Download Radova
+        name: Our Events
         icon: ph-rocket-launch
-        link: https://test.com
+        link: /events
     action_2:
-        name: Explore Radovers
-        icon: ph-users
-        link: https://test.com 
+        name: Join Our Community
+        icon: ph-telegram-logo
+        link: https://t.me/radovalinux 
     init: init 1
     peel: RADOVA LINUX
     desc: Radova Linux brings a single innovation delivering lightness, stability, and flexibility, providing comfort and ease for you.

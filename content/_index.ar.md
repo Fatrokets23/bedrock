@@ -7,13 +7,13 @@ heros:
         darks: home-dark.png
         light: home-light.png 
     action_1:
-        name: تنزيل رادوفا
+        name: فعالياتنا
         icon: ph-rocket-launch
-        link: https://test.com
+        link: /events
     action_2:
-        name: استكشف الرادوفيين
-        icon: ph-users
-        link: https://test.com 
+        name: اانضم إلى مجتمعنا
+        icon: ph-telegram-logo
+        link: https://t.me/radovalinux
     init: init 1
     peel: RADOVA LINUX
     desc: تأتي رادوفا لينكس بابتكار واحد يوفر الخفة والاستقرار والمرونة، ويمنحك الراحة والسهولة.
