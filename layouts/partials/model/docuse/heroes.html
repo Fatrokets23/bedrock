@@ -1,0 +1,31 @@
+<section id="hero" class="hero relative xs:py-6 sm:py-8 md:py-12" aria-labelledby="hero-title">
+    <div class="grid items-center xs:grid-cols-1 xs:gap-6 md:grid-cols-2 md:gap-8 lg:gap-12">
+		<div class="left">
+			{{- with .Params.heros.feat -}}
+				{{- $page := $ -}}
+				<div class="hero-media">
+					{{- with .light -}}
+						{{- $light := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
+						{{- with $light -}}
+							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-light w-full xs:block" loading="eager" decoding="async">
+						{{- end -}}
+					{{- end -}}
+					{{- with .darks -}}
+						{{- $dark := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
+						{{- with $dark -}}
+							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-darks w-full xs:hidden" loading="eager" decoding="async">
+						{{- end -}}
+					{{- end -}}
+				</div>
+			{{- end -}}
+		</div>
+		<div class="right xs:pl-0 md:pl-8 lg:pl-8">
+			
+			<h1 id="hero-title" class="text-hero my-6 fw-600 xs:my-4 md:my-6">
+				{{- with .Params.heros.lead_bold -}}<div class="fw-400 lead-bold">{{ . }}</div>{{- end -}}
+				{{- with .Params.heros.lead_base -}}<div class="fw-400 lead-base">{{ . }}</div>{{- end -}}
+			</h1>
+			{{- with .Params.heros.desc -}}<p class="desc xs:text-md xs:mb-6 md:text-lg md:mb-8">{{ . }}</p>{{- end -}}
+		</div>
+    </div>
+</section>
