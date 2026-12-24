@@ -7,13 +7,13 @@ heros:
         darks: home-dark.png
         light: home-light.png 
     action_1:
-        name: Unduh Radova
+        name: Agenda Kita
         icon: ph-rocket-launch
         link: https://test.com
     action_2:
-        name: Jelajahi Radovers
-        icon: ph-users
-        link: https://test.com 
+        name: Gabung Komunitas
+        icon: ph-telegram-logo
+        link: https://t.me/radovalinux 
     init: init 1
     peel: RADOVA LINUX
     desc: Radova Linux hadir untuk satu inovasi yang menghadirkan keringanan, kestabilan, dan fleksibelitas, memberikan kenyamanan dan kemudahan untuk anda.
