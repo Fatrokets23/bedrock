@@ -1,0 +1,54 @@
+.up-prose {
+    line-height: 1.8;
+
+    h2,
+    h3,
+    h4 {
+        color: var(--text-primary-900);
+        margin-top: 1.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    p {
+        color: var(--text-primary-900);
+        margin-bottom: 1.25rem;
+    }
+
+    a {
+        color: var(--red-900);
+        text-decoration: underline;
+    }
+
+    blockquote {
+        margin-bottom: 1.25rem;
+        padding: 0.75rem 1rem;
+        border-left: 3px solid var(--red-600);
+        background: var(--surface-800);
+        color: var(--text-primary-400);
+    }
+
+    ul,
+    ol {
+        margin-bottom: 1.25rem;
+        padding-inline-start: 1.25rem;
+    }
+
+    ul li {
+        list-style: disc;
+        margin-bottom: 0.4rem;
+    }
+
+    ol li {
+        list-style: decimal;
+        margin-bottom: 0.4rem;
+    }
+
+    pre {
+        overflow-x: auto;
+        margin-bottom: 1.25rem;
+        padding: 1rem;
+        background: var(--surface-800);
+        border: 1px solid var(--border-line);
+    }
+}
+

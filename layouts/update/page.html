@@ -1,0 +1,26 @@
+{{- define "title" -}}{{ .Title }}{{ end -}}
+
+{{- define "inline" -}}
+    {{- with resources.Get "script/model/update/head.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt -}}
+        <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
+    {{- end -}}
+{{- end -}}
+
+{{- define "data" }} data-page="single" {{ end -}}
+
+{{- define "main" -}}
+    {{- partial "parent/update/shell.html" . -}}
+{{- end -}}
+
+{{- define "defers" -}}
+    {{- range (slice "shell" "banner" "header" "prose") -}}
+        {{- $name := . -}}
+        {{- with resources.Get (printf "script/parent/update/%s.scss" $name) -}}
+            {{- $opt := dict "transpiler" "dartsass" "targetPath" (printf "css/update-%s.css" $name) "outputStyle" "compressed" -}}
+            {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+            <link id="page-css-{{ $name }}" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
