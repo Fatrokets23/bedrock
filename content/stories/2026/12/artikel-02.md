@@ -9,7 +9,7 @@ meta:
   desc: "Radova Network & Firewall Workshop Banner"
   capt: "Networking basics with Radova"
 draft: false
-title: "Mengenal Perintah Dasar Terminal: Panduan Praktis untuk Pengguna Radova OS"
+title: "Getting to Know Basic Terminal Commands A Practical Guide for Radova OS Users"
 issue:
   - "comand"
   - "linux"
