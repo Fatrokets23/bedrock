@@ -15,7 +15,7 @@ issue:
   - "comand"
   - "pacman"
 terms: "package manager"
-owner: "Rakha Herlambang"
+owner: "rakha-herlambang"
 description: "A practical beginner's guide on how to search, install, update, and remove applications using pacman on Linux (including Radova OS) quickly and cleanly right from the terminal."
 ---
 
