@@ -1,4 +1,4 @@
-{{- $featured := first 3 (after 4 (where site.RegularPages "Section" "update").ByDate.Reverse) -}}
+{{- $featured := first 2 (after 4 (where site.RegularPages "Section" "update").ByDate.Reverse) -}}
 {{- $status := true -}}
 
 <aside class="side-story grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2 md:grid-cols-1" aria-label="Featured coverage">                                                                                                                                                                                                                         
