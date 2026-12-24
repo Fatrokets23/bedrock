@@ -21,4 +21,8 @@ description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang 
 ---
 
 ## Connect Wifi
-Untuk bisa terhubung ke WiFi di Linux Radova, anda bisa klik logo WIFI yang ada di bagian topbar. Lalu anda hubungkan ke SSID atau nama WiFi yang ingin anda sambungkan.
+Untuk bisa terhubung ke WiFi di Linux Radova, anda bisa klik logo WIFI yang ada di bagian topbar. 
+![tampilan 1](klik-logo-wifi.jpg)
+
+Lalu anda hubungkan ke SSID atau nama WiFi yang ingin anda sambungkan.
+![tampilan 2](klik-ssid-wifi.jpg)
