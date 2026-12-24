@@ -5,7 +5,9 @@
         padding-inline: var(--section-gaps);
     }
 
-    .side-col {
+    .side-col,
+    .manual-col,
+    .atlas-stage {
         top: 6rem;
     }
 
@@ -22,6 +24,7 @@
         }
     }
 
+    // Kiri: Tab Switch Manual | Package (Single Page)
     .side-tabs {
         border-bottom: 1px solid var(--border-line);
     }
@@ -55,6 +58,10 @@
             transition: color 0.16s ease, transform 0.16s ease;
         }
 
+        .row-desc {
+            color: var(--text-primary-400);
+        }
+
         &:hover {
             color: var(--red-600);
 
@@ -69,6 +76,7 @@
         }
     }
 
+    // Shared Header & Dropdown Chapter / Version
     .docs-head {
         border-bottom: 1px solid var(--border-over);
 
@@ -161,31 +169,22 @@
         }
     }
 
-    .atlas-row {
+    // Section 1: Documentation / Version (Interactive Atlas Stage)
+    .atlas-list {
+        border-top: 1px solid var(--border-line);
+    }
+
+    .atlas-item {
+        min-width: 0;
         background: var(--surface-900);
         border-bottom: 1px solid var(--border-line);
         border-left: 2px solid transparent;
+        cursor: pointer;
         transition: background-color 0.16s ease, border-color 0.16s ease;
 
-        .atlas-num {
-            color: var(--text-primary-400);
+        .atlas-title {
+            color: var(--text-primary-900);
             transition: color 0.16s ease;
-        }
-
-        .atlas-body {
-            min-width: 0;
-        }
-
-        .media {
-            overflow: hidden;
-            background: var(--surface-800);
-            border: 1px solid var(--border-line);
-            transition: border-color 0.16s ease;
-
-            img {
-                aspect-ratio: 16 / 9;
-                object-fit: contain;
-            }
         }
 
         .ch {
@@ -198,9 +197,8 @@
             color: var(--text-primary-400);
         }
 
-        .title a {
-            color: var(--text-primary-900);
-            transition: color 0.16s ease;
+        .ver i {
+            transition: color 0.16s ease, transform 0.16s ease;
         }
 
         .ver-link {
@@ -208,7 +206,7 @@
             color: var(--text-primary-900);
             border: 1px solid var(--border-line);
             letter-spacing: 0.04em;
-            transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+            transition: color 0.15s ease, border-color 0.15s ease;
 
             &:hover {
                 color: var(--red-600);
@@ -216,9 +214,55 @@
             }
         }
 
-        .cta {
-            margin-top: auto;
+        &:hover,
+        &[data-active="true"] {
+            background: var(--surface-800);
+            border-left-color: var(--red-600);
+
+            .atlas-title,
+            .ver,
+            .ver i {
+                color: var(--red-600);
+            }
+
+            .ver i {
+                transform: translateX(0.25rem);
+            }
+        }
+    }
+
+    .atlas-stage {
+        min-width: 0;
+        background: var(--surface-900);
+        border: 1px solid var(--border-line);
+        border-top: 2px solid var(--red-600);
+
+        .media {
+            overflow: hidden;
+            background: var(--surface-800);
+
+            img {
+                aspect-ratio: 16 / 9;
+                object-fit: contain;
+                transition: opacity 0.18s ease;
+            }
+        }
+
+        .atlas-foot {
             border-top: 1px solid var(--border-line);
+            color: var(--text-primary-900);
+        }
+
+        .ch {
+            color: var(--red-600);
+            letter-spacing: 0.05em;
+        }
+
+        .ver {
+            color: var(--text-primary-400);
+        }
+
+        .cta {
             color: var(--text-accents-600);
             letter-spacing: 0.04em;
 
@@ -230,18 +274,94 @@
                 transform: translateX(0.25rem);
             }
         }
+    }
+
+    // Section 2: Manual Index (Sticky Giant-Letter Split)
+    .manual-col {
+        min-width: 0;
+    }
+
+    .manual-head {
+        border-bottom: 1px solid var(--border-line);
+    }
+
+    .manual-glyph {
+        color: var(--red-600);
+        line-height: 1;
+    }
+
+    .alpha-rail {
+        overflow-x: auto;
+        max-width: 100%;
+    }
+
+    .alpha-btn {
+        flex-shrink: 0;
+        background: var(--surface-900);
+        color: var(--text-primary-400);
+        border: 1px solid var(--border-line);
+        cursor: pointer;
+        transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+
+        &:hover {
+            color: var(--red-600);
+            border-color: var(--border-over);
+        }
+
+        &[aria-pressed="true"] {
+            color: var(--text-constra-900);
+            background: var(--red-600);
+            border-color: var(--red-600);
+        }
+    }
+
+    .manual-body,
+    .manual-info {
+        min-width: 0;
+    }
+
+    // Section 3: Package Repository (Compact Exposed Matrix)
+    .pkg-grid {
+        border-top: 1px solid var(--border-line);
+        border-left: 1px solid var(--border-line);
+    }
+
+    .pkg-cell {
+        min-width: 0;
+        border-right: 1px solid var(--border-line);
+        border-bottom: 1px solid var(--border-line);
+    }
+
+    .pkg-link {
+        flex: 1 1 auto;
+        background: var(--surface-900);
+        color: var(--text-primary-900);
+        border-top: 2px solid transparent;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+
+        .pkg-letter {
+            line-height: 1;
+            transition: color 0.15s ease;
+        }
+
+        .pkg-count,
+        .pkg-sample {
+            color: var(--text-primary-400);
+        }
+
+        .pkg-sample {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
 
         &:hover {
             background: var(--surface-800);
-            border-left-color: var(--red-600);
+            border-top-color: var(--red-600);
 
-            .atlas-num,
-            .title a {
+            .pkg-letter,
+            .pkg-count {
                 color: var(--red-600);
-            }
-
-            .media {
-                border-color: var(--border-over);
             }
         }
     }

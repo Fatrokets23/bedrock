@@ -15,73 +15,9 @@
 {{- define "main" -}}
     <div class="main docuse">
         {{- partial "modul/section/heroest.html" . -}}
-
-        <section class="library xs:py-8 md:py-12" aria-label="Radova Library">
-            <div class="wrap">
-                <div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4">
-                    <span class="kicker ff-mono uppercase fw-700 xs:text-xs">DOC // DOCUMENTATION</span>
-                    <span class="meta-count ff-mono uppercase xs:text-xss">{{ printf "%02d" (len .Sections) }} Chapters</span>
-                </div>
-
-                {{- $dnum := 0 -}}
-                <ul class="atlas-list">
-                    {{- range .Sections -}}
-                        {{- $dnum = add $dnum 1 -}}
-                        {{- $cover := "" -}}
-                        {{- with .Resources.Get "cover.webp" -}}
-                            {{- $cover = .RelPermalink -}}
-                        {{- end -}}
-
-                        <li class="atlas-row grid items-center xs:grid-cols-1 xs:gap-6 xs:py-6 xs:px-4 lg:grid-cols-12 lg:gap-8 lg:py-8 lg:px-6">
-                            <div class="atlas-num ff-mono fw-700 xs:col-span-1 xs:text-lg lg:col-span-1 lg:text-2xl">
-                                {{ printf "%02d" $dnum }}
-                            </div>
-
-                            <a class="atlas-media block xs:col-span-1 lg:col-span-5" href="{{ .RelPermalink }}">
-                                {{- if $cover -}}
-                                    <figure class="media xs:p-3">
-                                        <img class="block w-full" src="{{ $cover }}" alt="{{ .Title }}" loading="lazy" decoding="async">
-                                    </figure>
-                                {{- end -}}
-                            </a>
-
-                            <div class="atlas-body flex flex-col xs:col-span-1 lg:col-span-6">
-                                <div class="atlas-meta flex items-center justify-between ff-mono xs:mb-2">
-                                    <span class="ch uppercase fw-700 xs:text-xss">CH.{{ printf "%02d" $dnum }}</span>
-                                    {{- if .Sections -}}
-                                        <span class="ver xs:text-xss">{{ len .Sections }} Version</span>
-                                    {{- end -}}
-                                </div>
-
-                                <h2 class="title fw-700 capitalize xs:text-xl xs:mb-2 md:text-2xl">
-                                    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-                                </h2>
-
-                                {{- with (or .Params.heros.desc .Description) -}}
-                                    <p class="desc xs:text-xs xs:mb-4 md:text-sm">{{ . | plainify | truncate 140 }}</p>
-                                {{- end -}}
-
-                                {{- if .Sections -}}
-                                    <div class="atlas-vers flex flex-wrap items-center xs:gap-2 xs:mb-4">
-                                        {{- range .Sections -}}
-                                            <a class="ver-link inline-flex items-center ff-mono uppercase fw-600 xs:gap-2 xs:py-1 xs:px-3 xs:text-xss" href="{{ .RelPermalink }}">
-                                                <span>{{ .LinkTitle }}</span>
-                                                <i class="ph ph-arrow-up-right xs:text-xss" aria-hidden="true"></i>
-                                            </a>
-                                        {{- end -}}
-                                    </div>
-                                {{- end -}}
-
-                                <a class="cta inline-flex items-center justify-between ff-mono uppercase fw-600 xs:gap-2 xs:pt-3 xs:text-xs" href="{{ .RelPermalink }}">
-                                    <span>Open Chapter</span>
-                                    <i class="ph ph-arrow-right" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                        </li>
-                    {{- end -}}
-                </ul>
-            </div>
-        </section>
+        {{- partial "model/docuse/maindocs.html" . -}}
+        {{- partial "model/docuse/manuals.html" . -}}
+        {{- partial "model/docuse/packages.html" . -}}
     </div>
 {{- end -}}
 
