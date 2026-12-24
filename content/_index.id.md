@@ -41,17 +41,6 @@ rail_1:
           src: "apps/gitkraken.png"
         - name: "Visual Studio Code"
           src: "apps/vscode.png"
-    - type: "Desktop"
-      name: "COMODO"
-      lead: "Sistem Audit Keamanan dan Pengujian Penetrasi"
-      icon: "ph-desktop"
-      desc:
-        - "Dilengkapi aplikasi lengkap untuk pengujian penetrasi agresif dan eksekusi skenario serangan yang presisi di berbagai infrastruktur."
-      path:
-        - name: "Jelajahi"
-          link: "/core"
-        - name: "Unduh"
-          link: "/download/desktop"
     - type: "Server"
       name: "ANDALAS"
       lead: "Sistem Otomasi Galeri, Arsip, Perpustakaan, dan Museum"
@@ -61,19 +50,6 @@ rail_1:
       path:
         - name: "Jelajahi"
           link: "/server"
-        - name: "Unduh Client"
-          link: "/download/desktop"
-        - name: "Unduh Server"
-          link: "/download/desktop"
-    - type: "Desktop"
-      name: "OKINAWA"
-      lead: "Sistem Otomasi Bisnis Skala Kecil"
-      icon: "ph-hard-drives"
-      desc:
-        - "Sistem operasi andal yang dirancang khusus untuk mendukung operasional bisnis Anda secara efisien, stabil, dan aman."
-      path:
-        - name: "Jelajahi"
-          link: "/cloud/public-cloud"
         - name: "Unduh Client"
           link: "/download/desktop"
         - name: "Unduh Server"

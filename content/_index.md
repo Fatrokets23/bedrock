@@ -41,17 +41,6 @@ rail_1:
           src: "apps/gitkraken.png"
         - name: "Visual Studio Code"
           src: "apps/vscode.png"
-    - type: "Desktop"
-      name: "COMODO"
-      lead: "Security Audit and Penetration Testing System"
-      icon: "ph-desktop"
-      desc:
-        - "Equipped with comprehensive applications for aggressive penetration testing and precise execution of attack scenarios across various infrastructures."
-      path:
-        - name: "Explore"
-          link: "/core"
-        - name: "Download"
-          link: "/download/desktop"
     - type: "Server"
       name: "ANDALAS"
       lead: "Gallery, Archive, Library, and Museum Automation System"
@@ -61,19 +50,6 @@ rail_1:
       path:
         - name: "Explore"
           link: "/server"
-        - name: "Download Client"
-          link: "/download/desktop"
-        - name: "Download Server"
-          link: "/download/desktop"
-    - type: "Desktop"
-      name: "OKINAWA"
-      lead: "Small Business Automation System"
-      icon: "ph-hard-drives"
-      desc:
-        - "A reliable operating system specifically designed to support your business operations efficiently, stably, and securely."
-      path:
-        - name: "Explore"
-          link: "/cloud/public-cloud"
         - name: "Download Client"
           link: "/download/desktop"
         - name: "Download Server"
