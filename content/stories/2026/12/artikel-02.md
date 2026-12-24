@@ -40,7 +40,7 @@ Jika saya ingin tahu lokasi folder lengkap tempat saya sedang berada saat ini, s
 pwd
 ```
 
-Jika saya ingin berpindah ke folder lain—misalnya masuk ke folder `Documents`—saya menggunakan perintah `cd` (*change directory*):
+Jika saya ingin berpindah ke folder lain, misalnya masuk ke folder `Documents`saya menggunakan perintah `cd` (*change directory*):
 
 ```bash
 cd Documents
@@ -74,7 +74,7 @@ Jika saya ingin menyalin sebuah file ke folder lain, saya menggunakan `cp`:
 cp catatan.txt proyek_baru/
 ```
 
-Sementara untuk memindahkan file—atau sekaligus mengganti namanya—perintah yang saya pakai adalah `mv`:
+Sementara untuk memindahkan file atau sekaligus mengganti namanya perintah yang saya pakai adalah `mv`:
 
 ```bash
 mv catatan.txt catatan_lama.txt
